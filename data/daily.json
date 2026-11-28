@@ -1,37 +1,37 @@
 {
-  "generated_at": "8:25 PM UTC",
-  "date": "Friday, November 27, 2026",
+  "generated_at": "7:14 PM UTC",
+  "date": "Saturday, November 28, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 49,
-    "feels_like_f": 43,
-    "high_f": 52,
-    "low_f": 47,
-    "description": "Broken Clouds",
-    "icon": "☁️",
-    "humidity": 64,
-    "wind_mph": 18,
+    "temp_f": 62,
+    "feels_like_f": 61,
+    "high_f": 65,
+    "low_f": 61,
+    "description": "Few Clouds",
+    "icon": "🌤️",
+    "humidity": 48,
+    "wind_mph": 13,
     "forecast": [
       {
-        "day": "Sat",
-        "icon": "☀️",
-        "high": 40,
-        "low": 40,
-        "description": "Clear Sky"
-      },
-      {
         "day": "Sun",
-        "icon": "☁️",
-        "high": 43,
-        "low": 43,
-        "description": "Broken Clouds"
+        "icon": "⛅",
+        "high": 41,
+        "low": 41,
+        "description": "Scattered Clouds"
       },
       {
         "day": "Mon",
         "icon": "☁️",
-        "high": 46,
-        "low": 46,
+        "high": 50,
+        "low": 50,
+        "description": "Broken Clouds"
+      },
+      {
+        "day": "Tue",
+        "icon": "☁️",
+        "high": 38,
+        "low": 38,
         "description": "Broken Clouds"
       }
     ]
@@ -43,9 +43,9 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 728.36,
-        "change": 11.66,
-        "change_pct": 1.63,
+        "price": 728.32,
+        "change": 11.62,
+        "change_pct": 1.62,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -54,9 +54,9 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 358.58,
-        "change": 3.0,
-        "change_pct": 0.84,
+        "price": 358.54,
+        "change": 2.96,
+        "change_pct": 0.83,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -65,9 +65,9 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 150.52,
-        "change": 1.22,
-        "change_pct": 0.82,
+        "price": 150.49,
+        "change": 1.19,
+        "change_pct": 0.8,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 400.04,
-        "change": 19.9,
-        "change_pct": 5.23,
+        "price": 400,
+        "change": 19.86,
+        "change_pct": 5.22,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -87,9 +87,9 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 59768.54,
-        "change": -927.18,
-        "change_pct": -1.53,
+        "price": 59305.82,
+        "change": -534.21,
+        "change_pct": -0.89,
         "up": false,
         "is_crypto": true,
         "error": false
@@ -98,9 +98,9 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1665.94,
-        "change": -37.75,
-        "change_pct": -2.22,
+        "price": 1645.64,
+        "change": -24.62,
+        "change_pct": -1.47,
         "up": false,
         "is_crypto": true,
         "error": false
@@ -111,59 +111,59 @@
     "error": false,
     "articles": [
       {
-        "title": "Trump demands investigation into GDP data revisions - Axios",
-        "source": "Axios",
-        "url": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
-        "description": "The allegations could renew concerns about political interference in the production of critical economic data.",
-        "published": "8:13 PM UTC",
+        "title": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap",
+        "description": "Wall Street wrapped up a chaotic week with stocks climbing as a rebound in the artificial-intelligence trade gathered pace, reducing demand for Treasuries and haven currencies.",
+        "published": "6:04 PM UTC",
         "category": "Business"
       },
       {
-        "title": "FCC approves 1 million SpaceX data centers in space. Astronomers are dismayed. - The Washington Post",
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/",
-        "description": "Putting data centers in space has long been the goal of SpaceX CEO Elon Musk. Some scientists are skeptical about the reality.",
-        "published": "7:25 PM UTC",
+        "title": "23+ best deals happening right now during Walmart’s Black Friday sale - NBC News",
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/select/shopping/walmart-black-friday-deals-2026-rcna611473",
+        "description": "Walmart’s Black Friday sale is happening now, and we found the best deals. Find savings starting at $14  on Shark, Beats, Nespresso and more.",
+        "published": "3:30 PM UTC",
         "category": "Business"
       },
       {
-        "title": "FedEx cargo plane runs off Miami International Airport runway, causing ground stop during Thanksgiving travel - CBS News",
-        "source": "CBS News",
-        "url": "https://www.cbsnews.com/miami/news/miami-international-airport-ground-stop-fedex-md-11-runway-excursion-faa/",
-        "description": "The National Transportation Safety Board said it was investigating the incident.",
-        "published": "6:33 PM UTC",
+        "title": "Are tech founders and CEOs 'too big to fail?' Jensen Huang’s Nvidia return sparks debate - Fox Business",
+        "source": "Fox Business",
+        "url": "https://www.foxbusiness.com/markets/tech-founders-too-big-fail-jensen-huangs-nvidia-return-sparks-debate",
+        "description": "Jensen Huang's return as Nvidia CEO just 11 days after resigning spotlights \"key-man risk\" and what experts call a lack of succession planning at Big Tech.",
+        "published": "3:06 PM UTC",
         "category": "Business"
       },
       {
-        "title": "I've covered Black Friday TV deals for 19 years and these are the best discounts on LG, Samsung, Sony, TCL and more - Tom's Guide",
+        "title": "I found the best Black Friday PS5 deals LIVE: console stock updates, $54 DualSense controllers and games from $9 - Tom's Guide",
         "source": "Tom's Guide",
-        "url": "https://www.tomsguide.com/live/news/black-friday-tv-deals-thursday-november-26-2026",
-        "description": "Thanksgiving Day is one of the best times to buy a new TV. Our experts are tracking the best Black Friday TV deals at Amazon, Best Buy, and more.",
-        "published": "8:05 PM UTC",
+        "url": "https://www.tomsguide.com/live/news/ps5-black-friday-deals-november-27-2026",
+        "description": "The best PS5 Black Friday deals for every budget",
+        "published": "6:30 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "Ford unveils the GT41 as it hopes to win Le Mans again - Ars Technica",
+        "title": "I’m obsessed with my Nintendo Switch 2. Here are 28 Black Friday deals you should actually shop for yours - CNN",
+        "source": "CNN",
+        "url": "https://www.cnn.com/cnn-underscored/deals/nintendo-switch-black-friday-deals-2026-11-27",
+        "description": "Our gaming expert has rounded up the Nintendo Switch Black Friday deals you should actually shop, from great console bundles to huge savings on games and gear.",
+        "published": "5:22 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "The best Black Friday deals Ars could find - Ars Technica",
         "source": "Ars Technica",
-        "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-        "description": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
-        "published": "6:00 PM UTC",
+        "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+        "description": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
+        "published": "5:05 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "Despite No Disc, GTA 6 Recorded the UK's Biggest Physical Launch Since 2019 - Push Square",
-        "source": "Push Square",
-        "url": "https://www.pushsquare.com/news/2026/11/despite-no-disc-gta-6-recorded-the-uks-biggest-physical-launch-since-2019",
-        "description": "People love plastic boxes",
-        "published": "6:00 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "Tracking Thanksgiving Storm Damage across the Triad - WXII",
-        "source": "WXII12 Winston-Salem",
-        "url": "https://www.wxii12.com/article/tracking-thanskgiving-storm-damage-across-the-triad/74531860",
-        "description": "We are tracking Thanksgiving storm damage across the Triad",
-        "published": "6:12 PM UTC",
+        "title": "Real cause of death of Deb Fischer’s husband revealed after Nebraska senator’s office first said he ‘passed away peacefully’ - New York Post",
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/11/27/us-news/real-cause-of-death-of-deb-fischers-husband-revealed-after-nebraska-senators-office-first-said-he-passed-away-peacefully/",
+        "description": "Nebraska Sen. Deb Fischer’s office revealed her husband Bruce, 75, died by suicide, reversing a statement that he passed away peacefully.",
+        "published": "5:26 PM UTC",
         "category": "General"
       }
     ]
@@ -174,9 +174,9 @@
       {
         "home": "Nottingham",
         "away": "Chelsea",
-        "home_score": 1,
-        "away_score": 0,
-        "status": "IN_PLAY",
+        "home_score": 3,
+        "away_score": 2,
+        "status": "FINISHED",
         "time": "8:00 PM UTC",
         "date": "Nov 27",
         "highlighted": false
@@ -184,9 +184,9 @@
       {
         "home": "Leeds United",
         "away": "Coventry City",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 3,
+        "away_score": 0,
+        "status": "FINISHED",
         "time": "3:00 PM UTC",
         "date": "Nov 28",
         "highlighted": false
@@ -194,9 +194,9 @@
       {
         "home": "Man United",
         "away": "Brentford",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 0,
+        "away_score": 4,
+        "status": "FINISHED",
         "time": "3:00 PM UTC",
         "date": "Nov 28",
         "highlighted": false
@@ -204,11 +204,71 @@
       {
         "home": "Ipswich Town",
         "away": "Aston Villa",
+        "home_score": 2,
+        "away_score": 2,
+        "status": "IN_PLAY",
+        "time": "5:30 PM UTC",
+        "date": "Nov 28",
+        "highlighted": false
+      },
+      {
+        "home": "Everton",
+        "away": "Liverpool",
         "home_score": null,
         "away_score": null,
         "status": "TIMED",
-        "time": "5:30 PM UTC",
-        "date": "Nov 28",
+        "time": "12:00 PM UTC",
+        "date": "Nov 29",
+        "highlighted": false
+      },
+      {
+        "home": "Fulham",
+        "away": "Bournemouth",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "2:05 PM UTC",
+        "date": "Nov 29",
+        "highlighted": false
+      },
+      {
+        "home": "Brighton Hove",
+        "away": "Newcastle",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "2:05 PM UTC",
+        "date": "Nov 29",
+        "highlighted": false
+      },
+      {
+        "home": "Sunderland",
+        "away": "Tottenham",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "2:05 PM UTC",
+        "date": "Nov 29",
+        "highlighted": false
+      },
+      {
+        "home": "Crystal Palace",
+        "away": "Hull City",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "2:05 PM UTC",
+        "date": "Nov 29",
+        "highlighted": false
+      },
+      {
+        "home": "Arsenal",
+        "away": "Man City",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "4:30 PM UTC",
+        "date": "Nov 29",
         "highlighted": false
       }
     ],
@@ -259,24 +319,24 @@
       },
       {
         "position": 5,
-        "team": "Bournemouth",
-        "played": 11,
+        "team": "Brentford",
+        "played": 12,
         "won": 5,
-        "drawn": 3,
-        "lost": 3,
-        "gd": 4,
-        "points": 18,
+        "drawn": 5,
+        "lost": 2,
+        "gd": 13,
+        "points": 20,
         "highlighted": false
       },
       {
         "position": 6,
-        "team": "Brentford",
-        "played": 11,
-        "won": 4,
+        "team": "Leeds United",
+        "played": 12,
+        "won": 5,
         "drawn": 5,
         "lost": 2,
-        "gd": 9,
-        "points": 17,
+        "gd": 8,
+        "points": 20,
         "highlighted": false
       }
     ]
@@ -284,31 +344,31 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Arsenal Eye Bundesliga Midfielder as Long-Term Thomas Partey Successor",
-        "summary": "Arsenal's recruitment team has reportedly scouted Borussia Dortmund's Emre Can successor profile extensively, with sources indicating a summer approach is being planned. The Gunners are prioritizing a ball-winning midfielder with progressive passing ability to anchor Arteta's high-press system.",
+        "headline": "Arsenal Target Bundesliga Midfielder in January Window",
+        "summary": "Arsenal are reportedly weighing a move for a creative central midfielder as Mikel Arteta looks to add depth and dynamism ahead of the second half of the season, with an initial loan-to-buy structure under discussion.",
         "clubs": [
           "Arsenal",
-          "Borussia Dortmund"
+          "Bayer Leverkusen"
         ]
       },
       {
-        "headline": "Manchester United Open Talks Over Striker Signing to Back Up Højlund",
-        "summary": "With Rasmus Højlund managing a heavy injury burden this season, Manchester United are accelerating talks over a January or summer addition of a proven Premier League striker. Fulham's Raúl Jiménez and Brentford's Ivan Toney have both been mentioned in internal discussions.",
+        "headline": "Chelsea Hold Talks Over January Striker Signing Amid Injury Crisis",
+        "summary": "With Nicolas Jackson struggling for consistency and the squad stretched by injuries, Chelsea's ownership group has opened dialogue with representatives of a Serie A forward as a short-term fix to stabilize their campaign.",
         "clubs": [
-          "Manchester United",
-          "Brentford"
+          "Chelsea",
+          "Napoli"
         ]
       }
     ],
     "match_preview": {
-      "home": "Liverpool",
-      "away": "Manchester City",
+      "home": "Manchester City",
+      "away": "Liverpool",
       "date": "Sunday, 4:30 PM GMT",
-      "preview": "The standout fixture of the weekend pits Premier League leaders Liverpool against a Manchester City side desperate to close the gap after a turbulent run of form. Liverpool's high-octane front three has been ruthless at Anfield this season, but City's experience in top-six battles and the return of key midfielders makes this far from a foregone conclusion. The tactical battle between Slot's structured press and Guardiola's positional fluidity promises to be one of the most compelling games of the season.",
+      "preview": "One of the Premier League's defining fixtures arrives at a pivotal moment, with both sides separated by just two points in the title race and carrying contrasting recent form — City looking to reassert dominance after a stumble at Tottenham, while Liverpool arrive on a seven-match unbeaten run with Arne Slot's high-press system firing on all cylinders. The tactical battle between Pep Guardiola's positional play and Slot's vertical pressing game promises to be absorbing, and the result could prove decisive in determining whether this title race extends deep into May. Expect an intense, tight affair at the Etihad with set pieces and transitions likely to be the key battlegrounds.",
       "key_players": [
-        "Mohamed Salah",
         "Erling Haaland",
-        "Alexis Mac Allister"
+        "Mohamed Salah",
+        "Rodri"
       ]
     },
     "injury_news": [
@@ -316,76 +376,76 @@
         "player": "Trent Alexander-Arnold",
         "team": "Liverpool",
         "status": "Doubtful",
-        "return": "Being assessed ahead of the weekend; possible return within 7–10 days"
+        "return": "Late fitness test before Sunday's fixture; expected back within 7–10 days if ruled out"
       },
       {
-        "player": "Rodri",
+        "player": "Kevin De Bruyne",
         "team": "Manchester City",
-        "status": "Out",
-        "return": "Long-term absence; not expected to feature before late February at the earliest"
+        "status": "Recovering",
+        "return": "Targeting return after international break; unlikely to feature this weekend"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "CFA Level 2",
-      "topic": "Fixed Income — Interest Rate Risk & Duration",
-      "question": "A portfolio manager holds a bond with a modified duration of 7.2 and a convexity of 85. If interest rates rise by 150 basis points, which of the following best estimates the percentage price change of the bond?",
+      "exam": "FRM Part 2",
+      "topic": "Credit Risk",
+      "question": "A risk manager is evaluating a credit portfolio using the Gaussian copula model. Which of the following is the most significant limitation of this approach, as highlighted during the 2007–2009 financial crisis?",
       "options": {
-        "A": "−10.80%",
-        "B": "−9.84%",
-        "C": "−10.80% + 0.96% = −9.84%",
-        "D": "−10.80% + 1.91% = −8.89%"
+        "A": "The model overstates individual obligor default probabilities by ignoring idiosyncratic risk factors.",
+        "B": "The model fails to capture tail dependence, underestimating the probability of simultaneous defaults during market stress.",
+        "C": "The Gaussian copula cannot incorporate time-varying default correlations under any parameterization.",
+        "D": "The model requires too many parameters, making it computationally infeasible for large portfolios."
       },
-      "correct": "C",
-      "explanation": "The full price change approximation uses both duration and convexity: %ΔP ≈ (−Modified Duration × Δy) + (0.5 × Convexity × Δy²). The duration effect is −7.2 × 0.015 = −10.80%. The convexity adjustment is 0.5 × 85 × (0.015)² = 0.5 × 85 × 0.000225 = +0.957% ≈ +0.96%. Net price change ≈ −10.80% + 0.96% = −9.84%. Convexity always adds value to the bondholder — it softens price declines and amplifies price gains relative to the duration-only estimate."
+      "correct": "B",
+      "explanation": "The Gaussian copula assumes joint normality, which implies asymptotically zero tail dependence — meaning it severely underestimates the likelihood that many obligors default together during extreme stress events. This was a central failure during the 2008 crisis, where CDO tranches experienced correlated defaults far beyond what the model predicted. Alternative copulas such as the Student's t-copula or Clayton copula can capture tail dependence more realistically. Options A, C, and D mischaracterize the model's actual limitations."
     },
     "finance_topic": {
-      "title": "Private Credit's Rise as a Shadow Bank",
-      "subtitle": "How direct lending funds have quietly become the dominant force in corporate credit markets, reshaping risk distribution away from traditional banks.",
+      "title": "Basis Risk in Hedging Strategies",
+      "subtitle": "Understanding the gap between a hedge instrument and the exposure it is meant to protect.",
       "paragraphs": [
-        "Private credit — encompassing direct lending, mezzanine finance, and distressed debt — refers to loan arrangements made outside of public debt markets and traditional bank balance sheets. Since the 2008 financial crisis, tightening bank capital regulations under Basel III and IV have pushed middle-market lending into the hands of asset managers such as Ares, Apollo, and Blackstone. The asset class has grown from roughly $500 billion in AUM in 2015 to over $1.7 trillion by 2024, making it one of the fastest-growing segments in institutional finance.",
-        "In practice, a mid-sized manufacturing company seeking a $300 million acquisition loan today is far more likely to receive a term sheet from a private credit fund than from a syndicate of commercial banks. These funds offer speed, certainty of close, and covenant flexibility that syndicated loan markets cannot always match. The trade-off is price: private credit loans typically carry floating rates of SOFR + 500–700bps, reflecting illiquidity premiums and the bespoke structuring involved. During the 2022–2023 rate hiking cycle, this floating-rate exposure actually attracted institutional investors seeking income, accelerating capital inflows into the space.",
-        "For risk managers and allocators, the proliferation of private credit introduces nuanced systemic considerations. Because these loans are held to maturity on fund balance sheets rather than distributed via securitization, mark-to-market volatility is muted — but this can mask true credit deterioration. Concentration risk, covenant-lite structures, and the illiquidity of LP positions are key concerns. Regulators in the US and Europe are increasingly scrutinizing whether private credit funds represent a new form of shadow banking that could amplify credit stress in a downturn."
+        "Basis risk arises when the price of a hedging instrument does not move in perfect lockstep with the price of the underlying exposure being hedged. Formally, basis is defined as the spot price of the asset minus the futures price of the hedging contract. Even a seemingly well-constructed hedge can leave a portfolio exposed to residual profit-and-loss volatility if the two prices diverge unexpectedly — a phenomenon that is especially common when the hedging instrument is not a direct match for the underlying asset.",
+        "A classic real-world example involves an airline hedging jet fuel costs using crude oil futures. Because jet fuel and crude oil prices are correlated but not identical, movements in refining margins, regional supply disruptions, or seasonal demand shifts can cause the basis to widen or narrow unpredictably. During the COVID-19 demand collapse in 2020, airlines that held crude hedges found that jet fuel crack spreads collapsed independently of crude prices, leaving significant unhedged exposures despite apparently robust hedging programs.",
+        "For risk managers and portfolio hedgers, basis risk demands careful instrument selection, continuous monitoring of the hedge ratio, and stress-testing scenarios that model basis widening. Minimum-variance hedge ratios — calculated as the correlation between spot and futures price changes multiplied by the ratio of their standard deviations — can help optimize hedge efficiency, but they cannot eliminate basis risk entirely. Practitioners often accept some basis risk as the cost of using liquid, standardized futures contracts rather than illiquid but perfectly matched OTC instruments."
       ],
       "key_takeaways": [
-        "Private credit AUM has surpassed $1.7 trillion globally, driven by bank regulatory retreat from middle-market lending.",
-        "Floating-rate structures benefited investors during the rate hiking cycle but increase borrower default risk in a prolonged high-rate environment.",
-        "Illiquidity, opaque valuations, and systemic concentration are the primary risks regulators and institutional allocators must monitor."
+        "Basis risk is the residual risk remaining after a hedge is placed, arising from imperfect correlation between the hedge instrument and the underlying exposure.",
+        "The minimum-variance hedge ratio helps minimize but cannot eliminate basis risk, requiring ongoing recalibration as market conditions change.",
+        "Choosing between exchange-traded and OTC instruments involves a direct trade-off between liquidity and basis risk — a core decision in any hedging strategy."
       ]
     },
     "japanese": {
       "word": "約束",
       "reading": "yakusoku",
-      "meaning": "promise; appointment; commitment",
+      "meaning": "promise; appointment; agreement",
       "part_of_speech": "noun",
       "example_jp": "友達と明日の三時に会う約束をしました。",
       "example_romaji": "Tomodachi to ashita no sanji ni au yakusoku wo shimashita.",
-      "example_en": "I made a promise to meet my friend tomorrow at three o'clock.",
+      "example_en": "I made a promise to meet my friend at 3 o'clock tomorrow.",
       "grammar_point": "〜をしました (noun + を + shimashita)",
-      "grammar_explanation": "In Japanese, many actions are expressed by taking a noun and adding 'をする (wo suru)' — meaning 'to do [noun].' In past tense, する becomes しました (shimashita). So 約束をしました literally means 'did a promise,' i.e., 'made a promise.'",
-      "memory_tip": "Think of 'yaku' sounding like 'lock' — when you make a 約束, you lock in a commitment. Imagine snapping a padlock shut on a calendar date with your friend."
+      "grammar_explanation": "In Japanese, many action nouns like 約束 (promise) pair with する (to do) to form a verb phrase, so 約束をする means 'to make a promise.' The past polite form します becomes しました, making this a very common and natural sentence construction for beginners.",
+      "memory_tip": "Think of 'yaku' as 'lock' and 'soku' as 'socket' — a promise is like locking two people into the same socket, binding them together."
     },
     "ai_strategy": {
-      "headline": "AI Agent Networks Are Quietly Automating Investment Bank Workflows End-to-End",
-      "summary": "Leading investment banks including Goldman Sachs and JPMorgan are deploying multi-agent AI systems — networks of specialized AI models that hand off tasks autonomously — to automate workflows spanning equity research drafting, credit memo preparation, and regulatory reporting. Unlike single-model copilots, these agentic systems can retrieve live data, run calculations, draft documents, flag compliance issues, and loop in human reviewers only at critical decision nodes. Morgan Stanley's internal AI platform now assists over 16,000 financial advisors with real-time client portfolio insights. The implication is not mass redundancy but a dramatic compression of analyst hours per deal, raising output expectations and reshaping what junior finance roles look like.",
+      "headline": "AI Agents Are Beginning to Automate Complex Financial Research Workflows",
+      "summary": "A new generation of autonomous AI agents — systems that can plan, execute multi-step tasks, and use external tools — is moving from research labs into financial services. Firms including JPMorgan, Bloomberg, and several hedge funds are deploying agentic systems that can retrieve live market data, synthesize earnings call transcripts, run quantitative screens, and draft investment memos with minimal human prompting. Unlike basic large language models used for Q&A, these agents operate in loops: they evaluate intermediate outputs, adjust their approach, and call APIs or databases iteratively until a task is completed. The shift represents a qualitative change from AI as a writing assistant to AI as an autonomous analytical co-worker.",
       "concepts": [
         {
-          "term": "Multi-Agent AI System",
-          "definition": "A network of distinct AI models, each specialized for a subtask (e.g., data retrieval, drafting, compliance checking), that coordinate autonomously to complete complex, multi-step workflows — analogous to a virtual analyst team."
+          "term": "Agentic AI",
+          "definition": "AI systems that autonomously break down complex goals into sub-tasks, use tools like web search or code execution, and iterate toward a solution — analogous to giving an AI a research brief rather than a single question."
         },
         {
           "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where an AI model fetches relevant, up-to-date documents or data (e.g., filings, market data, internal reports) before generating a response, dramatically improving factual accuracy in financial analysis tasks."
+          "definition": "A technique where an AI model fetches relevant external documents or data at query time before generating a response, allowing financial analysts to ground AI outputs in up-to-date filings, prices, or research rather than relying on static training data."
         },
         {
-          "term": "Human-in-the-Loop (HITL)",
-          "definition": "A workflow design principle where AI handles routine processing autonomously but escalates ambiguous, high-stakes, or novel decisions to a human reviewer — the dominant deployment model in regulated financial environments."
+          "term": "Tool Calling / Function Calling",
+          "definition": "A capability that allows AI models to invoke external APIs, run Python scripts, or query databases mid-conversation, enabling tasks like pulling live bond yields or running a DCF model directly within an AI workflow."
         }
       ],
-      "career_insight": "Finance professionals who understand how to design, prompt, and audit AI agent workflows — not just use AI tools passively — will command significant premiums in hiring. The critical skill shift is from raw technical execution (building models, running screens) toward judgment-intensive work: validating AI outputs, structuring the right questions, and managing model risk. CFA and FRM charterholders who layer AI fluency onto their domain expertise are increasingly the profile sought by both buy-side and sell-side firms."
+      "career_insight": "Risk managers and analysts who can design, evaluate, and supervise AI agent workflows — rather than simply use AI as a chatbot — will command a significant premium in hiring over the next three to five years. The critical skill is not prompt engineering alone, but understanding how to structure complex financial problems into agent-compatible task graphs, validate AI-generated outputs for accuracy, and govern systems that act with increasing autonomy. Professionals who combine domain expertise in credit, rates, or equities with working knowledge of Python and AI tooling will be exceptionally well-positioned."
     },
     "error": false,
-    "market_sentiment": "Risk appetite is cautiously constructive this morning as markets digest a resilient US labor market print against a backdrop of moderating core PCE, keeping the Fed firmly in 'higher for longer' mode through mid-year. The Treasury curve has steepened modestly, with the 10-year yield hovering near 4.55%, reflecting ongoing term premium rebuilding as fiscal concerns resurface ahead of the debt ceiling debate. Equity flows favor defensive growth — mega-cap tech and healthcare — while credit spreads in investment grade remain tight, though leveraged loan markets show early signs of spread widening that warrant monitoring by credit risk managers."
+    "market_sentiment": "Global risk assets are navigating a complex macro backdrop this week as markets weigh resilient U.S. labor data against softening manufacturing PMIs in the eurozone and persistent disinflation signals out of China — a trifecta keeping the Fed on a higher-for-longer trajectory while the ECB tilts toward earlier easing. Treasury yields remain range-bound in the 4.40–4.60% corridor on the 10-year as the market debates whether Q3 earnings season can justify stretched equity multiples, with the S&P 500 trading near 21x forward earnings. EM FX is under modest pressure from a firmer dollar, while credit spreads in investment grade remain historically tight, suggesting complacency that could unwind sharply on any macro surprise."
   }
 }
