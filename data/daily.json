@@ -1,38 +1,38 @@
 {
-  "generated_at": "7:39 PM UTC",
-  "date": "Sunday, November 29, 2026",
+  "generated_at": "12:33 AM UTC",
+  "date": "Tuesday, December 1, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 61,
-    "feels_like_f": 59,
-    "high_f": 63,
-    "low_f": 60,
-    "description": "Broken Clouds",
-    "icon": "☁️",
-    "humidity": 50,
-    "wind_mph": 11,
+    "temp_f": 49,
+    "feels_like_f": 47,
+    "high_f": 53,
+    "low_f": 44,
+    "description": "Few Clouds",
+    "icon": "🌤️",
+    "humidity": 72,
+    "wind_mph": 6,
     "forecast": [
       {
-        "day": "Mon",
+        "day": "Wed",
+        "icon": "🌤️",
+        "high": 36,
+        "low": 36,
+        "description": "Few Clouds"
+      },
+      {
+        "day": "Thu",
         "icon": "⛅",
-        "high": 46,
-        "low": 46,
+        "high": 40,
+        "low": 40,
         "description": "Scattered Clouds"
       },
       {
-        "day": "Tue",
-        "icon": "☀️",
-        "high": 37,
-        "low": 37,
-        "description": "Clear Sky"
-      },
-      {
-        "day": "Wed",
-        "icon": "☀️",
-        "high": 36,
-        "low": 36,
-        "description": "Clear Sky"
+        "day": "Fri",
+        "icon": "🌧️",
+        "high": 57,
+        "low": 57,
+        "description": "Light Rain"
       }
     ]
   },
@@ -43,9 +43,9 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 728.32,
-        "change": 11.62,
-        "change_pct": 1.62,
+        "price": 732.92,
+        "change": 4.6,
+        "change_pct": 0.63,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -54,10 +54,10 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 358.54,
-        "change": 2.96,
-        "change_pct": 0.83,
-        "up": true,
+        "price": 354,
+        "change": -4.54,
+        "change_pct": -1.27,
+        "up": false,
         "is_crypto": false,
         "error": false
       },
@@ -65,9 +65,9 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 150.49,
-        "change": 1.19,
-        "change_pct": 0.8,
+        "price": 152.55,
+        "change": 2.06,
+        "change_pct": 1.37,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 400,
-        "change": 19.86,
-        "change_pct": 5.22,
+        "price": 413.73,
+        "change": 13.73,
+        "change_pct": 3.43,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -87,10 +87,10 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 60441.01,
-        "change": 1128.67,
-        "change_pct": 1.9,
-        "up": true,
+        "price": 59520.14,
+        "change": -487.73,
+        "change_pct": -0.81,
+        "up": false,
         "is_crypto": true,
         "error": false
       },
@@ -98,9 +98,9 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1667.94,
-        "change": 23.09,
-        "change_pct": 1.4,
+        "price": 1659.94,
+        "change": 2.98,
+        "change_pct": 0.18,
         "up": true,
         "is_crypto": true,
         "error": false
@@ -111,67 +111,59 @@
     "error": false,
     "articles": [
       {
-        "title": "DWP confirms confirms cyber attack forced it to take pension and benefits systems offline - BBC",
-        "source": "BBC News",
-        "url": "https://www.bbc.com/news/articles/cmlyeqd14d7qo",
-        "description": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
-        "published": "7:51 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "‘Triggered’ tech leaders wanted Jensen Huang back. They called JD Vance. - The Washington Post",
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/",
-        "description": "A group of tech leaders who felt top CEOs had been wronged mobilized to fight back when Jensen Huang was forced to step down -- and took their case all the way to the White House.",
-        "published": "6:00 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "You need to replace your sneakers every 6 months — 37+ Black Friday sneaker deals to shop now - NBC News",
-        "source": "NBC News",
-        "url": "https://www.nbcnews.com/select/shopping/black-friday-sneaker-deals-2026-rcna611438",
-        "description": "Find the best 2025 Black Friday deals on shoes and sneakers from brands like Nike, On, and more.",
-        "published": "5:55 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "I’m tracking the best Apple Black Friday deals still live on AirPods, MacBooks, Apple Watch and more - Tom's Guide",
-        "source": "Tom's Guide",
-        "url": "https://www.tomsguide.com/live/news/apple-black-friday-deals-still-available-saturday-november-28-2026",
-        "description": "Snag these Apple deals while you still can!",
-        "published": "8:01 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "Saturday pre-orders – Enact the Great Plan - Warhammer Community",
-        "source": "Warhammer-community.com",
-        "url": "https://www.warhammer-community.com/articles/2ikxasp2/saturday-pre-orders-enact-the-great-plan",
-        "description": "New Seraphon are now available for pre-order.",
-        "published": "5:57 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "You can get a Pixel 11 Pro for what flagship phones used to cost - The Verge",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-        "description": "Black Friday is taking a bit of the sting out of phone price increases, and Google’s latest Pixel phones are a great buy.",
-        "published": "5:15 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "College football scores, live updates: USC vs. UCLA, Georgia vs. Georgias Tech and more - Yahoo Sports",
+        "title": "Amazon Black Friday deals: These 50+ sales are still live from Apple, Yeti, Ninja, Ring, KitchenAid and more - Yahoo",
         "source": "Yahoo Entertainment",
-        "url": "https://sports.yahoo.com/college-football/live/college-football-scores-live-updates-usc-vs-ucla-georgia-vs-georgia-tech-and-more-204633889.html",
-        "description": "Follow along below for updates, highlights and analysis on all the key games Saturday.",
-        "published": "8:31 PM UTC",
+        "url": "https://shopping.yahoo.com/deals/breaking-news/live/amazon-black-friday-deals-these-50-sales-are-still-live-from-apple-yeti-ninja-ring-kitchenaid-and-more-130356903.html",
+        "description": "Some favorite scores? A Hanes hoodie for just $7, an Amazon 4K Fire Stick for nearly 60% off and so many more Black Friday deals.",
+        "published": "12:46 AM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "Jensen Huang goes before Congress this week. Here’s what lawmakers want to know. - The Washington Post",
+        "source": "The Washington Post",
+        "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/",
+        "description": "The newly reinstated Nvidia CEO is set to sit for transcribed interviews Tuesday with three House committees, followed by a public hearing Thursday.",
+        "published": "12:33 AM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates - CNBC",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+        "description": "The Nasdaq Composite surged 6.7% last week.",
+        "published": "12:23 AM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "Cyber Monday savings just landed on new AirTags, AirPods, Macs and iPads - CNN",
+        "source": "CNN",
+        "url": "https://www.cnn.com/cnn-underscored/deals/apple-cyber-monday-deals-2026-11-29",
+        "description": "Apple products, including AirPods, AirTags, iPads, MacBooks and official accessories, are still on sale for Cyber Monday.",
+        "published": "10:40 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry - Fox Business",
+        "source": "Fox Business",
+        "url": "https://www.foxbusiness.com/media/gta-vis-3-79-billion-debut-signals-stunning-shift-americas-entertainment-industry",
+        "description": "\"Grand Theft Auto VI\" earned nearly $4 billion in 24 hours ahead of the holidays, as industry experts say video games now out-earn movies with 212 million Americans playing weekly.",
+        "published": "10:23 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "Anthony Richardson makes most of starting nod, ignites Colts' offense in loss - ESPN",
+        "source": "ESPN",
+        "url": "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
+        "description": "In his first start of the season, quarterback Anthony Richardson Sr., a former first-round pick, gave the Colts their largest offensive spark in weeks, leading Indianapolis to a tie for its season hig",
+        "published": "12:14 AM UTC",
         "category": "General"
       },
       {
-        "title": "Michigan Wolverines football at Ohio State Buckeyes: Live updates - The Detroit News",
-        "source": "The Detroit News",
-        "url": "https://www.detroitnews.com/story/sports/college/university-michigan/2026/11/28/michigan-wolverines-football-at-ohio-state-buckeyes-live-updates--live/92921170007/",
-        "description": "Follow along here as Michigan takes on Ohio State in a showdown between bitter rivals.",
-        "published": "8:30 PM UTC",
+        "title": "Under pressure from U.S., Israel approves Gaza peace force deployment - Axios",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+        "description": "It's an important initial step, but Israel would also need to agree to a two-week ceasefire, which it has refused to do.",
+        "published": "10:39 PM UTC",
         "category": "General"
       }
     ]
@@ -180,93 +172,93 @@
     "error": false,
     "matches": [
       {
-        "home": "Leeds United",
-        "away": "Coventry City",
-        "home_score": 3,
-        "away_score": 0,
-        "status": "FINISHED",
-        "time": "3:00 PM UTC",
-        "date": "Nov 28",
+        "home": "Coventry City",
+        "away": "Ipswich Town",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "8:00 PM UTC",
+        "date": "Dec 1",
         "highlighted": false
       },
       {
-        "home": "Man United",
-        "away": "Brentford",
-        "home_score": 0,
-        "away_score": 4,
-        "status": "FINISHED",
-        "time": "3:00 PM UTC",
-        "date": "Nov 28",
+        "home": "Liverpool",
+        "away": "Sunderland",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "7:30 PM UTC",
+        "date": "Dec 2",
         "highlighted": false
       },
       {
-        "home": "Ipswich Town",
-        "away": "Aston Villa",
-        "home_score": 2,
-        "away_score": 2,
-        "status": "FINISHED",
-        "time": "5:30 PM UTC",
-        "date": "Nov 28",
+        "home": "Hull City",
+        "away": "Nottingham",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "7:30 PM UTC",
+        "date": "Dec 2",
         "highlighted": false
       },
       {
-        "home": "Everton",
-        "away": "Liverpool",
-        "home_score": 1,
-        "away_score": 1,
-        "status": "FINISHED",
-        "time": "12:00 PM UTC",
-        "date": "Nov 29",
+        "home": "Chelsea",
+        "away": "Crystal Palace",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "7:30 PM UTC",
+        "date": "Dec 2",
         "highlighted": false
       },
       {
-        "home": "Fulham",
-        "away": "Bournemouth",
-        "home_score": 1,
-        "away_score": 2,
-        "status": "FINISHED",
-        "time": "2:05 PM UTC",
-        "date": "Nov 29",
+        "home": "Man City",
+        "away": "Leeds United",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "7:30 PM UTC",
+        "date": "Dec 2",
         "highlighted": false
       },
       {
-        "home": "Brighton Hove",
-        "away": "Newcastle",
-        "home_score": 0,
-        "away_score": 1,
-        "status": "FINISHED",
-        "time": "2:05 PM UTC",
-        "date": "Nov 29",
+        "home": "Aston Villa",
+        "away": "Everton",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "8:15 PM UTC",
+        "date": "Dec 2",
         "highlighted": false
       },
       {
-        "home": "Sunderland",
-        "away": "Tottenham",
-        "home_score": 0,
-        "away_score": 2,
-        "status": "FINISHED",
-        "time": "2:05 PM UTC",
-        "date": "Nov 29",
+        "home": "Brentford",
+        "away": "Arsenal",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "8:15 PM UTC",
+        "date": "Dec 2",
         "highlighted": false
       },
       {
-        "home": "Crystal Palace",
-        "away": "Hull City",
-        "home_score": 2,
-        "away_score": 3,
-        "status": "FINISHED",
-        "time": "2:05 PM UTC",
-        "date": "Nov 29",
+        "home": "Newcastle",
+        "away": "Man United",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "8:15 PM UTC",
+        "date": "Dec 2",
         "highlighted": false
       },
       {
-        "home": "Arsenal",
-        "away": "Man City",
-        "home_score": 2,
-        "away_score": 2,
-        "status": "FINISHED",
-        "time": "4:30 PM UTC",
-        "date": "Nov 29",
+        "home": "Bournemouth",
+        "away": "Brighton Hove",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "8:15 PM UTC",
+        "date": "Dec 2",
         "highlighted": false
       }
     ],
@@ -342,30 +334,30 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Arsenal Revive Interest in Bundesliga Midfielder Ahead of January Window",
-        "summary": "Arsenal's recruitment team are reported to have sent scouts to monitor a highly-rated central midfielder in the Bundesliga, with Mikel Arteta keen to add creative depth following a congested fixture run. Personal terms are said to be an obstacle, with the player seeking wages that would strain Arsenal's financial fair play calculations.",
+        "headline": "Arsenal Revive Interest in Sporting CP Midfielder Viktor Gyökeres",
+        "summary": "Arsenal are reported to have reopened discussions around a summer move for Swedish striker Viktor Gyökeres, with Sporting CP holding firm on a release clause believed to be in the region of €100 million. Mikel Arteta is understood to view a clinical center-forward as the missing piece in Arsenal's title push.",
         "clubs": [
           "Arsenal",
-          "Bayer Leverkusen"
+          "Sporting CP"
         ]
       },
       {
-        "headline": "Manchester City Target Napoli Striker as Haaland Rotation Option",
-        "summary": "Manchester City are reportedly weighing a move for Napoli's clinical centre-forward to provide Erling Haaland with rotation cover across a grueling schedule of Premier League, Champions League, and domestic cup commitments. Napoli are believed to value the player at around £60 million and are reluctant to sell mid-season.",
+        "headline": "Manchester United Target Bournemouth's Antoine Semenyo as Rashford Replacement Option",
+        "summary": "With Marcus Rashford's future at Old Trafford uncertain, United's recruitment team has scouted Bournemouth winger Antoine Semenyo extensively, impressed by his pace, directness, and consistency in the Premier League this season. A deal could be structured around the £40–50 million range.",
         "clubs": [
-          "Manchester City",
-          "Napoli"
+          "Manchester United",
+          "Bournemouth"
         ]
       }
     ],
     "match_preview": {
       "home": "Liverpool",
-      "away": "Chelsea",
+      "away": "Manchester City",
       "date": "Sunday, 3:00 PM GMT",
-      "preview": "Anfield hosts one of the Premier League's most anticipated fixtures of the month as title-chasing Liverpool welcome a resurgent Chelsea side that has won five of their last seven league outings. Liverpool's relentless high press will be tested by Chelsea's quick transitions, with Enzo Maresca's side showing increased tactical discipline after a difficult start to the season. The result could have significant implications at both ends of the table — Liverpool protecting a slender lead at the summit, Chelsea desperate to keep pace in the European places.",
+      "preview": "Anfield braces for the fixture of the season as title-chasing Liverpool host Manchester City in what could be a defining six-pointer in the Premier League title race. Liverpool arrive in supreme form, buoyed by Mohamed Salah's relentless output and a high press that has dismantled every side this calendar year, while City must respond after back-to-back draws have allowed the gap to narrow at the top. Pep Guardiola's selection decisions in midfield — particularly around the fitness of Rodri — will be the subplot that shapes the tactical battle at a raucous Anfield.",
       "key_players": [
         "Mohamed Salah",
-        "Cole Palmer",
+        "Erling Haaland",
         "Virgil van Dijk"
       ]
     },
@@ -373,77 +365,77 @@
       {
         "player": "Rodri",
         "team": "Manchester City",
-        "status": "Out",
-        "return": "Long-term absence — not expected back until late spring at earliest"
+        "status": "Doubtful",
+        "return": "Being assessed ahead of weekend; return uncertain"
       },
       {
-        "player": "Raheem Sterling",
-        "team": "Chelsea",
-        "status": "Doubtful",
-        "return": "Being assessed ahead of the weekend fixture, possible return in 7-10 days"
+        "player": "Alisson Becker",
+        "team": "Liverpool",
+        "status": "Recovering",
+        "return": "Expected back within 2–3 weeks; Kelleher to deputize"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "FRM Part 2",
-      "topic": "Credit Risk",
-      "question": "A risk manager is evaluating the credit valuation adjustment (CVA) for an interest rate swap with a counterparty rated BB. The expected exposure (EE) profile is hump-shaped, peaking at year 3 of a 7-year swap. Which of the following statements best explains why wrong-way risk would be particularly concerning in this context?",
+      "exam": "CFA Level 2",
+      "topic": "Fixed Income — Interest Rate Risk & Convexity",
+      "question": "A portfolio manager holds a bond with a modified duration of 7.2 and convexity of 85. If interest rates rise by 150 basis points, which of the following best estimates the percentage price change of the bond?",
       "options": {
-        "A": "Wrong-way risk arises when the counterparty's probability of default is negatively correlated with the exposure, reducing CVA below its base estimate.",
-        "B": "Wrong-way risk arises when the counterparty's probability of default is positively correlated with the exposure, causing CVA to be understated if the correlation is ignored.",
-        "C": "Wrong-way risk is only relevant for commodity derivatives and does not materially affect interest rate swap CVA calculations.",
-        "D": "Wrong-way risk causes the loss given default to increase independently of the exposure profile, requiring a separate LGD adjustment in the CVA formula."
+        "A": "−10.80%",
+        "B": "−9.84%",
+        "C": "−10.80% + 0.96% = −9.84%",
+        "D": "−10.80% + 1.91% = −8.89%"
       },
-      "correct": "B",
-      "explanation": "Wrong-way risk (WWR) occurs when the counterparty's credit quality deteriorates precisely when the exposure to that counterparty is highest — a positive correlation between default probability and exposure. In such scenarios, standard CVA models that assume independence between PD and EE will systematically understate the true credit risk. For a BB-rated counterparty on an interest rate swap, if rising rates simultaneously increase the mark-to-market exposure and stress the counterparty's balance sheet, the realized CVA could be significantly higher than the independent model suggests. Regulators under Basel III require specific capital add-ons for WWR, recognizing this underestimation risk."
+      "correct": "C",
+      "explanation": "The full price change approximation uses both duration and convexity: %ΔP ≈ (−Modified Duration × ΔY) + (0.5 × Convexity × ΔY²). The duration effect is −7.2 × 0.015 = −10.80%. The convexity adjustment is 0.5 × 85 × (0.015)² = 0.5 × 85 × 0.000225 = +0.96%. The combined estimate is −9.84%. Convexity always adds value to the bond price relative to the linear duration estimate, regardless of the direction of rate change."
     },
     "finance_topic": {
-      "title": "Basis Risk in Fixed Income Hedging",
-      "subtitle": "Why hedges that look perfect on paper can still leave portfolios dangerously exposed to residual losses.",
+      "title": "Duration Mismatch Risk in Pension Funds",
+      "subtitle": "How a gap between asset and liability durations can silently erode a pension fund's funded status during rate cycles.",
       "paragraphs": [
-        "Basis risk is the risk that the price relationship between a hedging instrument and the underlying asset position changes unexpectedly, causing the hedge to perform differently than anticipated. In fixed income markets, basis risk typically arises because the bond or loan being hedged does not move in perfect lockstep with the futures contract, interest rate swap, or CDS used to offset the risk. The 'basis' is simply the difference between the spot price of the asset being hedged and the price of the hedging instrument, and any change in this spread represents profit or loss not captured by the hedge ratio.",
-        "A vivid real-world example emerged during the 2023 regional banking crisis in the United States. Banks such as Silicon Valley Bank had hedged their held-to-maturity Treasury portfolios using instruments tied to shorter-duration benchmarks, while their actual securities had significantly longer durations. As the Federal Reserve aggressively hiked rates, the mismatch in duration basis caused hedge performance to diverge sharply from asset losses. Additionally, the spread between agency MBS — a large component of their portfolios — and benchmark Treasury futures widened dramatically, compounding basis losses. What appeared to be a hedged book was, in fact, exposed to substantial residual risk.",
-        "For portfolio managers and risk managers alike, basis risk demands rigorous ongoing monitoring rather than a 'set and forget' hedge. Key mitigation strategies include selecting hedging instruments with the highest possible correlation to the underlying, regularly recalculating hedge ratios as market conditions evolve, and stress-testing the hedge under scenarios where historical correlations break down — particularly during liquidity crises when basis can widen violently. Basis risk is often invisible in calm markets but becomes the dominant risk in exactly the environments where protection is most needed."
+        "Duration mismatch occurs when the interest rate sensitivity of a pension fund's assets differs materially from the sensitivity of its liabilities. Pension liabilities — the present value of future benefit payments — are typically long-duration instruments, often exceeding 15–20 years in duration. If the fund's assets are invested in shorter-duration instruments, a decline in interest rates will inflate the value of liabilities far more than it inflates asset values, widening the funding gap and deteriorating the fund's funded ratio.",
+        "This dynamic played out dramatically during the 2020–2021 low-rate environment, where many corporate defined-benefit plans saw their liability values surge even as equity markets recovered. Conversely, the sharp rate rises of 2022–2023 provided unexpected relief to underfunded schemes — particularly in the UK, where rising gilt yields improved funded ratios so rapidly that many schemes accelerated their journey toward buyout. However, UK LDI (Liability-Driven Investing) funds that used leveraged gilt positions faced a liquidity crisis in September 2022 when yields spiked, triggering margin calls and a near-systemic event that required Bank of England intervention.",
+        "For risk managers and CIOs, managing duration mismatch is not simply about matching numbers — it requires dynamic hedging strategies, liquidity stress-testing of collateral pools, and clear governance around acceptable mismatch bands. The LDI crisis demonstrated that leverage amplifies duration management into a liquidity risk problem, and that assumptions about orderly markets cannot be taken for granted when long-duration assets are sold under distress."
       ],
       "key_takeaways": [
-        "Basis risk is the residual exposure that remains even after hedging, arising from imperfect correlation between the hedge instrument and the underlying asset.",
-        "Basis can widen dramatically during market stress, turning a seemingly effective hedge into a source of unexpected loss — as demonstrated by bank failures in 2023.",
-        "Effective hedge management requires continuous recalibration of hedge ratios, instrument selection based on correlation analysis, and scenario testing for basis breakdown."
+        "A pension fund's funded status is acutely sensitive to rate moves when asset duration is shorter than liability duration — a 1% rate drop can widen deficits by hundreds of millions in large schemes.",
+        "Liability-Driven Investing (LDI) aims to close duration gaps, but leverage within LDI strategies introduces collateral and liquidity risks that must be stress-tested against non-linear rate scenarios.",
+        "The 2022 UK LDI crisis is now a canonical case study in how asset-liability management, leverage, and market liquidity interact — risk managers must model tail scenarios, not just parallel rate shifts."
       ]
     },
     "japanese": {
-      "word": "約束",
-      "reading": "yakusoku",
-      "meaning": "promise, appointment, commitment",
+      "word": "貯金",
+      "reading": "chokin",
+      "meaning": "savings; money saved up",
       "part_of_speech": "noun",
-      "example_jp": "明日の会議に行く約束をしました。",
-      "example_romaji": "Ashita no kaigi ni iku yakusoku wo shimashita.",
-      "example_en": "I made a promise to go to tomorrow's meeting.",
-      "grammar_point": "〜をしました (noun + を + shimashita)",
-      "grammar_explanation": "In Japanese, many actions that involve making or doing something are expressed by pairing a noun with the verb する (suru, 'to do'). Here, 約束をする means 'to make a promise,' and をしました is the polite past tense form, making the sentence sound natural and formal.",
-      "memory_tip": "Think of 'yaku-soku' as 'your word is a binding contract' — in Japanese culture, a 約束 carries real social weight, like a legally binding promise between two professionals."
+      "example_jp": "毎月、給料の一部を貯金しています。",
+      "example_romaji": "Maitsuki, kyuuryou no ichibu wo chokin shite imasu.",
+      "example_en": "Every month, I save a portion of my salary.",
+      "grammar_point": "〜ています (ongoing action/habit)",
+      "grammar_explanation": "〜ています is attached to the te-form of a verb to express either an action currently in progress or a habitual/repeated action. In this sentence, 'chokin shite imasu' means saving is a regular, ongoing habit — not just something happening right now.",
+      "memory_tip": "Think of 'chokin' as 'choking' your spending — you squeeze your wallet tight to hold onto your money. The 'cho' sounds like 'store,' and 'kin' means gold/money in many kanji compounds."
     },
     "ai_strategy": {
-      "headline": "AI Agents Are Quietly Automating the Junior Analyst Workflow in Finance",
-      "summary": "A new generation of autonomous AI agents — systems capable of planning, executing multi-step tasks, and using external tools without constant human input — is beginning to reshape entry-level finance work. Firms including Goldman Sachs, Morgan Stanley, and several quant hedge funds are deploying agent-based systems that can retrieve financial data, run valuation models, synthesize earnings transcripts, and produce first-draft research memos with minimal human oversight. Unlike chatbots that respond to single prompts, these agents operate in loops, checking their own outputs and iterating toward a goal. The implication is not mass immediate displacement but a significant compression of the analyst-to-output ratio, with senior professionals expected to supervise and critically evaluate AI-generated work rather than produce raw analysis themselves.",
+      "headline": "AI Agents Are Quietly Automating Core Functions Inside Investment Banks",
+      "summary": "Major financial institutions including JPMorgan, Goldman Sachs, and Morgan Stanley are moving beyond AI copilots toward autonomous AI agents capable of executing multi-step workflows — from drafting credit memos to running scenario analyses and routing compliance reviews. Unlike chatbots that answer single queries, agents can plan, use tools, call APIs, and iterate toward a goal with minimal human intervention. Goldman's internal platform 'GS AI' reportedly handles thousands of developer tasks daily, while JPMorgan's LLM Suite is being extended toward agentic capabilities in research and risk. The shift from assistant to agent is architecturally and strategically significant: it changes headcount planning, audit trails, and liability frameworks across front, middle, and back office functions.",
       "concepts": [
         {
           "term": "Agentic AI",
-          "definition": "AI systems that autonomously plan and execute sequences of tasks — such as pulling market data, running a DCF model, and drafting a memo — without needing a human prompt at every step, acting more like a junior employee than a calculator."
+          "definition": "AI systems that autonomously plan and execute sequences of actions to complete a goal — in finance, this means an agent could independently gather data, run a DCF model, check compliance flags, and produce a draft report without step-by-step human instruction."
         },
         {
           "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where an AI model searches a live or proprietary database (e.g., SEC filings, Bloomberg data, internal risk reports) before generating a response, ensuring outputs are grounded in current, firm-specific information rather than stale training data."
+          "definition": "A technique where an AI model is connected to a live or proprietary knowledge base, allowing it to pull in current documents, filings, or internal data before generating responses — critical for keeping financial AI outputs grounded in real, up-to-date information rather than hallucinated facts."
         },
         {
-          "term": "Hallucination Risk",
-          "definition": "The tendency of large language models to generate plausible-sounding but factually incorrect information — a critical failure mode in finance where a fabricated revenue figure or misquoted covenant could drive material misanalysis or regulatory breach."
+          "term": "Human-in-the-Loop (HITL)",
+          "definition": "A design principle where AI systems pause at defined checkpoints to seek human approval before proceeding — particularly important in regulated finance workflows where model outputs affect credit decisions, trade execution, or client communications."
         }
       ],
-      "career_insight": "Finance professionals who will thrive are those who treat AI agents as junior staff to be supervised, challenged, and corrected — which requires deep domain expertise to spot when an AI is confidently wrong. The most valuable skills are shifting from raw data processing toward critical judgment, model governance, and the ability to frame high-quality prompts and workflows that extract reliable output from AI systems. Roles in model risk management, AI audit, and 'AI-augmented' research are growing fastest across buy-side and sell-side institutions."
+      "career_insight": "Finance professionals who understand how to design, supervise, and audit AI agent workflows will command a significant premium over those who merely use AI tools passively. The highest-value skill set emerging is not prompt writing, but rather the ability to define clear task boundaries for agents, evaluate output quality, and build governance frameworks that satisfy regulators — combining domain expertise with enough technical fluency to work alongside AI engineers."
     },
     "error": false,
-    "market_sentiment": "Risk appetite remains tentative this morning as markets digest a persistent divergence in central bank trajectories — the Fed holding restrictive policy longer than many had priced, while the ECB edges toward its next cut amid softening eurozone PMIs. US Treasury yields are drifting higher at the long end, flattening the curve and reigniting duration concerns for fixed income portfolios that underweighted tail risk. Equity markets face a bifurcated narrative: mega-cap AI-linked names continue to attract flows on earnings optimism, while small-caps and rate-sensitive sectors — REITs, utilities, regional banks — remain under pressure, suggesting a market that is still far from pricing a soft landing with any conviction."
+    "market_sentiment": "Global risk appetite remains cautiously constructive this week as markets digest a resilient U.S. labor market print against a backdrop of moderating core inflation, keeping the Fed's 'higher for longer' narrative alive but softening expectations for further hikes. The dollar is firming modestly, pressuring EM currencies and commodities, while front-end Treasury yields stay elevated — compressing the equity risk premium and keeping multiple expansion limited in growth names. In Europe, sluggish PMI data out of Germany continues to reinforce the stagflationary narrative, with the ECB caught between a weakening real economy and sticky services inflation; credit spreads have widened marginally in periphery sovereigns, worth monitoring heading into the next ECB decision."
   }
 }
