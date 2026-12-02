@@ -1,38 +1,38 @@
 {
-  "generated_at": "12:33 AM UTC",
-  "date": "Tuesday, December 1, 2026",
+  "generated_at": "9:38 AM UTC",
+  "date": "Wednesday, December 2, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 49,
-    "feels_like_f": 47,
-    "high_f": 53,
-    "low_f": 44,
-    "description": "Few Clouds",
-    "icon": "🌤️",
-    "humidity": 72,
-    "wind_mph": 6,
+    "temp_f": 35,
+    "feels_like_f": 31,
+    "high_f": 37,
+    "low_f": 34,
+    "description": "Clear Sky",
+    "icon": "☀️",
+    "humidity": 96,
+    "wind_mph": 5,
     "forecast": [
       {
-        "day": "Wed",
-        "icon": "🌤️",
-        "high": 36,
-        "low": 36,
-        "description": "Few Clouds"
-      },
-      {
         "day": "Thu",
-        "icon": "⛅",
-        "high": 40,
-        "low": 40,
-        "description": "Scattered Clouds"
+        "icon": "☀️",
+        "high": 33,
+        "low": 33,
+        "description": "Clear Sky"
       },
       {
         "day": "Fri",
         "icon": "🌧️",
-        "high": 57,
-        "low": 57,
+        "high": 56,
+        "low": 56,
         "description": "Light Rain"
+      },
+      {
+        "day": "Sat",
+        "icon": "☁️",
+        "high": 64,
+        "low": 64,
+        "description": "Overcast Clouds"
       }
     ]
   },
@@ -43,9 +43,9 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 732.92,
-        "change": 4.6,
-        "change_pct": 0.63,
+        "price": 739.05,
+        "change": 6.13,
+        "change_pct": 0.84,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -54,9 +54,9 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 354,
-        "change": -4.54,
-        "change_pct": -1.27,
+        "price": 351.19,
+        "change": -2.81,
+        "change_pct": -0.79,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -65,9 +65,9 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 152.55,
-        "change": 2.06,
-        "change_pct": 1.37,
+        "price": 156.67,
+        "change": 4.12,
+        "change_pct": 2.7,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 413.73,
-        "change": 13.73,
-        "change_pct": 3.43,
+        "price": 424.46,
+        "change": 10.73,
+        "change_pct": 2.59,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -87,9 +87,9 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 59520.14,
-        "change": -487.73,
-        "change_pct": -0.81,
+        "price": 59810.71,
+        "change": -1365.77,
+        "change_pct": -2.23,
         "up": false,
         "is_crypto": true,
         "error": false
@@ -98,10 +98,10 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1659.94,
-        "change": 2.98,
-        "change_pct": 0.18,
-        "up": true,
+        "price": 1672.2,
+        "change": -36.76,
+        "change_pct": -2.15,
+        "up": false,
         "is_crypto": true,
         "error": false
       }
@@ -111,59 +111,67 @@
     "error": false,
     "articles": [
       {
-        "title": "Amazon Black Friday deals: These 50+ sales are still live from Apple, Yeti, Ninja, Ring, KitchenAid and more - Yahoo",
-        "source": "Yahoo Entertainment",
-        "url": "https://shopping.yahoo.com/deals/breaking-news/live/amazon-black-friday-deals-these-50-sales-are-still-live-from-apple-yeti-ninja-ring-kitchenaid-and-more-130356903.html",
-        "description": "Some favorite scores? A Hanes hoodie for just $7, an Amazon 4K Fire Stick for nearly 60% off and so many more Black Friday deals.",
-        "published": "12:46 AM UTC",
+        "title": "OpenAI investor doubts grow over valuation and cash needs - Financial Times",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6\\\\u003d1",
+        "description": "ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target",
+        "published": "5:09 AM UTC",
         "category": "Business"
       },
       {
-        "title": "Jensen Huang goes before Congress this week. Here’s what lawmakers want to know. - The Washington Post",
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/",
-        "description": "The newly reinstated Nvidia CEO is set to sit for transcribed interviews Tuesday with three House committees, followed by a public hearing Thursday.",
-        "published": "12:33 AM UTC",
+        "title": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag - Investing.com",
+        "source": "Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-chip-demand-lifts-korea-taiwan-china-shares-lag-5057349",
+        "description": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
+        "published": "3:22 AM UTC",
         "category": "Business"
       },
       {
-        "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates - CNBC",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-        "description": "The Nasdaq Composite surged 6.7% last week.",
-        "published": "12:23 AM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "Cyber Monday savings just landed on new AirTags, AirPods, Macs and iPads - CNN",
-        "source": "CNN",
-        "url": "https://www.cnn.com/cnn-underscored/deals/apple-cyber-monday-deals-2026-11-29",
-        "description": "Apple products, including AirPods, AirTags, iPads, MacBooks and official accessories, are still on sale for Cyber Monday.",
-        "published": "10:40 PM UTC",
+        "title": "Cyber Monday Laptop Deals Are Here: Save Hundreds on Acer, Asus, Dell, HP, Samsung, and More - PCMag",
+        "source": "PCMag.com",
+        "url": "https://www.pcmag.com/news/laptop-deals-acer-asus-dell-hp-samsung-cyber-monday-2026",
+        "description": "We've got massive price cuts on tons of different laptops for the holiday shopping weekend, including big discounts on top-rated models.",
+        "published": "5:36 AM UTC",
         "category": "Technology"
       },
       {
-        "title": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry - Fox Business",
-        "source": "Fox Business",
-        "url": "https://www.foxbusiness.com/media/gta-vis-3-79-billion-debut-signals-stunning-shift-americas-entertainment-industry",
-        "description": "\"Grand Theft Auto VI\" earned nearly $4 billion in 24 hours ahead of the holidays, as industry experts say video games now out-earn movies with 212 million Americans playing weekly.",
-        "published": "10:23 PM UTC",
+        "title": "If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed] - 9to5Mac",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update/",
+        "description": "Google Authenticator version 5.2.2 crashes on launch for many iPhone and iPad users. Here’s what to do in the meantime.",
+        "published": "2:46 AM UTC",
         "category": "Technology"
       },
       {
-        "title": "Anthony Richardson makes most of starting nod, ignites Colts' offense in loss - ESPN",
-        "source": "ESPN",
-        "url": "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
-        "description": "In his first start of the season, quarterback Anthony Richardson Sr., a former first-round pick, gave the Colts their largest offensive spark in weeks, leading Indianapolis to a tie for its season hig",
-        "published": "12:14 AM UTC",
+        "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out - The Verge",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
+        "description": "Here, we’ve rounded up the best Cyber Monday Nintendo Switch 2 deals still available, including discounts on console bundles, games, controllers, and other gear.",
+        "published": "2:46 AM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "Ravens great Haloti Ngata dies at 42 - NBC Sports",
+        "source": "NBCSports.com",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-great-haloti-ngata-dies-at-42",
+        "description": "Haloti Ngata, an All-Pro defensive lineman and one of the stalwarts of a Super Bowl-winning Ravens defense, has died at the age of 42.",
+        "published": "8:26 AM UTC",
         "category": "General"
       },
       {
-        "title": "Under pressure from U.S., Israel approves Gaza peace force deployment - Axios",
-        "source": "Axios",
-        "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
-        "description": "It's an important initial step, but Israel would also need to agree to a two-week ceasefire, which it has refused to do.",
-        "published": "10:39 PM UTC",
+        "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+        "description": "China has long been North Korea's main diplomatic backer and economic pipeline. But there have been questions about the countries' ties in recent years as Kim has shifted his foreign policy focus to R",
+        "published": "8:08 AM UTC",
+        "category": "General"
+      },
+      {
+        "title": "Chuba Hubbard continues career year as Panthers beat Bucs, extend division lead - ESPN",
+        "source": "ESPN",
+        "url": "https://www.espn.com/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead",
+        "description": "Chuba Hubbard, who has been the face of a midseason turnaround for the Panthers, rushed for a career-high 198 yards and three touchdowns Monday night against the Bucs as Carolina upped its lead in the",
+        "published": "7:13 AM UTC",
         "category": "General"
       }
     ]
@@ -174,9 +182,9 @@
       {
         "home": "Coventry City",
         "away": "Ipswich Town",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 2,
+        "away_score": 0,
+        "status": "FINISHED",
         "time": "8:00 PM UTC",
         "date": "Dec 1",
         "highlighted": false
@@ -260,6 +268,16 @@
         "time": "8:15 PM UTC",
         "date": "Dec 2",
         "highlighted": false
+      },
+      {
+        "home": "Tottenham",
+        "away": "Fulham",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "8:00 PM UTC",
+        "date": "Dec 3",
+        "highlighted": false
       }
     ],
     "standings": [
@@ -334,108 +352,108 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Arsenal Revive Interest in Sporting CP Midfielder Viktor Gyökeres",
-        "summary": "Arsenal are reported to have reopened discussions around a summer move for Swedish striker Viktor Gyökeres, with Sporting CP holding firm on a release clause believed to be in the region of €100 million. Mikel Arteta is understood to view a clinical center-forward as the missing piece in Arsenal's title push.",
+        "headline": "Manchester United Target Sporting CP Midfielder Viktor Gyokeres' Potential Move Stalls Over Fee",
+        "summary": "Manchester United's pursuit of Viktor Gyokeres has hit an impasse as Sporting CP are reportedly holding firm on a release clause valuation above £85 million, with United reluctant to meet those demands given their ongoing squad restructuring under INEOS. Several other European heavyweights including Arsenal and Barcelona are monitoring the situation closely.",
         "clubs": [
-          "Arsenal",
+          "Manchester United",
           "Sporting CP"
         ]
       },
       {
-        "headline": "Manchester United Target Bournemouth's Antoine Semenyo as Rashford Replacement Option",
-        "summary": "With Marcus Rashford's future at Old Trafford uncertain, United's recruitment team has scouted Bournemouth winger Antoine Semenyo extensively, impressed by his pace, directness, and consistency in the Premier League this season. A deal could be structured around the £40–50 million range.",
+        "headline": "Chelsea in Advanced Talks to Extend Cole Palmer Contract Amid European Interest",
+        "summary": "Chelsea are reportedly in advanced discussions with Cole Palmer's representatives over a new long-term contract, with the club keen to ward off interest from Real Madrid and Bayern Munich following his exceptional debut season at Stamford Bridge. Palmer's development under Enzo Maresca continues to draw widespread admiration across Europe.",
         "clubs": [
-          "Manchester United",
-          "Bournemouth"
+          "Chelsea",
+          "Real Madrid"
         ]
       }
     ],
     "match_preview": {
-      "home": "Liverpool",
+      "home": "Arsenal",
       "away": "Manchester City",
-      "date": "Sunday, 3:00 PM GMT",
-      "preview": "Anfield braces for the fixture of the season as title-chasing Liverpool host Manchester City in what could be a defining six-pointer in the Premier League title race. Liverpool arrive in supreme form, buoyed by Mohamed Salah's relentless output and a high press that has dismantled every side this calendar year, while City must respond after back-to-back draws have allowed the gap to narrow at the top. Pep Guardiola's selection decisions in midfield — particularly around the fitness of Rodri — will be the subplot that shapes the tactical battle at a raucous Anfield.",
+      "date": "Sunday, 4:30 PM GMT",
+      "preview": "The title's most pivotal fixture of the season arrives at the Emirates as Arsenal host Manchester City in a clash that could define the Premier League race. Arsenal come in on a seven-match unbeaten league run with Bukayo Saka and Martin Ødegaard in irresistible form, while City are quietly rebuilding momentum following a mid-season wobble and will look to Erling Haaland to punish any defensive lapse. The tactical duel between Arteta and Guardiola — a former mentor vs. protégé storyline now seasoned with genuine rivalry — adds a compelling subtext to what promises to be one of the season's defining afternoons.",
       "key_players": [
-        "Mohamed Salah",
+        "Bukayo Saka",
         "Erling Haaland",
-        "Virgil van Dijk"
+        "Martin Ødegaard"
       ]
     },
     "injury_news": [
       {
-        "player": "Rodri",
+        "player": "Kevin De Bruyne",
         "team": "Manchester City",
         "status": "Doubtful",
-        "return": "Being assessed ahead of weekend; return uncertain"
+        "return": "Being assessed ahead of the weekend; possible return within 7-10 days"
       },
       {
-        "player": "Alisson Becker",
-        "team": "Liverpool",
+        "player": "Ben White",
+        "team": "Arsenal",
         "status": "Recovering",
-        "return": "Expected back within 2–3 weeks; Kelleher to deputize"
+        "return": "Expected to return to full training within two weeks; targeting return before end of month"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "CFA Level 2",
-      "topic": "Fixed Income — Interest Rate Risk & Convexity",
-      "question": "A portfolio manager holds a bond with a modified duration of 7.2 and convexity of 85. If interest rates rise by 150 basis points, which of the following best estimates the percentage price change of the bond?",
+      "exam": "CFA Level 1",
+      "topic": "Fixed Income",
+      "question": "A bond with a 6% annual coupon, 10 years to maturity, and a par value of $1,000 is priced at $1,075. If the bond's yield to maturity (YTM) increases by 50 basis points, which of the following best describes the resulting price change, assuming the bond has a modified duration of 7.2 and convexity of 68?",
       "options": {
-        "A": "−10.80%",
-        "B": "−9.84%",
-        "C": "−10.80% + 0.96% = −9.84%",
-        "D": "−10.80% + 1.91% = −8.89%"
+        "A": "Price decreases by approximately $38.70, with convexity providing a slight upward adjustment of approximately $0.85",
+        "B": "Price decreases by approximately $36.00, with no convexity adjustment needed for small yield changes",
+        "C": "Price increases by approximately $38.70 because coupon payments offset rising yields",
+        "D": "Price decreases by approximately $36.00 and convexity causes a further downward adjustment of $0.85"
       },
-      "correct": "C",
-      "explanation": "The full price change approximation uses both duration and convexity: %ΔP ≈ (−Modified Duration × ΔY) + (0.5 × Convexity × ΔY²). The duration effect is −7.2 × 0.015 = −10.80%. The convexity adjustment is 0.5 × 85 × (0.015)² = 0.5 × 85 × 0.000225 = +0.96%. The combined estimate is −9.84%. Convexity always adds value to the bond price relative to the linear duration estimate, regardless of the direction of rate change."
+      "correct": "A",
+      "explanation": "The price change using duration is approximated as −(Modified Duration × ΔYTM × Price) = −(7.2 × 0.005 × $1,075) ≈ −$38.70. Convexity adjustment is +½ × Convexity × (ΔYTM)² × Price = +½ × 68 × (0.005)² × $1,075 ≈ +$0.91, which slightly offsets the price decline. Convexity always adds positively to price regardless of the direction of yield change, meaning the actual price drop is slightly less than the duration estimate. This illustrates why bonds with higher convexity are more valuable, particularly in volatile rate environments."
     },
     "finance_topic": {
-      "title": "Duration Mismatch Risk in Pension Funds",
-      "subtitle": "How a gap between asset and liability durations can silently erode a pension fund's funded status during rate cycles.",
+      "title": "Duration Risk in a Higher-For-Longer Rate World",
+      "subtitle": "Understanding how prolonged elevated interest rates reshape the risk calculus for fixed income portfolios.",
       "paragraphs": [
-        "Duration mismatch occurs when the interest rate sensitivity of a pension fund's assets differs materially from the sensitivity of its liabilities. Pension liabilities — the present value of future benefit payments — are typically long-duration instruments, often exceeding 15–20 years in duration. If the fund's assets are invested in shorter-duration instruments, a decline in interest rates will inflate the value of liabilities far more than it inflates asset values, widening the funding gap and deteriorating the fund's funded ratio.",
-        "This dynamic played out dramatically during the 2020–2021 low-rate environment, where many corporate defined-benefit plans saw their liability values surge even as equity markets recovered. Conversely, the sharp rate rises of 2022–2023 provided unexpected relief to underfunded schemes — particularly in the UK, where rising gilt yields improved funded ratios so rapidly that many schemes accelerated their journey toward buyout. However, UK LDI (Liability-Driven Investing) funds that used leveraged gilt positions faced a liquidity crisis in September 2022 when yields spiked, triggering margin calls and a near-systemic event that required Bank of England intervention.",
-        "For risk managers and CIOs, managing duration mismatch is not simply about matching numbers — it requires dynamic hedging strategies, liquidity stress-testing of collateral pools, and clear governance around acceptable mismatch bands. The LDI crisis demonstrated that leverage amplifies duration management into a liquidity risk problem, and that assumptions about orderly markets cannot be taken for granted when long-duration assets are sold under distress."
+        "Duration measures a bond's price sensitivity to changes in interest rates — specifically, it estimates the percentage change in a bond's price for a 1% move in yields. Modified duration is the most commonly used metric, expressing this sensitivity in percentage terms. A bond with a modified duration of 8, for instance, would be expected to lose approximately 8% of its value if yields rise by 100 basis points. In a world where central banks hold rates higher for longer than markets initially anticipated, duration risk has re-emerged as one of the most consequential exposures in institutional portfolios.",
+        "The 2022–2023 rate hiking cycle provided a stark real-world lesson. Long-duration government bonds and investment-grade credit suffered drawdowns rivaling equity bear markets, with the Bloomberg U.S. Aggregate Bond Index falling over 13% in 2022 — its worst year on record. Pension funds, insurers, and even regional bank balance sheets (as dramatically illustrated by the Silicon Valley Bank collapse) were caught holding long-duration assets funded by short-duration liabilities. The mismatch proved catastrophic when the Fed moved faster and further than consensus expected.",
+        "For investors and risk managers, the higher-for-longer thesis demands a disciplined approach to duration positioning. Shortening portfolio duration, rotating into floating-rate instruments, or using interest rate swaps to hedge exposure are common tactical responses. Beyond hedging, understanding the convexity profile of a portfolio matters: negatively convex instruments like mortgage-backed securities can accelerate losses in rising rate environments. Active duration management — rather than passive index replication — has become a key differentiator in fixed income performance in the current cycle."
       ],
       "key_takeaways": [
-        "A pension fund's funded status is acutely sensitive to rate moves when asset duration is shorter than liability duration — a 1% rate drop can widen deficits by hundreds of millions in large schemes.",
-        "Liability-Driven Investing (LDI) aims to close duration gaps, but leverage within LDI strategies introduces collateral and liquidity risks that must be stress-tested against non-linear rate scenarios.",
-        "The 2022 UK LDI crisis is now a canonical case study in how asset-liability management, leverage, and market liquidity interact — risk managers must model tail scenarios, not just parallel rate shifts."
+        "Duration quantifies interest rate sensitivity; a portfolio's weighted average duration is its primary lever for managing rate risk.",
+        "The 2022 bond rout confirmed that long-duration fixed income is not a 'safe' allocation when inflation surprises to the upside and central banks respond aggressively.",
+        "Convexity, liability-driven investing (LDI) frameworks, and interest rate derivatives are essential tools for managing duration risk in a structurally higher-rate environment."
       ]
     },
     "japanese": {
       "word": "貯金",
       "reading": "chokin",
-      "meaning": "savings; money saved up",
+      "meaning": "savings; money saved in a bank",
       "part_of_speech": "noun",
       "example_jp": "毎月、給料の一部を貯金しています。",
       "example_romaji": "Maitsuki, kyuuryou no ichibu wo chokin shite imasu.",
       "example_en": "Every month, I save a portion of my salary.",
-      "grammar_point": "〜ています (ongoing action/habit)",
-      "grammar_explanation": "〜ています is attached to the te-form of a verb to express either an action currently in progress or a habitual/repeated action. In this sentence, 'chokin shite imasu' means saving is a regular, ongoing habit — not just something happening right now.",
-      "memory_tip": "Think of 'chokin' as 'choking' your spending — you squeeze your wallet tight to hold onto your money. The 'cho' sounds like 'store,' and 'kin' means gold/money in many kanji compounds."
+      "grammar_point": "〜しています",
+      "grammar_explanation": "The pattern 〜しています (shite imasu) expresses an ongoing or habitual action. It combines the te-form of a verb with います (imasu), and here it shows that saving money is a regular, repeated habit rather than a one-time action.",
+      "memory_tip": "Think of 'chokin' as 'choking' your money — you're holding it tight in your piggy bank so it can't escape!"
     },
     "ai_strategy": {
-      "headline": "AI Agents Are Quietly Automating Core Functions Inside Investment Banks",
-      "summary": "Major financial institutions including JPMorgan, Goldman Sachs, and Morgan Stanley are moving beyond AI copilots toward autonomous AI agents capable of executing multi-step workflows — from drafting credit memos to running scenario analyses and routing compliance reviews. Unlike chatbots that answer single queries, agents can plan, use tools, call APIs, and iterate toward a goal with minimal human intervention. Goldman's internal platform 'GS AI' reportedly handles thousands of developer tasks daily, while JPMorgan's LLM Suite is being extended toward agentic capabilities in research and risk. The shift from assistant to agent is architecturally and strategically significant: it changes headcount planning, audit trails, and liability frameworks across front, middle, and back office functions.",
+      "headline": "AI-Powered Credit Underwriting Is Quietly Reshaping How Banks Assess Risk",
+      "summary": "Major banks and fintech lenders are increasingly deploying large language models and gradient-boosting algorithms to augment — and in some cases replace — traditional credit scoring models like FICO. These systems ingest alternative data sources including cash flow patterns, transaction histories, and even supply chain signals to generate more granular default probability estimates. Early evidence from institutions like JPMorgan and Upstart suggests AI-driven underwriting can reduce default rates while simultaneously expanding credit access to previously underserved borrowers. Regulators, however, are scrutinizing these models intensely for fair lending compliance and 'black box' explainability issues.",
       "concepts": [
         {
-          "term": "Agentic AI",
-          "definition": "AI systems that autonomously plan and execute sequences of actions to complete a goal — in finance, this means an agent could independently gather data, run a DCF model, check compliance flags, and produce a draft report without step-by-step human instruction."
+          "term": "Gradient Boosting (XGBoost/LightGBM)",
+          "definition": "An ensemble machine learning technique that builds many sequential decision trees, each correcting the errors of the previous one — widely used in credit risk because it handles messy, tabular financial data extremely well and often outperforms neural networks on structured datasets."
         },
         {
-          "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where an AI model is connected to a live or proprietary knowledge base, allowing it to pull in current documents, filings, or internal data before generating responses — critical for keeping financial AI outputs grounded in real, up-to-date information rather than hallucinated facts."
+          "term": "Alternative Data",
+          "definition": "Non-traditional data sources — such as rent payment history, utility bills, e-commerce transaction flows, or satellite imagery of retail parking lots — used to enrich credit models and derive signals that traditional financial statements miss."
         },
         {
-          "term": "Human-in-the-Loop (HITL)",
-          "definition": "A design principle where AI systems pause at defined checkpoints to seek human approval before proceeding — particularly important in regulated finance workflows where model outputs affect credit decisions, trade execution, or client communications."
+          "term": "Model Explainability (XAI)",
+          "definition": "Techniques like SHAP (SHapley Additive exPlanations) that break down an AI model's prediction into the contribution of each input variable, allowing risk managers and regulators to understand why a loan was approved or denied — critical for fair lending compliance under ECOA and GDPR."
         }
       ],
-      "career_insight": "Finance professionals who understand how to design, supervise, and audit AI agent workflows will command a significant premium over those who merely use AI tools passively. The highest-value skill set emerging is not prompt writing, but rather the ability to define clear task boundaries for agents, evaluate output quality, and build governance frameworks that satisfy regulators — combining domain expertise with enough technical fluency to work alongside AI engineers."
+      "career_insight": "Credit analysts and risk managers who understand how to validate, audit, and interpret machine learning models — not just build them — will be the most valuable professionals in the next decade of banking. Skills in model risk management (MRM), regulatory stress testing of AI outputs, and translating algorithmic decisions into plain English for regulators and boards will command significant premium. The transition is not about replacing human judgment but about elevating it with better, faster, and broader information."
     },
     "error": false,
-    "market_sentiment": "Global risk appetite remains cautiously constructive this week as markets digest a resilient U.S. labor market print against a backdrop of moderating core inflation, keeping the Fed's 'higher for longer' narrative alive but softening expectations for further hikes. The dollar is firming modestly, pressuring EM currencies and commodities, while front-end Treasury yields stay elevated — compressing the equity risk premium and keeping multiple expansion limited in growth names. In Europe, sluggish PMI data out of Germany continues to reinforce the stagflationary narrative, with the ECB caught between a weakening real economy and sticky services inflation; credit spreads have widened marginally in periphery sovereigns, worth monitoring heading into the next ECB decision."
+    "market_sentiment": "Equities are navigating a 'good news is bad news' regime as resilient U.S. labor market data continues to push back Fed rate-cut expectations, with futures now pricing fewer than two cuts in 2025 — a significant repricing from earlier in the year. The dollar index (DXY) is firming near multi-month highs, adding headwinds to emerging market assets and multinational earnings, while the front end of the Treasury curve remains under pressure with 2-year yields holding above 4.80%. Credit spreads are remarkably tight given the macro uncertainty, suggesting either genuine corporate fundamental strength or a complacency that could unwind sharply if growth data softens — watch ISM Services and Friday's NFP as the week's key catalysts."
   }
 }
