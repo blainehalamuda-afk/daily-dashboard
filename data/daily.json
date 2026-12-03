@@ -1,37 +1,37 @@
 {
-  "generated_at": "9:38 AM UTC",
-  "date": "Wednesday, December 2, 2026",
+  "generated_at": "2:01 PM UTC",
+  "date": "Thursday, December 3, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 35,
-    "feels_like_f": 31,
-    "high_f": 37,
-    "low_f": 34,
-    "description": "Clear Sky",
-    "icon": "☀️",
-    "humidity": 96,
-    "wind_mph": 5,
+    "temp_f": 42,
+    "feels_like_f": 42,
+    "high_f": 47,
+    "low_f": 39,
+    "description": "Broken Clouds",
+    "icon": "☁️",
+    "humidity": 89,
+    "wind_mph": 0,
     "forecast": [
       {
-        "day": "Thu",
-        "icon": "☀️",
-        "high": 33,
-        "low": 33,
-        "description": "Clear Sky"
-      },
-      {
         "day": "Fri",
-        "icon": "🌧️",
-        "high": 56,
-        "low": 56,
-        "description": "Light Rain"
+        "icon": "☁️",
+        "high": 45,
+        "low": 45,
+        "description": "Overcast Clouds"
       },
       {
         "day": "Sat",
         "icon": "☁️",
-        "high": 64,
-        "low": 64,
+        "high": 63,
+        "low": 63,
+        "description": "Overcast Clouds"
+      },
+      {
+        "day": "Sun",
+        "icon": "☁️",
+        "high": 53,
+        "low": 53,
         "description": "Overcast Clouds"
       }
     ]
@@ -43,10 +43,10 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 739.05,
-        "change": 6.13,
-        "change_pct": 0.84,
-        "up": true,
+        "price": 738.86,
+        "change": -0.19,
+        "change_pct": -0.03,
+        "up": false,
         "is_crypto": false,
         "error": false
       },
@@ -54,9 +54,9 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 351.19,
-        "change": -2.81,
-        "change_pct": -0.79,
+        "price": 350.95,
+        "change": -0.24,
+        "change_pct": -0.07,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -65,10 +65,10 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 156.67,
-        "change": 4.12,
-        "change_pct": 2.7,
-        "up": true,
+        "price": 151.72,
+        "change": -4.95,
+        "change_pct": -3.16,
+        "up": false,
         "is_crypto": false,
         "error": false
       },
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 424.46,
-        "change": 10.73,
-        "change_pct": 2.59,
+        "price": 424.59,
+        "change": 0.13,
+        "change_pct": 0.03,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -87,9 +87,9 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 59810.71,
-        "change": -1365.77,
-        "change_pct": -2.23,
+        "price": 52627.48,
+        "change": -7220.53,
+        "change_pct": -12.06,
         "up": false,
         "is_crypto": true,
         "error": false
@@ -98,9 +98,9 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1672.2,
-        "change": -36.76,
-        "change_pct": -2.15,
+        "price": 1556.8,
+        "change": -122.34,
+        "change_pct": -7.29,
         "up": false,
         "is_crypto": true,
         "error": false
@@ -111,67 +111,51 @@
     "error": false,
     "articles": [
       {
-        "title": "OpenAI investor doubts grow over valuation and cash needs - Financial Times",
-        "source": "Financial Times",
-        "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6\\\\u003d1",
-        "description": "ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target",
-        "published": "5:09 AM UTC",
+        "title": "Germany: Ford to end vehicle production in Cologne - DW.com",
+        "source": "DW (English)",
+        "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444",
+        "description": "About 2,300 jobs in the German city of Cologne would be impacted by the decision. The move is the latest setback for Germany's beleaguered auto sector.",
+        "published": "11:37 AM UTC",
         "category": "Business"
       },
       {
-        "title": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag - Investing.com",
-        "source": "Investing.com",
-        "url": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-chip-demand-lifts-korea-taiwan-china-shares-lag-5057349",
-        "description": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
-        "published": "3:22 AM UTC",
+        "title": "‘The Best Of America’: Obama, Bill Gates And Others React To Warren Buffett’s Death - Forbes",
+        "source": "Forbes",
+        "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/02/obama-bill-gates-clintons-and-others-pay-tribute-to-warren-buffett/",
+        "description": "",
+        "published": "11:21 AM UTC",
         "category": "Business"
       },
       {
-        "title": "Cyber Monday Laptop Deals Are Here: Save Hundreds on Acer, Asus, Dell, HP, Samsung, and More - PCMag",
-        "source": "PCMag.com",
-        "url": "https://www.pcmag.com/news/laptop-deals-acer-asus-dell-hp-samsung-cyber-monday-2026",
-        "description": "We've got massive price cuts on tons of different laptops for the holiday shopping weekend, including big discounts on top-rated models.",
-        "published": "5:36 AM UTC",
+        "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony - WSJ",
+        "source": "The Wall Street Journal",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026",
+        "description": "",
+        "published": "10:54 AM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "Regulation Set M-D Is Now Live in Pokémon Champions - Pokemon.com",
+        "source": "Pokemon.com",
+        "url": "https://www.pokemon.com/uk/news/regulation-set-m-d-is-now-live-in-pokemon-champions",
+        "description": "Get ready for new strategies and fresh battles with over 20 new eligible Pokémon!",
+        "published": "6:15 AM UTC",
         "category": "Technology"
       },
       {
-        "title": "If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed] - 9to5Mac",
-        "source": "9to5Mac",
-        "url": "https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update/",
-        "description": "Google Authenticator version 5.2.2 crashes on launch for many iPhone and iPad users. Here’s what to do in the meantime.",
-        "published": "2:46 AM UTC",
+        "title": "Kirby And The World Beyond Switch 2 Estimated File Size Revealed - Nintendo Life",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-switch-2-estimated-file-size-revealed",
+        "description": "All digital, Kirby",
+        "published": "12:05 AM UTC",
         "category": "Technology"
       },
       {
-        "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out - The Verge",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
-        "description": "Here, we’ve rounded up the best Cyber Monday Nintendo Switch 2 deals still available, including discounts on console bundles, games, controllers, and other gear.",
-        "published": "2:46 AM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "Ravens great Haloti Ngata dies at 42 - NBC Sports",
-        "source": "NBCSports.com",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-great-haloti-ngata-dies-at-42",
-        "description": "Haloti Ngata, an All-Pro defensive lineman and one of the stalwarts of a Super Bowl-winning Ravens defense, has died at the age of 42.",
-        "published": "8:26 AM UTC",
-        "category": "General"
-      },
-      {
-        "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR",
+        "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans - NPR",
         "source": "NPR",
-        "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-        "description": "China has long been North Korea's main diplomatic backer and economic pipeline. But there have been questions about the countries' ties in recent years as Kim has shifted his foreign policy focus to R",
-        "published": "8:08 AM UTC",
-        "category": "General"
-      },
-      {
-        "title": "Chuba Hubbard continues career year as Panthers beat Bucs, extend division lead - ESPN",
-        "source": "ESPN",
-        "url": "https://www.espn.com/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead",
-        "description": "Chuba Hubbard, who has been the face of a midseason turnaround for the Panthers, rushed for a career-high 198 yards and three touchdowns Monday night against the Bucs as Carolina upped its lead in the",
-        "published": "7:13 AM UTC",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+        "description": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights.",
+        "published": "10:00 AM UTC",
         "category": "General"
       }
     ]
@@ -180,21 +164,11 @@
     "error": false,
     "matches": [
       {
-        "home": "Coventry City",
-        "away": "Ipswich Town",
-        "home_score": 2,
-        "away_score": 0,
-        "status": "FINISHED",
-        "time": "8:00 PM UTC",
-        "date": "Dec 1",
-        "highlighted": false
-      },
-      {
         "home": "Liverpool",
         "away": "Sunderland",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 2,
+        "away_score": 1,
+        "status": "FINISHED",
         "time": "7:30 PM UTC",
         "date": "Dec 2",
         "highlighted": false
@@ -202,9 +176,9 @@
       {
         "home": "Hull City",
         "away": "Nottingham",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 1,
+        "away_score": 1,
+        "status": "FINISHED",
         "time": "7:30 PM UTC",
         "date": "Dec 2",
         "highlighted": false
@@ -212,9 +186,9 @@
       {
         "home": "Chelsea",
         "away": "Crystal Palace",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 2,
+        "away_score": 1,
+        "status": "FINISHED",
         "time": "7:30 PM UTC",
         "date": "Dec 2",
         "highlighted": false
@@ -222,9 +196,9 @@
       {
         "home": "Man City",
         "away": "Leeds United",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 2,
+        "away_score": 0,
+        "status": "FINISHED",
         "time": "7:30 PM UTC",
         "date": "Dec 2",
         "highlighted": false
@@ -232,9 +206,9 @@
       {
         "home": "Aston Villa",
         "away": "Everton",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 2,
+        "away_score": 1,
+        "status": "FINISHED",
         "time": "8:15 PM UTC",
         "date": "Dec 2",
         "highlighted": false
@@ -242,9 +216,9 @@
       {
         "home": "Brentford",
         "away": "Arsenal",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 1,
+        "away_score": 1,
+        "status": "FINISHED",
         "time": "8:15 PM UTC",
         "date": "Dec 2",
         "highlighted": false
@@ -252,9 +226,9 @@
       {
         "home": "Newcastle",
         "away": "Man United",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 2,
+        "away_score": 1,
+        "status": "FINISHED",
         "time": "8:15 PM UTC",
         "date": "Dec 2",
         "highlighted": false
@@ -262,9 +236,9 @@
       {
         "home": "Bournemouth",
         "away": "Brighton Hove",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 0,
+        "away_score": 0,
+        "status": "FINISHED",
         "time": "8:15 PM UTC",
         "date": "Dec 2",
         "highlighted": false
@@ -284,67 +258,67 @@
       {
         "position": 1,
         "team": "Arsenal",
-        "played": 12,
+        "played": 13,
         "won": 9,
-        "drawn": 2,
+        "drawn": 3,
         "lost": 1,
         "gd": 10,
-        "points": 29,
+        "points": 30,
         "highlighted": false
       },
       {
         "position": 2,
         "team": "Man City",
-        "played": 12,
-        "won": 7,
+        "played": 13,
+        "won": 8,
         "drawn": 2,
         "lost": 3,
-        "gd": 8,
-        "points": 23,
+        "gd": 10,
+        "points": 26,
         "highlighted": false
       },
       {
         "position": 3,
-        "team": "Brighton Hove",
-        "played": 12,
+        "team": "Liverpool",
+        "played": 13,
         "won": 7,
-        "drawn": 1,
-        "lost": 4,
-        "gd": 16,
-        "points": 22,
+        "drawn": 4,
+        "lost": 2,
+        "gd": 9,
+        "points": 25,
         "highlighted": false
       },
       {
         "position": 4,
-        "team": "Liverpool",
-        "played": 12,
-        "won": 6,
-        "drawn": 4,
-        "lost": 2,
-        "gd": 8,
-        "points": 22,
+        "team": "Brighton Hove",
+        "played": 13,
+        "won": 7,
+        "drawn": 2,
+        "lost": 4,
+        "gd": 16,
+        "points": 23,
         "highlighted": false
       },
       {
         "position": 5,
         "team": "Bournemouth",
-        "played": 12,
+        "played": 13,
         "won": 6,
-        "drawn": 3,
+        "drawn": 4,
         "lost": 3,
         "gd": 5,
-        "points": 21,
+        "points": 22,
         "highlighted": false
       },
       {
         "position": 6,
         "team": "Brentford",
-        "played": 12,
+        "played": 13,
         "won": 5,
-        "drawn": 5,
+        "drawn": 6,
         "lost": 2,
         "gd": 13,
-        "points": 20,
+        "points": 21,
         "highlighted": false
       }
     ]
@@ -352,108 +326,108 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Manchester United Target Sporting CP Midfielder Viktor Gyokeres' Potential Move Stalls Over Fee",
-        "summary": "Manchester United's pursuit of Viktor Gyokeres has hit an impasse as Sporting CP are reportedly holding firm on a release clause valuation above £85 million, with United reluctant to meet those demands given their ongoing squad restructuring under INEOS. Several other European heavyweights including Arsenal and Barcelona are monitoring the situation closely.",
+        "headline": "Arsenal Revive Interest in Alexander Isak as £100m Valuation Standoff Continues",
+        "summary": "Arsenal are reportedly preparing a fresh approach for Newcastle United striker Alexander Isak this summer, though Newcastle remain resolute in demanding over £100 million for the Swedish international. Talks are expected to intensify once the season concludes, with the Gunners keen to add a clinical No.9 ahead of a renewed title push.",
+        "clubs": [
+          "Arsenal",
+          "Newcastle United"
+        ]
+      },
+      {
+        "headline": "Manchester United Target Sporting CP Midfielder as INEOS Restructure Continues",
+        "summary": "Manchester United's football operations team under INEOS have identified Sporting CP's dynamic central midfielder as a priority addition to address the club's creative deficiencies in the middle of the park. A bid in the region of £55–65 million is being discussed internally, with the player understood to be open to a move to Old Trafford.",
         "clubs": [
           "Manchester United",
           "Sporting CP"
         ]
-      },
-      {
-        "headline": "Chelsea in Advanced Talks to Extend Cole Palmer Contract Amid European Interest",
-        "summary": "Chelsea are reportedly in advanced discussions with Cole Palmer's representatives over a new long-term contract, with the club keen to ward off interest from Real Madrid and Bayern Munich following his exceptional debut season at Stamford Bridge. Palmer's development under Enzo Maresca continues to draw widespread admiration across Europe.",
-        "clubs": [
-          "Chelsea",
-          "Real Madrid"
-        ]
       }
     ],
     "match_preview": {
-      "home": "Arsenal",
-      "away": "Manchester City",
-      "date": "Sunday, 4:30 PM GMT",
-      "preview": "The title's most pivotal fixture of the season arrives at the Emirates as Arsenal host Manchester City in a clash that could define the Premier League race. Arsenal come in on a seven-match unbeaten league run with Bukayo Saka and Martin Ødegaard in irresistible form, while City are quietly rebuilding momentum following a mid-season wobble and will look to Erling Haaland to punish any defensive lapse. The tactical duel between Arteta and Guardiola — a former mentor vs. protégé storyline now seasoned with genuine rivalry — adds a compelling subtext to what promises to be one of the season's defining afternoons.",
+      "home": "Liverpool",
+      "away": "Chelsea",
+      "date": "Sunday, 3:00 PM BST",
+      "preview": "Anfield hosts a pivotal top-four clash as Liverpool, still nursing aspirations of a late title charge, face a Chelsea side that has quietly assembled momentum under their manager and sit just two points behind the top four. Liverpool will be buoyed by their home record and the atmosphere at Anfield, but Chelsea's high-pressing system and depth in wide areas could expose the hosts if Slot's side fails to control the midfield battle. The storyline of Cole Palmer against Liverpool's high defensive line is the tactical subplot the neutrals will be watching most closely.",
       "key_players": [
-        "Bukayo Saka",
-        "Erling Haaland",
-        "Martin Ødegaard"
+        "Mohamed Salah",
+        "Cole Palmer",
+        "Alexis Mac Allister"
       ]
     },
     "injury_news": [
       {
-        "player": "Kevin De Bruyne",
-        "team": "Manchester City",
+        "player": "Trent Alexander-Arnold",
+        "team": "Liverpool",
         "status": "Doubtful",
-        "return": "Being assessed ahead of the weekend; possible return within 7-10 days"
+        "return": "Being assessed ahead of Sunday; fitness test scheduled Saturday"
       },
       {
-        "player": "Ben White",
-        "team": "Arsenal",
+        "player": "Reece James",
+        "team": "Chelsea",
         "status": "Recovering",
-        "return": "Expected to return to full training within two weeks; targeting return before end of month"
+        "return": "Targeting return within 2–3 weeks; not in contention for Sunday"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "CFA Level 1",
-      "topic": "Fixed Income",
-      "question": "A bond with a 6% annual coupon, 10 years to maturity, and a par value of $1,000 is priced at $1,075. If the bond's yield to maturity (YTM) increases by 50 basis points, which of the following best describes the resulting price change, assuming the bond has a modified duration of 7.2 and convexity of 68?",
+      "exam": "FRM Part 2",
+      "topic": "Credit Risk",
+      "question": "A bank uses an internal ratings-based (IRB) approach to calculate regulatory capital for a corporate loan portfolio. Under Basel III, which of the following best describes the relationship between asset correlation and the capital requirement for a given probability of default (PD)?",
       "options": {
-        "A": "Price decreases by approximately $38.70, with convexity providing a slight upward adjustment of approximately $0.85",
-        "B": "Price decreases by approximately $36.00, with no convexity adjustment needed for small yield changes",
-        "C": "Price increases by approximately $38.70 because coupon payments offset rising yields",
-        "D": "Price decreases by approximately $36.00 and convexity causes a further downward adjustment of $0.85"
+        "A": "Higher asset correlation decreases capital requirements because diversification benefits increase within the portfolio.",
+        "B": "Higher asset correlation increases capital requirements because systematic risk drives losses to cluster during downturns.",
+        "C": "Asset correlation has no effect on capital requirements; only PD and LGD determine regulatory capital under IRB.",
+        "D": "Higher asset correlation reduces capital requirements only when PD exceeds the long-run average default rate used in the model."
       },
-      "correct": "A",
-      "explanation": "The price change using duration is approximated as −(Modified Duration × ΔYTM × Price) = −(7.2 × 0.005 × $1,075) ≈ −$38.70. Convexity adjustment is +½ × Convexity × (ΔYTM)² × Price = +½ × 68 × (0.005)² × $1,075 ≈ +$0.91, which slightly offsets the price decline. Convexity always adds positively to price regardless of the direction of yield change, meaning the actual price drop is slightly less than the duration estimate. This illustrates why bonds with higher convexity are more valuable, particularly in volatile rate environments."
+      "correct": "B",
+      "explanation": "Under the Basel III IRB framework, asset correlation (R) measures the degree to which a borrower's default risk co-moves with the broader economy. Higher correlation means that in a severe systemic downturn, more borrowers default simultaneously, increasing unexpected loss. The IRB capital formula explicitly incorporates R in the conditional default probability calculation, so as R rises, the stressed default rate and thus capital charge increases. Options A and D reverse or misstate this relationship, and option C is incorrect because asset correlation is a core input to the IRB formula alongside PD, LGD, and maturity."
     },
     "finance_topic": {
-      "title": "Duration Risk in a Higher-For-Longer Rate World",
-      "subtitle": "Understanding how prolonged elevated interest rates reshape the risk calculus for fixed income portfolios.",
+      "title": "Private Credit's Rise in a Higher-Rate World",
+      "subtitle": "How direct lending has displaced traditional bank financing and what it means for markets and portfolios.",
       "paragraphs": [
-        "Duration measures a bond's price sensitivity to changes in interest rates — specifically, it estimates the percentage change in a bond's price for a 1% move in yields. Modified duration is the most commonly used metric, expressing this sensitivity in percentage terms. A bond with a modified duration of 8, for instance, would be expected to lose approximately 8% of its value if yields rise by 100 basis points. In a world where central banks hold rates higher for longer than markets initially anticipated, duration risk has re-emerged as one of the most consequential exposures in institutional portfolios.",
-        "The 2022–2023 rate hiking cycle provided a stark real-world lesson. Long-duration government bonds and investment-grade credit suffered drawdowns rivaling equity bear markets, with the Bloomberg U.S. Aggregate Bond Index falling over 13% in 2022 — its worst year on record. Pension funds, insurers, and even regional bank balance sheets (as dramatically illustrated by the Silicon Valley Bank collapse) were caught holding long-duration assets funded by short-duration liabilities. The mismatch proved catastrophic when the Fed moved faster and further than consensus expected.",
-        "For investors and risk managers, the higher-for-longer thesis demands a disciplined approach to duration positioning. Shortening portfolio duration, rotating into floating-rate instruments, or using interest rate swaps to hedge exposure are common tactical responses. Beyond hedging, understanding the convexity profile of a portfolio matters: negatively convex instruments like mortgage-backed securities can accelerate losses in rising rate environments. Active duration management — rather than passive index replication — has become a key differentiator in fixed income performance in the current cycle."
+        "Private credit refers to non-bank lending — typically direct loans, mezzanine debt, or asset-backed facilities — extended by institutional investors such as private debt funds, insurance companies, and BDCs (Business Development Companies). Unlike publicly traded bonds, these instruments are negotiated bilaterally, illiquid by design, and usually carry floating-rate coupons tied to benchmarks like SOFR. The asset class has grown to exceed $1.7 trillion globally, filling the void left by commercial banks that retrenched from leveraged lending due to post-GFC regulatory capital constraints.",
+        "The sustained higher-rate environment since 2022 has turbocharged private credit returns, with senior secured direct loans yielding 11–13% in peak periods — spreads that proved deeply attractive to yield-hungry pension funds and endowments. Middle-market companies, unable or unwilling to access the broadly syndicated loan market amid volatile conditions, turned to private lenders for certainty of execution and covenant flexibility. Landmark transactions — such as large-scale unitranche financings for private equity-backed buyouts — have crossed the $5 billion threshold, territory once reserved exclusively for syndicated bank markets.",
+        "For risk managers and allocators, private credit introduces a distinctive set of concerns. Valuation opacity and mark-to-model pricing can smooth reported volatility, potentially understating true risk during stress periods. Liquidity mismatch is a structural feature: fund vehicles may offer quarterly redemptions while holding multi-year loans with no secondary market. As rates begin to ease, spread compression threatens future returns, and rising default rates among over-leveraged borrowers could expose LGD assumptions embedded in underwriting models. Investors must scrutinize portfolio diversification, covenant quality, and manager track records across credit cycles rather than relying solely on headline yields."
       ],
       "key_takeaways": [
-        "Duration quantifies interest rate sensitivity; a portfolio's weighted average duration is its primary lever for managing rate risk.",
-        "The 2022 bond rout confirmed that long-duration fixed income is not a 'safe' allocation when inflation surprises to the upside and central banks respond aggressively.",
-        "Convexity, liability-driven investing (LDI) frameworks, and interest rate derivatives are essential tools for managing duration risk in a structurally higher-rate environment."
+        "Private credit has grown to a $1.7T+ asset class by filling the gap left by regulated banks in middle-market and leveraged lending.",
+        "Floating-rate structures initially benefit lenders in a rising-rate environment but shift credit stress onto borrowers, elevating default risk as rates stay high.",
+        "Illiquidity, valuation opacity, and concentration risk require rigorous due diligence — high headline yields do not fully compensate undiscerning investors."
       ]
     },
     "japanese": {
-      "word": "貯金",
-      "reading": "chokin",
-      "meaning": "savings; money saved in a bank",
+      "word": "約束",
+      "reading": "yakusoku",
+      "meaning": "promise; appointment; commitment",
       "part_of_speech": "noun",
-      "example_jp": "毎月、給料の一部を貯金しています。",
-      "example_romaji": "Maitsuki, kyuuryou no ichibu wo chokin shite imasu.",
-      "example_en": "Every month, I save a portion of my salary.",
-      "grammar_point": "〜しています",
-      "grammar_explanation": "The pattern 〜しています (shite imasu) expresses an ongoing or habitual action. It combines the te-form of a verb with います (imasu), and here it shows that saving money is a regular, repeated habit rather than a one-time action.",
-      "memory_tip": "Think of 'chokin' as 'choking' your money — you're holding it tight in your piggy bank so it can't escape!"
+      "example_jp": "友達と明日の三時に会う約束をしました。",
+      "example_romaji": "Tomodachi to ashita no sanji ni au yakusoku wo shimashita.",
+      "example_en": "I made a promise to meet my friend at 3 o'clock tomorrow.",
+      "grammar_point": "〜をする (noun + をする)",
+      "grammar_explanation": "In Japanese, many action nouns like 約束 (promise) become verbs by adding をする (wo suru). So 約束をする means 'to make a promise' — a very common and versatile pattern you can apply to other nouns like 電話をする (to make a phone call) or 勉強をする (to study).",
+      "memory_tip": "Think of 'yaku' sounding like 'yakuza' — even the yakuza keep their 約束 (promises). A promise so serious it's law."
     },
     "ai_strategy": {
-      "headline": "AI-Powered Credit Underwriting Is Quietly Reshaping How Banks Assess Risk",
-      "summary": "Major banks and fintech lenders are increasingly deploying large language models and gradient-boosting algorithms to augment — and in some cases replace — traditional credit scoring models like FICO. These systems ingest alternative data sources including cash flow patterns, transaction histories, and even supply chain signals to generate more granular default probability estimates. Early evidence from institutions like JPMorgan and Upstart suggests AI-driven underwriting can reduce default rates while simultaneously expanding credit access to previously underserved borrowers. Regulators, however, are scrutinizing these models intensely for fair lending compliance and 'black box' explainability issues.",
+      "headline": "AI-Powered Credit Underwriting Is Quietly Displacing Traditional Analyst Workflows",
+      "summary": "Major private credit managers and banks are deploying large language models fine-tuned on financial filings, covenant documents, and historical default data to accelerate loan underwriting from weeks to hours. These systems can ingest thousands of pages of CIMs, credit agreements, and industry reports, surfacing covenant risks and comparables that junior analysts would take days to compile. Firms like Apollo, Blackstone Credit, and several tier-one banks have disclosed pilot programs where AI-assisted underwriting has cut deal screening time by 60–70%. The implication is a structural reduction in demand for entry-level credit analyst roles while simultaneously raising the bar for professionals who can interpret, challenge, and govern AI outputs.",
       "concepts": [
         {
-          "term": "Gradient Boosting (XGBoost/LightGBM)",
-          "definition": "An ensemble machine learning technique that builds many sequential decision trees, each correcting the errors of the previous one — widely used in credit risk because it handles messy, tabular financial data extremely well and often outperforms neural networks on structured datasets."
+          "term": "Retrieval-Augmented Generation (RAG)",
+          "definition": "A technique where an AI model retrieves relevant documents from a private database — such as loan agreements or earnings transcripts — before generating its answer, grounding responses in firm-specific data rather than general training knowledge. Highly relevant for compliance, credit research, and legal review workflows."
         },
         {
-          "term": "Alternative Data",
-          "definition": "Non-traditional data sources — such as rent payment history, utility bills, e-commerce transaction flows, or satellite imagery of retail parking lots — used to enrich credit models and derive signals that traditional financial statements miss."
+          "term": "Fine-Tuning",
+          "definition": "The process of taking a general-purpose language model and further training it on domain-specific data — for example, historical credit memos or regulatory filings — so it develops specialized expertise in financial language, risk terminology, and deal structures."
         },
         {
-          "term": "Model Explainability (XAI)",
-          "definition": "Techniques like SHAP (SHapley Additive exPlanations) that break down an AI model's prediction into the contribution of each input variable, allowing risk managers and regulators to understand why a loan was approved or denied — critical for fair lending compliance under ECOA and GDPR."
+          "term": "Agentic AI",
+          "definition": "AI systems that can autonomously execute multi-step tasks — such as pulling financial data, running ratio analysis, drafting a credit summary, and flagging covenant breaches — with minimal human intervention between steps. Increasingly deployed in back-office and research functions at asset managers."
         }
       ],
-      "career_insight": "Credit analysts and risk managers who understand how to validate, audit, and interpret machine learning models — not just build them — will be the most valuable professionals in the next decade of banking. Skills in model risk management (MRM), regulatory stress testing of AI outputs, and translating algorithmic decisions into plain English for regulators and boards will command significant premium. The transition is not about replacing human judgment but about elevating it with better, faster, and broader information."
+      "career_insight": "Credit analysts, risk officers, and investment associates who can effectively prompt, audit, and add judgment on top of AI-generated outputs will command significant premium over those who cannot. The critical skill is no longer pure data gathering or document review — it is model governance, output validation, and translating AI insights into defensible investment or risk decisions. Professionals who treat AI as a junior analyst to be supervised, not feared, will compound their productivity and strategic value within their organizations."
     },
     "error": false,
-    "market_sentiment": "Equities are navigating a 'good news is bad news' regime as resilient U.S. labor market data continues to push back Fed rate-cut expectations, with futures now pricing fewer than two cuts in 2025 — a significant repricing from earlier in the year. The dollar index (DXY) is firming near multi-month highs, adding headwinds to emerging market assets and multinational earnings, while the front end of the Treasury curve remains under pressure with 2-year yields holding above 4.80%. Credit spreads are remarkably tight given the macro uncertainty, suggesting either genuine corporate fundamental strength or a complacency that could unwind sharply if growth data softens — watch ISM Services and Friday's NFP as the week's key catalysts."
+    "market_sentiment": "Risk assets are navigating a cautious equilibrium as markets reprice the pace of Fed easing in light of stubborn core services inflation and a resilient labor market, with the probability of a June cut now sitting below 30% on fed funds futures. The dollar has firmed on the rate differential narrative, applying renewed pressure on EM currencies and commodity prices, while the front end of the Treasury curve has cheapened meaningfully following a soft 2-year auction. Equity markets are showing narrow breadth — mega-cap tech continues to carry index performance while small-caps and rate-sensitive sectors like REITs and utilities lag — suggesting investors remain in a 'higher for longer' defensive posture heading into this week's PCE print."
   }
 }
