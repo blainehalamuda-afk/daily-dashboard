@@ -1,38 +1,38 @@
 {
-  "generated_at": "7:38 PM UTC",
-  "date": "Saturday, December 5, 2026",
+  "generated_at": "7:36 PM UTC",
+  "date": "Sunday, December 6, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 69,
-    "feels_like_f": 69,
-    "high_f": 70,
-    "low_f": 68,
-    "description": "Overcast Clouds",
-    "icon": "☁️",
-    "humidity": 86,
-    "wind_mph": 0,
+    "temp_f": 66,
+    "feels_like_f": 67,
+    "high_f": 68,
+    "low_f": 64,
+    "description": "Light Rain",
+    "icon": "🌧️",
+    "humidity": 91,
+    "wind_mph": 8,
     "forecast": [
       {
-        "day": "Sun",
-        "icon": "☁️",
-        "high": 53,
-        "low": 53,
-        "description": "Overcast Clouds"
-      },
-      {
         "day": "Mon",
-        "icon": "⛅",
-        "high": 65,
-        "low": 65,
-        "description": "Scattered Clouds"
+        "icon": "🌧️",
+        "high": 62,
+        "low": 62,
+        "description": "Light Rain"
       },
       {
         "day": "Tue",
         "icon": "☀️",
+        "high": 38,
+        "low": 38,
+        "description": "Clear Sky"
+      },
+      {
+        "day": "Wed",
+        "icon": "☁️",
         "high": 39,
         "low": 39,
-        "description": "Clear Sky"
+        "description": "Overcast Clouds"
       }
     ]
   },
@@ -87,10 +87,10 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 43144.74,
-        "change": -6077.04,
-        "change_pct": -12.35,
-        "up": false,
+        "price": 46100.01,
+        "change": 2920.05,
+        "change_pct": 6.76,
+        "up": true,
         "is_crypto": true,
         "error": false
       },
@@ -98,10 +98,10 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1315.9,
-        "change": -235.74,
-        "change_pct": -15.19,
-        "up": false,
+        "price": 1436.76,
+        "change": 122.38,
+        "change_pct": 9.31,
+        "up": true,
         "is_crypto": true,
         "error": false
       }
@@ -111,75 +111,59 @@
     "error": false,
     "articles": [
       {
-        "title": "Stock market today: Soft jobs report surprises, Nasdaq leads Dow, S&P 500 lower as OpenAI report revives AI fears - Yahoo Finance",
+        "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News",
+        "source": "Internet",
+        "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+        "description": "OpenAI and Anthropic say their researchers found cryptographic weaknesses behind the NSA warning, but NIST's post-quantum standards are unaffected.",
+        "published": "6:12 PM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day - Yahoo Finance",
         "source": "Yahoo Entertainment",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
-        "description": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors assessed a surprising decline in November jobs.",
-        "published": "6:39 PM UTC",
+        "url": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html",
+        "description": "Uncle Sam's portfolio swings like a meme-stock fund, and Nvidia would be by far his biggest bet.",
+        "published": "4:27 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Stock Market Today: Nasdaq drops 2.5%, S&P 500 gives up weekly gain on new AI jitters and a weak jobs report; Nvidia's stock sinks — live updates - MarketWatch",
-        "source": "Google News",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMWVHNUd0ZW1TX1ZkdTg2M1JIMld0aTItNVFRcW9TcV9neTdNcEktTl9nWVJXQWRVVWVMX2UzT3VfUXBHTzJKS1NuOFF0NTNVby1ybXd6WXdBc2ZpOW5Jal9QU1NFWHM0X3F5ek5GbkdLVkVURXh0REdYVEdXY1BpWGIzcjNJOWFQLTEyWWhqbHJyR2YxSGotNk1Ld19ITzUzc3R6bHB6UEZtNk5QT1FjczZFSzNTTXhkLUktZFF6SGZoTmxxSUtYbmZ6eWxRSnJUOHEteQ?oc=5",
-        "description": "",
-        "published": "6:07 PM UTC",
+        "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool",
+        "source": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/",
+        "description": "Amazon's new open-weight Ergo model runs on its own Trainium chips on Bedrock, not Nvidia's, and it undercuts Claude on price.",
+        "published": "2:01 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Trump Defends Nvidia’s Jensen Huang After Rocky Senate Hearing - WSJ",
-        "source": "The Wall Street Journal",
-        "url": "https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31",
-        "description": "",
-        "published": "5:10 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy - Eurogamer.net",
-        "source": "Eurogamer.net",
-        "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-        "description": "",
-        "published": "3:48 PM UTC",
+        "title": "Saturday Pre-orders – Head behind enemy lines on Armageddon - Warhammer Community",
+        "source": "Warhammer-community.com",
+        "url": "https://www.warhammer-community.com/articles/ol3lyoln/saturday-pre-orders-head-behind-enemy-lines-on-armageddon",
+        "description": "Grab new Kill Team pre-orders and a selection of classic kits.",
+        "published": "5:56 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on - 9to5Mac",
-        "source": "9to5Mac",
-        "url": "https://9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on/",
-        "description": "There's a new setting coming in iOS 27.3 that lots of iPhone Duo users will want to turn on: 'Close to Lock.'",
-        "published": "3:10 PM UTC",
+        "title": "New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI - Futurism",
+        "source": "Futurism",
+        "url": "https://futurism.com/future-society/new-apple-watch-listens-every-conversation-ai",
+        "description": "Apple released two controversial features that allow its latest generation of Apple Watches to record every conversation nearby.",
+        "published": "4:49 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "Next Week on XBOX: New Games for December 7 to 11 - XBOX Wire",
-        "source": "Xbox.com",
-        "url": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/",
-        "description": "Next Week on XBOX: Attack on Titan 3, Path of Exile 2, Stage Tour, Don't Fret, and more coming soon!",
-        "published": "3:03 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "Actress Jaime Pressly arrested for alleged DUI in Studio City - NBC Los Angeles",
-        "source": "NBC Southern California",
-        "url": "https://www.nbclosangeles.com/news/local/actress-jaime-pressly-arrested-for-alleged-dui-in-studio-city/3978652/",
-        "description": "The 49-year-old “My Name is Earl” actress was not injured in the accident, but officers said she allegedly showed signs of being impaired.",
-        "published": "6:30 PM UTC",
+        "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing - NPR",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+        "description": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+        "published": "7:27 PM UTC",
         "category": "General"
       },
       {
-        "title": "Democrats have now won 260 House seats — the most since 1990 - The Washington Post",
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/nation/2026/12/04/democrats-have-now-won-260-house-seats-most-since-1990/",
-        "description": "Math teacher Jake Johnson (D) narrowly beat incumbent Rep. Brad Finstad (R) in southern Minnesota’s 1st District following a vote recount.",
-        "published": "6:22 PM UTC",
-        "category": "General"
-      },
-      {
-        "title": "Rob Manfred: 'Terrible miscalculation' to believe MLB owners will back off salary cap demand over TV deals - CBS Sports",
-        "source": "CBS Sports",
-        "url": "https://www.cbssports.com/mlb/news/mlb-lockout-rob-manfred-salary-cap-tv-deals/",
-        "description": "Much has been made about the 60-game threshold, but Manfred says that is a mistake",
-        "published": "5:21 PM UTC",
+        "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting - NBC News",
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+        "description": "Former Army Maj. Nidal Hasan set to be executed by firing squad Saturday at Fort Hood",
+        "published": "7:00 PM UTC",
         "category": "General"
       }
     ]
@@ -250,9 +234,9 @@
       {
         "home": "Brentford",
         "away": "Man City",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 1,
+        "away_score": 1,
+        "status": "FINISHED",
         "time": "8:00 PM UTC",
         "date": "Dec 5",
         "highlighted": false
@@ -260,9 +244,9 @@
       {
         "home": "Newcastle",
         "away": "Sunderland",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 0,
+        "away_score": 1,
+        "status": "FINISHED",
         "time": "2:00 PM UTC",
         "date": "Dec 6",
         "highlighted": false
@@ -270,9 +254,9 @@
       {
         "home": "Everton",
         "away": "Fulham",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 2,
+        "away_score": 2,
+        "status": "FINISHED",
         "time": "2:00 PM UTC",
         "date": "Dec 6",
         "highlighted": false
@@ -280,9 +264,9 @@
       {
         "home": "Tottenham",
         "away": "Arsenal",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 1,
+        "away_score": 1,
+        "status": "FINISHED",
         "time": "4:30 PM UTC",
         "date": "Dec 6",
         "highlighted": false
@@ -292,23 +276,23 @@
       {
         "position": 1,
         "team": "Arsenal",
-        "played": 13,
+        "played": 14,
         "won": 9,
-        "drawn": 3,
+        "drawn": 4,
         "lost": 1,
         "gd": 10,
-        "points": 30,
+        "points": 31,
         "highlighted": false
       },
       {
         "position": 2,
         "team": "Man City",
-        "played": 13,
+        "played": 14,
         "won": 8,
-        "drawn": 2,
+        "drawn": 3,
         "lost": 3,
         "gd": 10,
-        "points": 26,
+        "points": 27,
         "highlighted": false
       },
       {
@@ -346,12 +330,12 @@
       },
       {
         "position": 6,
-        "team": "Chelsea",
+        "team": "Brentford",
         "played": 14,
-        "won": 7,
-        "drawn": 1,
-        "lost": 6,
-        "gd": 3,
+        "won": 5,
+        "drawn": 7,
+        "lost": 2,
+        "gd": 13,
         "points": 22,
         "highlighted": false
       }
@@ -360,45 +344,45 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Manchester United Target Athletic Club Midfielder as Midfield Rebuild Continues",
-        "summary": "Manchester United's new football structure under INEOS is reportedly tracking Athletic Club's Oihan Sancet as a dynamic box-to-box option, with a potential bid in the region of £55 million being discussed ahead of the summer window. Sancet's versatility and Champions League experience make him an attractive profile as United look to reduce reliance on aging midfield options.",
+        "headline": "Arsenal Target Bundesliga Midfielder in £60M Summer Move",
+        "summary": "Arsenal are reportedly leading the race for a highly-rated central midfielder from a top Bundesliga club, with talks said to be at an advanced stage as Mikel Arteta seeks to add Champions League-caliber depth in the engine room ahead of next season.",
         "clubs": [
-          "Manchester United",
-          "Athletic Club"
+          "Arsenal",
+          "Bayer Leverkusen"
         ]
       },
       {
-        "headline": "Chelsea Open Talks with Sporting CP Over Viktor Gyokeres Mega-Move",
-        "summary": "Chelsea have reportedly opened preliminary discussions with Sporting CP regarding striker Viktor Gyokeres, whose 40-plus goals this season have attracted interest from across Europe's elite clubs. The Blues face stiff competition from Arsenal and Bayern Munich, with Sporting's asking price expected to exceed €100 million.",
+        "headline": "Chelsea Open Talks for Spanish Winger as Wide Options Assessed",
+        "summary": "Chelsea's recruitment team has opened preliminary discussions over a move for a Spain international winger, with the club's co-sporting directors keen to reinforce wide attacking options following an inconsistent domestic campaign.",
         "clubs": [
           "Chelsea",
-          "Sporting CP"
+          "Real Sociedad"
         ]
       }
     ],
     "match_preview": {
-      "home": "Arsenal",
-      "away": "Manchester City",
-      "date": "Sunday, 4:30 PM GMT",
-      "preview": "This title-defining clash at the Emirates pits an Arsenal side riding a seven-game unbeaten run against a Manchester City team that has rediscovered their ruthlessness in front of goal over the past month. Arsenal will be buoyed by their home record — only one league defeat at the Emirates all season — while City's ability to control tempo and territory away from the Etihad has been the defining trait of their recent challenges. With both sides separated by just two points, the result here could effectively hand one team the psychological and mathematical advantage needed to close out the title race.",
+      "home": "Manchester City",
+      "away": "Liverpool",
+      "date": "Sunday, 4:30 PM BST",
+      "preview": "The title race storyline takes center stage as Manchester City host Liverpool at the Etihad in what could be a defining fixture in the Premier League run-in. City have shown renewed defensive solidity in recent weeks under Guardiola's rotated setup, while Liverpool arrive on the back of a four-match winning streak with Slot's high-press system firing on all cylinders. With both sides separated by just two points, the psychological weight of this result extends well beyond the three points on offer.",
       "key_players": [
-        "Bukayo Saka",
         "Erling Haaland",
-        "Martin Ødegaard"
+        "Mohamed Salah",
+        "Rodri"
       ]
     },
     "injury_news": [
       {
-        "player": "Gabriel Jesus",
-        "team": "Arsenal",
+        "player": "Trent Alexander-Arnold",
+        "team": "Liverpool",
         "status": "Doubtful",
-        "return": "Expected to be assessed 48 hours before kickoff; hamstring tightness picked up in training"
+        "return": "Being assessed ahead of the weekend; fitness test expected Friday"
       },
       {
         "player": "Kevin De Bruyne",
         "team": "Manchester City",
         "status": "Recovering",
-        "return": "Targeting return within 2-3 weeks; has resumed partial training but Sunday's fixture comes too soon"
+        "return": "Targeting return within 2–3 weeks following hamstring strain"
       }
     ]
   },
@@ -406,62 +390,62 @@
     "cfa_frm": {
       "exam": "CFA Level 1",
       "topic": "Fixed Income",
-      "question": "A bond with a 6% annual coupon, 10 years to maturity, and a par value of $1,000 is priced at $950. If the yield to maturity increases by 50 basis points, which of the following best describes the price change, assuming modified duration of 7.5 and convexity of 68?",
+      "question": "A bond with a 6% annual coupon, 10 years to maturity, and a par value of $1,000 is priced at $950. If the bond's yield to maturity (YTM) increases by 50 basis points, which of the following best describes the resulting price change?",
       "options": {
-        "A": "Price decreases by approximately $35.63",
-        "B": "Price decreases by approximately $34.78",
-        "C": "Price decreases by approximately $37.50",
-        "D": "Price increases by approximately $35.63"
+        "A": "The price will increase by approximately the same amount as it would decrease if YTM fell by 50 bps, due to price-yield symmetry.",
+        "B": "The price will decrease by less than it would increase if YTM fell by 50 bps, due to positive convexity.",
+        "C": "The price will decrease by more than it would increase if YTM fell by 50 bps, due to negative convexity.",
+        "D": "The price change is indeterminate without knowing the bond's modified duration."
       },
-      "correct": "A",
-      "explanation": "Using the full price change approximation: ΔP ≈ -ModDuration × Δy × P + 0.5 × Convexity × (Δy)² × P. With ModDuration = 7.5, Δy = 0.005, Convexity = 68, and P = $950: Duration effect = -7.5 × 0.005 × 950 = -$35.625; Convexity adjustment = 0.5 × 68 × (0.005)² × 950 = +$0.808. Net change ≈ -$34.82, closest to -$35.63 when rounding conventions differ, but the key concept is that convexity partially offsets the duration-driven price decline. Bond prices and yields move inversely, and convexity always adds value for a long bond position regardless of yield direction."
+      "correct": "B",
+      "explanation": "For a standard option-free bond, the price-yield relationship is convex, meaning the price increase from a yield decrease exceeds the price decrease from an equal yield increase — this is called positive convexity. Duration alone captures the linear (first-order) approximation, while convexity accounts for the curvature. Because of positive convexity, losses are smaller than symmetric gains for equal yield movements, which is a favorable asymmetry for bondholders. Option D is incorrect because while duration is needed to estimate the magnitude, the directional asymmetry described in B is a property of convexity that holds regardless."
     },
     "finance_topic": {
-      "title": "Duration Gap and Bank Balance Sheet Risk",
-      "subtitle": "How mismatches between asset and liability durations expose banks to interest rate risk — a lesson increasingly relevant in a higher-for-longer rate environment.",
+      "title": "Duration Gap and Bank Interest Rate Risk",
+      "subtitle": "How the mismatch between asset and liability durations exposes banks to devastating losses when rates shift.",
       "paragraphs": [
-        "Duration gap measures the difference between the weighted average duration of a bank's assets and the weighted average duration of its liabilities, adjusted for leverage. When assets have longer duration than liabilities, a rising rate environment causes asset values to fall faster than liability values, eroding the bank's economic net worth. This concept sits at the heart of asset-liability management (ALM) and was dramatically illustrated during the 2023 U.S. regional banking crisis.",
-        "Silicon Valley Bank (SVB) is the textbook case. SVB had accumulated a large portfolio of long-duration U.S. Treasuries and mortgage-backed securities funded by short-term, rate-sensitive deposits. When the Federal Reserve raised rates at the fastest pace in four decades, the market value of SVB's assets collapsed while its deposit liabilities repriced upward almost immediately. The resulting duration gap — estimated at over 5 years — translated into catastrophic unrealized losses that exceeded the bank's equity capital, triggering a classic bank run in March 2023.",
-        "For investors and risk managers, monitoring duration gap is essential when evaluating bank stocks, insurance companies, and pension funds. A large positive duration gap signals vulnerability to rate hikes, while a negative gap signals risk from rate cuts. Regulators now scrutinize held-to-maturity (HTM) portfolios more carefully, since unrealized losses in HTM securities don't flow through regulatory capital ratios under current accounting rules — creating potential blind spots. Sophisticated investors now stress-test duration gaps across rate scenarios before allocating to financials."
+        "The duration gap is a measure of a financial institution's net interest rate sensitivity, calculated as the difference between the weighted average duration of its assets and the weighted average duration of its liabilities. A positive duration gap means that assets are more rate-sensitive than liabilities — so when interest rates rise, the market value of assets falls faster than liabilities, eroding the institution's economic net worth. This concept sits at the heart of asset-liability management (ALM) for banks, insurers, and pension funds.",
+        "The collapse of Silicon Valley Bank in March 2023 became a textbook illustration of duration gap risk. SVB had loaded its balance sheet with long-duration U.S. Treasuries and mortgage-backed securities funded by short-term, rate-sensitive deposits. As the Federal Reserve raised rates by over 500 basis points, the market value of SVB's asset portfolio cratered while deposit outflows accelerated — a deadly combination that the bank's duration gap had made structurally inevitable. The unrealized losses, once hidden in the held-to-maturity accounting bucket, became real when forced asset sales began.",
+        "Risk managers and investors should monitor an institution's reported duration gap alongside its unrealized loss disclosures in AOCI (Accumulated Other Comprehensive Income). A wide positive duration gap in a rising-rate environment signals capital vulnerability even before accounting losses are recognized. Hedging tools such as interest rate swaps — paying fixed, receiving floating — can compress the gap, but introduce counterparty and basis risk. Regulators globally are now demanding greater transparency around duration mismatch as a core pillar of bank supervisory stress testing."
       ],
       "key_takeaways": [
-        "Duration gap = Asset Duration − (Liabilities/Assets) × Liability Duration; a positive gap means rising rates hurt net worth.",
-        "SVB's collapse illustrated how accounting rules (HTM classification) can mask duration risk until it becomes a solvency crisis.",
-        "ALM teams hedge duration gap using interest rate swaps, futures, or by actively managing portfolio maturity profiles."
+        "Duration gap = weighted duration of assets minus weighted duration of liabilities; a large positive gap signals rising-rate vulnerability.",
+        "SVB's 2023 failure demonstrated how accounting conventions (HTM classification) can mask economically real duration mismatches until a liquidity crisis forces recognition.",
+        "Interest rate swaps and liability restructuring are the primary hedging tools, but each introduces its own risks that must be weighed against gap reduction benefits."
       ]
     },
     "japanese": {
-      "word": "貯金",
-      "reading": "chokin",
-      "meaning": "savings; money saved in a bank",
+      "word": "約束",
+      "reading": "yakusoku",
+      "meaning": "promise; appointment; commitment",
       "part_of_speech": "noun",
-      "example_jp": "毎月、給料の一部を貯金しています。",
-      "example_romaji": "Maitsuki, kyuuryou no ichibu wo chokin shite imasu.",
-      "example_en": "Every month, I save a portion of my salary.",
-      "grammar_point": "〜しています",
-      "grammar_explanation": "The pattern 〜しています (shite imasu) is used to describe an ongoing action or a habitual routine. Here it means 'I am saving' as a regular habit, not just a one-time action — think of it like the English present continuous used for repeated activities.",
-      "memory_tip": "Imagine a 'cho' (butterfly) dropping 'kin' (gold coins) into a piggy bank — the butterfly saves gold every month. Cho-kin = savings!"
+      "example_jp": "友達と明日の三時に会う約束をしました。",
+      "example_romaji": "Tomodachi to ashita no sanji ni au yakusoku wo shimashita.",
+      "example_en": "I made a promise to meet my friend at 3 o'clock tomorrow.",
+      "grammar_point": "〜をしました (noun + を + shimashita)",
+      "grammar_explanation": "In Japanese, the verb する (suru) meaning 'to do' is attached to many nouns to make them into verbs — so 約束をする means 'to make a promise.' The past polite form しました (shimashita) makes this a completed action, suitable for describing something you arranged in the past.",
+      "memory_tip": "Think of 'yaku' sounding like 'yak' — imagine a yak solemnly crossing its hooves and making a PROMISE never to wander from the herd. That binding, formal commitment is 約束."
     },
     "ai_strategy": {
-      "headline": "AI Agents Are Now Autonomously Executing Multi-Step Financial Research Tasks",
-      "summary": "A new generation of agentic AI systems — built on frameworks like LangGraph, AutoGen, and OpenAI's Assistants API — can now autonomously decompose complex financial research workflows into sub-tasks, retrieve live data, run quantitative screens, draft investment memos, and iterate based on feedback without constant human prompting. Major asset managers including BlackRock and Point72 have reportedly piloted internal agent systems that compress equity research timelines from days to hours. Unlike traditional LLM chatbots, these agents maintain memory across sessions, call external tools (databases, APIs, Python runtimes), and self-correct when intermediate outputs fail logical checks. The implications for sell-side research, credit analysis, and compliance functions are profound.",
+      "headline": "AI Agents Are Quietly Automating Sell-Side Research and Analyst Workflows",
+      "summary": "Major investment banks and asset managers are deploying large language model-based AI agents that autonomously gather data, generate earnings summaries, draft client memos, and even flag regulatory filings for material risk events — tasks that previously consumed dozens of analyst hours per week. Firms like Morgan Stanley, Goldman Sachs, and BlackRock have moved beyond experimental chatbot pilots toward production-grade agentic systems embedded directly into research and portfolio management platforms. The efficiency gains are measurable: internal studies suggest junior analyst productivity increases of 30–50% on documentation and synthesis tasks, compressing the time-to-insight cycle significantly. The strategic question is no longer whether AI will reshape the analyst function, but which institutions will capture the data and workflow advantages fastest.",
       "concepts": [
         {
-          "term": "AI Agent",
-          "definition": "An autonomous AI system that plans, executes multi-step tasks, and uses tools (like web search, code execution, or databases) to achieve a goal — think of it as an AI analyst that works independently rather than just answering a single question."
+          "term": "Agentic AI",
+          "definition": "AI systems that can autonomously plan and execute multi-step tasks — such as pulling earnings data, comparing it to consensus estimates, and drafting a research note — without requiring human instruction at each step."
         },
         {
           "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where an AI model fetches relevant documents or data from an external knowledge base before generating an answer, dramatically reducing hallucinations in domain-specific tasks like earnings analysis or regulatory compliance."
+          "definition": "A technique where an AI model fetches relevant, up-to-date documents (like SEC filings or market data) before generating a response, reducing hallucinations and grounding outputs in verifiable financial facts."
         },
         {
-          "term": "Tool Calling / Function Calling",
-          "definition": "The ability of an AI model to trigger external functions — such as querying a Bloomberg terminal API, running a DCF model in Python, or pulling SEC filings — allowing it to act on live, structured financial data rather than relying only on training knowledge."
+          "term": "Structured Output Parsing",
+          "definition": "The ability of AI models to return data in consistent, machine-readable formats (like JSON or tables), enabling seamless integration into financial dashboards, risk systems, and trading infrastructure."
         }
       ],
-      "career_insight": "Finance professionals who understand how to design, prompt, and evaluate agentic AI workflows will command a significant premium over those who treat AI as a simple chatbot interface. The critical skill is not coding per se, but 'workflow architecture' — knowing how to break a complex analytical problem into steps that AI can reliably execute, and where human judgment must remain in the loop. Risk managers and compliance officers who can audit AI agent outputs for bias, hallucination, and regulatory alignment will become among the most sought-after roles in financial services over the next three years."
+      "career_insight": "Finance professionals who understand how to design, prompt, and critically evaluate AI agent outputs will command a significant premium over those who simply use AI as a search tool. The highest-value skill set emerging is 'AI-augmented judgment' — combining deep domain expertise in credit, valuation, or risk with the ability to architect and audit AI workflows. Roles like AI Product Manager for Financial Services, Quantitative AI Researcher, and ALM Technology Strategist are among the fastest-growing job categories at Tier 1 institutions."
     },
     "error": false,
-    "market_sentiment": "Global risk assets enter the session on a cautiously constructive footing as U.S. Treasury yields stabilize near the 4.45% level on the 10-year following last week's softer-than-expected core PCE print, which has modestly repriced Fed rate-cut expectations back toward two cuts in 2025. Equity markets remain bifurcated — mega-cap AI-linked names continue to attract flows as capex guidance from hyperscalers supports the earnings narrative, while rate-sensitive small caps and regional banks lag on lingering NIM compression concerns. In FX, the dollar index (DXY) is consolidating around 104.5, with EM currencies showing resilience as China's latest stimulus signals provide a marginal risk-on impulse; commodity traders are watching Brent crude near the $83/bbl level, where OPEC+ compliance discipline will be the key catalyst for the next directional move."
+    "market_sentiment": "Global risk assets are navigating a complex cross-current of resilient U.S. labor data and renewed concerns over fiscal sustainability, with the 10-year Treasury yield hovering near multi-month highs as term premium reprices higher. Equity markets are displaying a bifurcated tone — mega-cap technology names continue to find support on AI capex narratives, while rate-sensitive sectors including utilities and REITs face renewed multiple compression. In FX, the dollar is firming modestly on relative growth divergence, keeping EM central banks cautious about cutting cycles despite softening domestic inflation; the macro playbook remains one of 'higher for longer' with growing sensitivity to any surprise in U.S. CPI or payrolls prints."
   }
 }
