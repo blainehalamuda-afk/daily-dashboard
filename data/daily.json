@@ -1,38 +1,38 @@
 {
-  "generated_at": "7:36 PM UTC",
-  "date": "Sunday, December 6, 2026",
+  "generated_at": "1:42 AM UTC",
+  "date": "Tuesday, December 8, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 66,
-    "feels_like_f": 67,
-    "high_f": 68,
-    "low_f": 64,
-    "description": "Light Rain",
-    "icon": "🌧️",
-    "humidity": 91,
+    "temp_f": 54,
+    "feels_like_f": 52,
+    "high_f": 56,
+    "low_f": 50,
+    "description": "Clear Sky",
+    "icon": "☀️",
+    "humidity": 61,
     "wind_mph": 8,
     "forecast": [
-      {
-        "day": "Mon",
-        "icon": "🌧️",
-        "high": 62,
-        "low": 62,
-        "description": "Light Rain"
-      },
-      {
-        "day": "Tue",
-        "icon": "☀️",
-        "high": 38,
-        "low": 38,
-        "description": "Clear Sky"
-      },
       {
         "day": "Wed",
         "icon": "☁️",
         "high": 39,
         "low": 39,
         "description": "Overcast Clouds"
+      },
+      {
+        "day": "Thu",
+        "icon": "🌧️",
+        "high": 47,
+        "low": 47,
+        "description": "Light Rain"
+      },
+      {
+        "day": "Fri",
+        "icon": "☁️",
+        "high": 39,
+        "low": 39,
+        "description": "Broken Clouds"
       }
     ]
   },
@@ -43,9 +43,9 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 728.08,
-        "change": -11.1,
-        "change_pct": -1.5,
+        "price": 721.14,
+        "change": -6.94,
+        "change_pct": -0.95,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -54,10 +54,10 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 345.87,
-        "change": -0.98,
-        "change_pct": -0.28,
-        "up": false,
+        "price": 349.46,
+        "change": 3.59,
+        "change_pct": 1.04,
+        "up": true,
         "is_crypto": false,
         "error": false
       },
@@ -65,9 +65,9 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 138.81,
-        "change": -11.76,
-        "change_pct": -7.81,
+        "price": 130.87,
+        "change": -7.94,
+        "change_pct": -5.72,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 410.65,
-        "change": -14.11,
-        "change_pct": -3.32,
+        "price": 368.12,
+        "change": -42.53,
+        "change_pct": -10.36,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -87,9 +87,9 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 46100.01,
-        "change": 2920.05,
-        "change_pct": 6.76,
+        "price": 46838.22,
+        "change": 626.36,
+        "change_pct": 1.36,
         "up": true,
         "is_crypto": true,
         "error": false
@@ -98,10 +98,10 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1436.76,
-        "change": 122.38,
-        "change_pct": 9.31,
-        "up": true,
+        "price": 1431.35,
+        "change": -2.36,
+        "change_pct": -0.16,
+        "up": false,
         "is_crypto": true,
         "error": false
       }
@@ -111,167 +111,82 @@
     "error": false,
     "articles": [
       {
-        "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News",
-        "source": "Internet",
-        "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-        "description": "OpenAI and Anthropic say their researchers found cryptographic weaknesses behind the NSA warning, but NIST's post-quantum standards are unaffected.",
-        "published": "6:12 PM UTC",
+        "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg",
+        "source": "Google News",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
+        "description": "",
+        "published": "10:12 PM UTC",
         "category": "Business"
       },
       {
-        "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day - Yahoo Finance",
-        "source": "Yahoo Entertainment",
-        "url": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html",
-        "description": "Uncle Sam's portfolio swings like a meme-stock fund, and Nvidia would be by far his biggest bet.",
-        "published": "4:27 PM UTC",
+        "title": "Oracle Stock Edges Toward a Death Cross: Will Earnings Help to Turn the Tide? - Benzinga",
+        "source": "Benzinga",
+        "url": "https://www.benzinga.com/markets/equities/26/12/63902342/oracle-stock-edges-toward-a-death-cross-will-earnings-help-to-turn-the-tide",
+        "description": "Oracle stock extended its sharp sell-off last week as the rotation out of AI companies continued. Will its earnings help to turn the tide?",
+        "published": "10:00 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool",
-        "source": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/",
-        "description": "Amazon's new open-weight Ergo model runs on its own Trainium chips on Bedrock, not Nvidia's, and it undercuts Claude on price.",
-        "published": "2:01 PM UTC",
+        "title": "US stock markets to launch overnight trading late Sunday - AP News",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/overnight-exchanges-trading-stocks-e14dabab1d0cca96a6e87156ead44110",
+        "description": "Major U.S. financial exchanges will extend trading to overnight hours starting late Sunday in a move mostly intended to serve overseas investors. Overnight trading is already possible through some bro",
+        "published": "9:34 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Saturday Pre-orders – Head behind enemy lines on Armageddon - Warhammer Community",
-        "source": "Warhammer-community.com",
-        "url": "https://www.warhammer-community.com/articles/ol3lyoln/saturday-pre-orders-head-behind-enemy-lines-on-armageddon",
-        "description": "Grab new Kill Team pre-orders and a selection of classic kits.",
-        "published": "5:56 PM UTC",
+        "title": "‘90% safety company’: Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster - Fox Business",
+        "source": "Google News",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWUJEaHRMRm0temZQX0RrVGtTVnZZblhfSGEtQmNzZk9XNGhyN180VWMxM05pcDZFRVRSVmUxb1gzYlFFVVhoUUNjSm93NkNqc1U4YzZlZ3V2NEdnLU5HV0l1OG02bUJpNTlMc2hReU1BYlk2OElreU1jRzUwY1VKbE51alpDUTJ2Y0lWenVmWmlhNDZIbFJTdWs4MG9WeTVFS3RFYnZVXzFDWjVDbDhBbVJhbVfSAboBQVVfeXFMTlh1N1htbzlmeUlPelRTM2tRUTZfZEFxdG9zME9JUHZyNW1XUm5seUtMMXBuT05Fd2hHcVJxRXh0Ujl6Nmd3SlNnS3dYRHhwSmVnRlpLRmRLNWRBN1VBd0xZNHhBTTRwSFR4TTlrOGR3WkwwVGp1YUFkUTlra3VUa2pLc0c3OGNkXy1VRDVDOW1Ieklla0hFbjJqTndJdVdDZ2ExTFhvWHpTNnEwcmh1YzVuZmw5eDh6T0ZR?oc=5",
+        "description": "",
+        "published": "11:31 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI - Futurism",
-        "source": "Futurism",
-        "url": "https://futurism.com/future-society/new-apple-watch-listens-every-conversation-ai",
-        "description": "Apple released two controversial features that allow its latest generation of Apple Watches to record every conversation nearby.",
-        "published": "4:49 PM UTC",
+        "title": "Video games may prevent violence now: North Carolina police discloses steep crime rate drop since GTA 6’s release - Yahoo",
+        "source": "Destructoid",
+        "url": "https://www.destructoid.com/gta-6-seems-to-have-lowered-crime-in-north-carolina/",
+        "description": "Yippee. The post Video games may prevent violence now: North Carolina police discloses steep crime rate drop since GTA 6’s release appeared first on Destruct...",
+        "published": "9:00 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing - NPR",
-        "source": "NPR",
-        "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-        "description": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-        "published": "7:27 PM UTC",
+        "title": "Apple could build an App Store for AI agents - The Verge",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "description": "Bloomberg’s Mark Gurman says Apple is embracing a ‘legacy approach to software’ with an App Store for AI agents.",
+        "published": "7:11 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "Bills gamble and go for it on fourth down, Patriots get a massive stop on Josh Allen for the win - Yahoo Sports",
+        "source": "Google News",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPblNsV3ZZVTUzWFRjdndHQ0RMc3M5R2ozRS1nZUpITUtVRHh2MFhIdGFCWlM5Z2YzakszMXR2eXRVOUhfMEFtRUNGV1NZWHU1eHVNU1FqbExZLU56WlZ2TDRVcktqZHlQbkZMUWtNYktoa1dNWFpXRU9yTUZDYVE2SmVtbFZpSi12Tnp6ZHd1R0RYcnVsdGVtS1d5alg4UVJ5bjBsWXBVYjFNLTkxaGlQSmtQMHYzNmtTckJXWTdSY0phbEt3MUhUN3dGZFVfTjU0NWxCcF9lWHpkb2xv?oc=5",
+        "description": "",
+        "published": "12:41 AM UTC",
         "category": "General"
       },
       {
-        "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting - NBC News",
+        "title": "Houthi Drone Strike Damages Skyscraper in Saudi Capital - The New York Times",
+        "source": "Google News",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNEN0tMV2RMb01kR0FWTE9sVUVxelVfRllxYkxhT01XVUxsckNRcVNsVkR0VGU3dFQtQUZvTWtZM3k3OVpwYXhpTUJHVER2Ty1LWXJnWE5BQkNUcGZBbW1nWUotZnpneFh3NHVyZ1R1MGUtRFdMNEdpdDJwMk1MWl9YU2IzUGNadDEw?oc=5",
+        "description": "",
+        "published": "11:01 PM UTC",
+        "category": "General"
+      },
+      {
+        "title": "Sen. Chuck Schumer says he will not seek re-election in 2028 - NBC News",
         "source": "NBC News",
-        "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
-        "description": "Former Army Maj. Nidal Hasan set to be executed by firing squad Saturday at Fort Hood",
-        "published": "7:00 PM UTC",
+        "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058",
+        "description": "Chuck Schumer, the Senate majority leader-designate, will not seek re-election in 2028, capping off more than a quarter century as a senator, he announced on Sunday.",
+        "published": "11:00 PM UTC",
         "category": "General"
       }
     ]
   },
   "sports": {
     "error": false,
-    "matches": [
-      {
-        "home": "Chelsea",
-        "away": "Liverpool",
-        "home_score": 3,
-        "away_score": 0,
-        "status": "FINISHED",
-        "time": "12:30 PM UTC",
-        "date": "Dec 5",
-        "highlighted": false
-      },
-      {
-        "home": "Leeds United",
-        "away": "Ipswich Town",
-        "home_score": 2,
-        "away_score": 1,
-        "status": "FINISHED",
-        "time": "3:00 PM UTC",
-        "date": "Dec 5",
-        "highlighted": false
-      },
-      {
-        "home": "Bournemouth",
-        "away": "Hull City",
-        "home_score": 0,
-        "away_score": 2,
-        "status": "FINISHED",
-        "time": "3:00 PM UTC",
-        "date": "Dec 5",
-        "highlighted": false
-      },
-      {
-        "home": "Aston Villa",
-        "away": "Crystal Palace",
-        "home_score": 3,
-        "away_score": 3,
-        "status": "FINISHED",
-        "time": "3:00 PM UTC",
-        "date": "Dec 5",
-        "highlighted": false
-      },
-      {
-        "home": "Man United",
-        "away": "Coventry City",
-        "home_score": 3,
-        "away_score": 1,
-        "status": "FINISHED",
-        "time": "4:35 PM UTC",
-        "date": "Dec 5",
-        "highlighted": false
-      },
-      {
-        "home": "Nottingham",
-        "away": "Brighton Hove",
-        "home_score": 0,
-        "away_score": 0,
-        "status": "FINISHED",
-        "time": "5:30 PM UTC",
-        "date": "Dec 5",
-        "highlighted": false
-      },
-      {
-        "home": "Brentford",
-        "away": "Man City",
-        "home_score": 1,
-        "away_score": 1,
-        "status": "FINISHED",
-        "time": "8:00 PM UTC",
-        "date": "Dec 5",
-        "highlighted": false
-      },
-      {
-        "home": "Newcastle",
-        "away": "Sunderland",
-        "home_score": 0,
-        "away_score": 1,
-        "status": "FINISHED",
-        "time": "2:00 PM UTC",
-        "date": "Dec 6",
-        "highlighted": false
-      },
-      {
-        "home": "Everton",
-        "away": "Fulham",
-        "home_score": 2,
-        "away_score": 2,
-        "status": "FINISHED",
-        "time": "2:00 PM UTC",
-        "date": "Dec 6",
-        "highlighted": false
-      },
-      {
-        "home": "Tottenham",
-        "away": "Arsenal",
-        "home_score": 1,
-        "away_score": 1,
-        "status": "FINISHED",
-        "time": "4:30 PM UTC",
-        "date": "Dec 6",
-        "highlighted": false
-      }
-    ],
+    "matches": [],
     "standings": [
       {
         "position": 1,
@@ -344,108 +259,108 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Arsenal Target Bundesliga Midfielder in £60M Summer Move",
-        "summary": "Arsenal are reportedly leading the race for a highly-rated central midfielder from a top Bundesliga club, with talks said to be at an advanced stage as Mikel Arteta seeks to add Champions League-caliber depth in the engine room ahead of next season.",
+        "headline": "Arsenal Revive Interest in RB Leipzig's Xavi Simons Amid Midfield Rebuild",
+        "summary": "Arsenal are reportedly monitoring Xavi Simons as Mikel Arteta seeks a dynamic, progressive midfielder capable of unlocking defenses in the final third. Leipzig's asking price of £70m is seen as a potential sticking point, though the Gunners' commercial growth gives them financial firepower.",
         "clubs": [
           "Arsenal",
-          "Bayer Leverkusen"
+          "RB Leipzig"
         ]
       },
       {
-        "headline": "Chelsea Open Talks for Spanish Winger as Wide Options Assessed",
-        "summary": "Chelsea's recruitment team has opened preliminary discussions over a move for a Spain international winger, with the club's co-sporting directors keen to reinforce wide attacking options following an inconsistent domestic campaign.",
+        "headline": "Tottenham Target Napoli's Khvicha Kvaratskhelia Replacement as Wide Option",
+        "summary": "With Spurs still searching for a consistent wide threat, the club's recruitment team has held preliminary talks regarding a potential move for a Serie A winger in the January window. Personal terms are described as straightforward, but the transfer fee negotiations remain complex.",
         "clubs": [
-          "Chelsea",
-          "Real Sociedad"
+          "Tottenham Hotspur",
+          "Napoli"
         ]
       }
     ],
     "match_preview": {
       "home": "Manchester City",
       "away": "Liverpool",
-      "date": "Sunday, 4:30 PM BST",
-      "preview": "The title race storyline takes center stage as Manchester City host Liverpool at the Etihad in what could be a defining fixture in the Premier League run-in. City have shown renewed defensive solidity in recent weeks under Guardiola's rotated setup, while Liverpool arrive on the back of a four-match winning streak with Slot's high-press system firing on all cylinders. With both sides separated by just two points, the psychological weight of this result extends well beyond the three points on offer.",
+      "date": "Sunday, 3:00 PM GMT",
+      "preview": "The standout fixture of the Premier League weekend pits Pep Guardiola's City — seeking to arrest an inconsistent run of form — against Arne Slot's Liverpool, who arrive as genuine title contenders riding a wave of confidence and cohesion. City's home record at the Etihad remains formidable, but Liverpool's high press and transition play pose a unique tactical problem that Guardiola has rarely solved convincingly in recent seasons. With both sides in the top four and separated by just two points, this match could have significant title implications before the winter break.",
       "key_players": [
-        "Erling Haaland",
         "Mohamed Salah",
-        "Rodri"
+        "Erling Haaland",
+        "Alexis Mac Allister"
       ]
     },
     "injury_news": [
       {
-        "player": "Trent Alexander-Arnold",
-        "team": "Liverpool",
-        "status": "Doubtful",
-        "return": "Being assessed ahead of the weekend; fitness test expected Friday"
-      },
-      {
         "player": "Kevin De Bruyne",
         "team": "Manchester City",
+        "status": "Doubtful",
+        "return": "Being assessed ahead of the weekend; possible return within 7-10 days"
+      },
+      {
+        "player": "Diogo Jota",
+        "team": "Liverpool",
         "status": "Recovering",
-        "return": "Targeting return within 2–3 weeks following hamstring strain"
+        "return": "Expected back in first-team training within 2-3 weeks"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "CFA Level 1",
-      "topic": "Fixed Income",
-      "question": "A bond with a 6% annual coupon, 10 years to maturity, and a par value of $1,000 is priced at $950. If the bond's yield to maturity (YTM) increases by 50 basis points, which of the following best describes the resulting price change?",
+      "exam": "FRM Part 2",
+      "topic": "Credit Risk",
+      "question": "A bank models its credit portfolio using a Gaussian copula to capture default correlation. During a period of market stress, the bank observes that actual joint default rates significantly exceed model predictions. Which of the following BEST explains this discrepancy?",
       "options": {
-        "A": "The price will increase by approximately the same amount as it would decrease if YTM fell by 50 bps, due to price-yield symmetry.",
-        "B": "The price will decrease by less than it would increase if YTM fell by 50 bps, due to positive convexity.",
-        "C": "The price will decrease by more than it would increase if YTM fell by 50 bps, due to negative convexity.",
-        "D": "The price change is indeterminate without knowing the bond's modified duration."
+        "A": "The Gaussian copula overestimates tail dependence, causing the model to predict too many joint defaults under stress.",
+        "B": "The Gaussian copula exhibits zero tail dependence, underestimating the probability of simultaneous defaults in extreme market conditions.",
+        "C": "The Gaussian copula assumes defaults are independent, making it unsuitable for any correlated credit portfolio.",
+        "D": "The Gaussian copula overestimates recovery rates during stress periods, inflating predicted credit losses."
       },
       "correct": "B",
-      "explanation": "For a standard option-free bond, the price-yield relationship is convex, meaning the price increase from a yield decrease exceeds the price decrease from an equal yield increase — this is called positive convexity. Duration alone captures the linear (first-order) approximation, while convexity accounts for the curvature. Because of positive convexity, losses are smaller than symmetric gains for equal yield movements, which is a favorable asymmetry for bondholders. Option D is incorrect because while duration is needed to estimate the magnitude, the directional asymmetry described in B is a property of convexity that holds regardless."
+      "explanation": "The Gaussian copula has a critical limitation known as zero tail dependence — in the extreme tails of the distribution, it effectively implies that joint extreme events (simultaneous defaults) become asymptotically independent. This means the model severely underestimates co-movement in stress scenarios where correlations spike. This flaw was central to the mispricing of CDOs during the 2007–2009 financial crisis. Alternative copulas such as the Student-t copula, which exhibits positive tail dependence, are better suited to capturing clustered defaults in stress environments."
     },
     "finance_topic": {
-      "title": "Duration Gap and Bank Interest Rate Risk",
-      "subtitle": "How the mismatch between asset and liability durations exposes banks to devastating losses when rates shift.",
+      "title": "Basis Risk in Hedging Strategies",
+      "subtitle": "Understanding why a seemingly perfect hedge can still leave investors exposed to unexpected losses.",
       "paragraphs": [
-        "The duration gap is a measure of a financial institution's net interest rate sensitivity, calculated as the difference between the weighted average duration of its assets and the weighted average duration of its liabilities. A positive duration gap means that assets are more rate-sensitive than liabilities — so when interest rates rise, the market value of assets falls faster than liabilities, eroding the institution's economic net worth. This concept sits at the heart of asset-liability management (ALM) for banks, insurers, and pension funds.",
-        "The collapse of Silicon Valley Bank in March 2023 became a textbook illustration of duration gap risk. SVB had loaded its balance sheet with long-duration U.S. Treasuries and mortgage-backed securities funded by short-term, rate-sensitive deposits. As the Federal Reserve raised rates by over 500 basis points, the market value of SVB's asset portfolio cratered while deposit outflows accelerated — a deadly combination that the bank's duration gap had made structurally inevitable. The unrealized losses, once hidden in the held-to-maturity accounting bucket, became real when forced asset sales began.",
-        "Risk managers and investors should monitor an institution's reported duration gap alongside its unrealized loss disclosures in AOCI (Accumulated Other Comprehensive Income). A wide positive duration gap in a rising-rate environment signals capital vulnerability even before accounting losses are recognized. Hedging tools such as interest rate swaps — paying fixed, receiving floating — can compress the gap, but introduce counterparty and basis risk. Regulators globally are now demanding greater transparency around duration mismatch as a core pillar of bank supervisory stress testing."
+        "Basis risk arises when the asset being hedged and the instrument used to hedge it do not move in perfect lockstep. The 'basis' is defined as the difference between the spot price of the exposure being hedged and the futures or derivative price of the hedging instrument. Even when a risk manager constructs a hedge with high correlation between the two positions, imperfect correlation, different maturities, or mismatched underlying assets can cause the hedge to perform poorly relative to expectations. Basis risk is thus the residual risk that remains after a hedge is put in place.",
+        "A classic real-world example involves jet fuel hedging by airlines. Airlines often hedge using crude oil futures because jet fuel futures markets are less liquid. While jet fuel prices and crude oil prices are highly correlated over time, refining margins and supply-demand dynamics for refined products can diverge sharply from crude. During COVID-19, airlines that held crude oil hedges found that jet fuel crack spreads collapsed independently of crude prices, meaning their hedges failed to offset the actual cost declines — and in some cases, the hedges produced losses while the underlying fuel costs also fell. Similarly, bond portfolio managers hedging with Treasury futures face basis risk when their corporate bond holdings widen in spread independent of rate movements.",
+        "For risk managers, basis risk must be explicitly quantified and monitored rather than assumed away. Minimum variance hedge ratios — calculated using the correlation between the spot and futures positions and the ratio of their volatilities — help optimize the hedge ratio, but they cannot eliminate basis risk entirely. Investors should stress-test hedges under scenarios where historical correlations break down, particularly during periods of market dislocation. Regulatory frameworks like IFRS 9 also require hedge effectiveness to be demonstrated within defined thresholds, making basis risk management a compliance issue as well as a financial one."
       ],
       "key_takeaways": [
-        "Duration gap = weighted duration of assets minus weighted duration of liabilities; a large positive gap signals rising-rate vulnerability.",
-        "SVB's 2023 failure demonstrated how accounting conventions (HTM classification) can mask economically real duration mismatches until a liquidity crisis forces recognition.",
-        "Interest rate swaps and liability restructuring are the primary hedging tools, but each introduces its own risks that must be weighed against gap reduction benefits."
+        "Basis risk is the residual risk remaining after hedging, arising from imperfect correlation between the hedged exposure and the hedging instrument.",
+        "High historical correlation does not guarantee hedge effectiveness during stress — correlations frequently break down in extreme market environments.",
+        "Using minimum variance hedge ratios and stress-testing hedge performance under adverse scenarios are essential tools for managing basis risk effectively."
       ]
     },
     "japanese": {
       "word": "約束",
       "reading": "yakusoku",
-      "meaning": "promise; appointment; commitment",
+      "meaning": "Promise; appointment; agreement",
       "part_of_speech": "noun",
       "example_jp": "友達と明日の三時に会う約束をしました。",
       "example_romaji": "Tomodachi to ashita no sanji ni au yakusoku wo shimashita.",
       "example_en": "I made a promise to meet my friend at 3 o'clock tomorrow.",
-      "grammar_point": "〜をしました (noun + を + shimashita)",
-      "grammar_explanation": "In Japanese, the verb する (suru) meaning 'to do' is attached to many nouns to make them into verbs — so 約束をする means 'to make a promise.' The past polite form しました (shimashita) makes this a completed action, suitable for describing something you arranged in the past.",
-      "memory_tip": "Think of 'yaku' sounding like 'yak' — imagine a yak solemnly crossing its hooves and making a PROMISE never to wander from the herd. That binding, formal commitment is 約束."
+      "grammar_point": "〜をしました (noun + を + verb in past tense)",
+      "grammar_explanation": "In Japanese, many actions are expressed by taking a noun and adding the verb 'suru' (to do). Here, 'yakusoku wo suru' means 'to make a promise.' Adding 'shimashita' makes it polite past tense, meaning 'I made a promise.'",
+      "memory_tip": "Think of 'yaku' as 'a yacht' and 'soku' as 'socket' — imagine two people on a yacht plugging into a socket together to seal a deal, making a firm promise they cannot break."
     },
     "ai_strategy": {
-      "headline": "AI Agents Are Quietly Automating Sell-Side Research and Analyst Workflows",
-      "summary": "Major investment banks and asset managers are deploying large language model-based AI agents that autonomously gather data, generate earnings summaries, draft client memos, and even flag regulatory filings for material risk events — tasks that previously consumed dozens of analyst hours per week. Firms like Morgan Stanley, Goldman Sachs, and BlackRock have moved beyond experimental chatbot pilots toward production-grade agentic systems embedded directly into research and portfolio management platforms. The efficiency gains are measurable: internal studies suggest junior analyst productivity increases of 30–50% on documentation and synthesis tasks, compressing the time-to-insight cycle significantly. The strategic question is no longer whether AI will reshape the analyst function, but which institutions will capture the data and workflow advantages fastest.",
+      "headline": "AI-Powered Credit Underwriting Is Quietly Reshaping Bank Risk Departments",
+      "summary": "Major banks and fintech lenders are deploying large language models and gradient boosting ensembles to underwrite consumer and SME credit in near real-time, using alternative data sources such as transaction histories, payroll flows, and even supply chain signals. These systems are demonstrating lower default rates than traditional scorecard models on certain borrower segments, particularly thin-file and emerging-market borrowers who lack conventional credit histories. Regulators in the EU and US are actively scrutinizing these systems for fair lending compliance, model explainability, and adverse action notice requirements, creating a new intersection between AI governance and credit risk management. The firms that will win are those that pair predictive power with robust model risk management frameworks that can satisfy both the CFO and the regulator.",
       "concepts": [
         {
-          "term": "Agentic AI",
-          "definition": "AI systems that can autonomously plan and execute multi-step tasks — such as pulling earnings data, comparing it to consensus estimates, and drafting a research note — without requiring human instruction at each step."
+          "term": "Gradient Boosting (XGBoost / LightGBM)",
+          "definition": "An ensemble machine learning technique that builds many sequential decision trees, each correcting the errors of the last. In credit risk, it consistently outperforms logistic regression on structured tabular data like loan applications and transaction records."
         },
         {
-          "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where an AI model fetches relevant, up-to-date documents (like SEC filings or market data) before generating a response, reducing hallucinations and grounding outputs in verifiable financial facts."
+          "term": "SHAP Values (Explainability)",
+          "definition": "SHapley Additive exPlanations assign each input feature a contribution score for a specific model prediction. In regulated lending, SHAP values allow risk managers to explain why a borrower was denied credit — a legal requirement under ECOA and similar frameworks."
         },
         {
-          "term": "Structured Output Parsing",
-          "definition": "The ability of AI models to return data in consistent, machine-readable formats (like JSON or tables), enabling seamless integration into financial dashboards, risk systems, and trading infrastructure."
+          "term": "Alternative Data",
+          "definition": "Non-traditional data sources — including bank transaction flows, rental payment history, utility bills, and mobile usage patterns — used to assess creditworthiness for borrowers who lack conventional credit bureau files."
         }
       ],
-      "career_insight": "Finance professionals who understand how to design, prompt, and critically evaluate AI agent outputs will command a significant premium over those who simply use AI as a search tool. The highest-value skill set emerging is 'AI-augmented judgment' — combining deep domain expertise in credit, valuation, or risk with the ability to architect and audit AI workflows. Roles like AI Product Manager for Financial Services, Quantitative AI Researcher, and ALM Technology Strategist are among the fastest-growing job categories at Tier 1 institutions."
+      "career_insight": "Credit risk analysts who can bridge statistical modeling expertise with regulatory knowledge of model risk management (SR 11-7 in the US, EBA guidelines in Europe) are becoming disproportionately valuable as banks scale AI underwriting. Learning to validate and audit ML models — not just build them — is now a core career differentiator for quantitative finance professionals."
     },
     "error": false,
-    "market_sentiment": "Global risk assets are navigating a complex cross-current of resilient U.S. labor data and renewed concerns over fiscal sustainability, with the 10-year Treasury yield hovering near multi-month highs as term premium reprices higher. Equity markets are displaying a bifurcated tone — mega-cap technology names continue to find support on AI capex narratives, while rate-sensitive sectors including utilities and REITs face renewed multiple compression. In FX, the dollar is firming modestly on relative growth divergence, keeping EM central banks cautious about cutting cycles despite softening domestic inflation; the macro playbook remains one of 'higher for longer' with growing sensitivity to any surprise in U.S. CPI or payrolls prints."
+    "market_sentiment": "Risk appetite remains cautious heading into the session as markets digest a steeper-than-expected services PMI from the eurozone alongside persistent USD strength driven by resilient US labor data pushing Fed cut expectations further into late 2025. Treasury yields are holding near cycle highs in the 10-year belly, pressuring rate-sensitive equities and EM currencies, while credit spreads have widened modestly in high yield — a sign that the 'higher for longer' narrative is once again asserting itself. Commodities are a mixed picture: oil is firming on OPEC+ compliance optimism, while gold consolidates recent gains as a macro hedge against both fiscal deterioration and geopolitical tail risk in the Middle East."
   }
 }
