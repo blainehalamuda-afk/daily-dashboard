@@ -1,37 +1,37 @@
 {
-  "generated_at": "10:43 PM UTC",
-  "date": "Tuesday, December 8, 2026",
+  "generated_at": "1:52 AM UTC",
+  "date": "Thursday, December 10, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 51,
-    "feels_like_f": 48,
-    "high_f": 54,
-    "low_f": 48,
-    "description": "Broken Clouds",
-    "icon": "☁️",
-    "humidity": 58,
-    "wind_mph": 3,
+    "temp_f": 47,
+    "feels_like_f": 46,
+    "high_f": 49,
+    "low_f": 46,
+    "description": "Moderate Rain",
+    "icon": "🌧️",
+    "humidity": 92,
+    "wind_mph": 5,
     "forecast": [
       {
-        "day": "Wed",
-        "icon": "☁️",
-        "high": 45,
-        "low": 45,
-        "description": "Overcast Clouds"
-      },
-      {
-        "day": "Thu",
-        "icon": "☁️",
-        "high": 46,
-        "low": 46,
-        "description": "Overcast Clouds"
-      },
-      {
         "day": "Fri",
+        "icon": "🌤️",
+        "high": 38,
+        "low": 38,
+        "description": "Few Clouds"
+      },
+      {
+        "day": "Sat",
         "icon": "⛅",
-        "high": 41,
-        "low": 41,
+        "high": 30,
+        "low": 30,
+        "description": "Scattered Clouds"
+      },
+      {
+        "day": "Sun",
+        "icon": "⛅",
+        "high": 35,
+        "low": 35,
         "description": "Scattered Clouds"
       }
     ]
@@ -43,9 +43,9 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 724.36,
-        "change": 3.22,
-        "change_pct": 0.45,
+        "price": 724.75,
+        "change": 0.39,
+        "change_pct": 0.05,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -54,10 +54,10 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 354.05,
-        "change": 4.59,
-        "change_pct": 1.31,
-        "up": true,
+        "price": 352.27,
+        "change": -1.78,
+        "change_pct": -0.5,
+        "up": false,
         "is_crypto": false,
         "error": false
       },
@@ -65,10 +65,10 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 129.86,
-        "change": -1.01,
-        "change_pct": -0.77,
-        "up": false,
+        "price": 132.82,
+        "change": 2.96,
+        "change_pct": 2.28,
+        "up": true,
         "is_crypto": false,
         "error": false
       },
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 364.7,
-        "change": -3.42,
-        "change_pct": -0.93,
+        "price": 349.02,
+        "change": -15.68,
+        "change_pct": -4.3,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -87,10 +87,10 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 47574.93,
-        "change": -324.72,
-        "change_pct": -0.68,
-        "up": false,
+        "price": 48949.91,
+        "change": 1215.17,
+        "change_pct": 2.55,
+        "up": true,
         "is_crypto": true,
         "error": false
       },
@@ -98,10 +98,10 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1435.5,
-        "change": -23.21,
-        "change_pct": -1.59,
-        "up": false,
+        "price": 1472.26,
+        "change": 37.1,
+        "change_pct": 2.59,
+        "up": true,
         "is_crypto": true,
         "error": false
       }
@@ -111,59 +111,67 @@
     "error": false,
     "articles": [
       {
-        "title": "Experimental GLP-1 drug is more powerful than Zepbound, Eli Lilly says - The Washington Post",
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/health/2026/12/07/experimental-glp-1-drug-is-more-powerful-than-zepbound-eli-lilly-says/",
-        "description": "People on retatrutide lost about 15 more pounds on average than those who used Zepbound after 80 weeks, according to trial results released by the company.",
-        "published": "8:22 PM UTC",
+        "title": "Executive who worked with Megaspeed charged with diverting Nvidia tech to China - CBS News",
+        "source": "CBS News",
+        "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+        "description": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
+        "published": "2:07 AM UTC",
         "category": "Business"
       },
       {
-        "title": "Raskin digs into Musk on data center nondisclosure agreements - Politico",
-        "source": "Politico",
-        "url": "https://www.politico.com/live-updates/2026/12/07/congress/raskin-digs-into-musk-on-data-center-ndas-01196452",
-        "description": "The incoming House Judiciary chair also wants answers from the data center builder QTS.",
-        "published": "8:07 PM UTC",
+        "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict - CNBC",
+        "source": "Google News",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xLTExUmRTbHVfc28yanpybFFzUnFlLXQteHlzbDVsSVBvZGZpRV9JdzhfbW84a0hPQXdWTkNjTTZrS3VMR1hOM3o5dWU0T0owR2ZRUTVNTlJMNUFCUGM4YW9lMi1sM0ZGdXRCQlRnWW9KcHhKaHfSAXtBVV95cUxPSi12SGxtYTdDVldjR2xUcy1LUzFJVDEydE5DUUNVd2VBR2o2bC1Gc0JWd1Jwb2Ntang0ZFFBWkk2UHIydkM0M25hY2o2U0xuc0xqSE4tc0FTencyVDBpMGdXTExDeW8tNDkxdHNyMC1jMDVxY0xfeTJ4NzA?oc=5",
+        "description": "",
+        "published": "1:04 AM UTC",
         "category": "Business"
       },
       {
-        "title": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech — live updates - MarketWatch",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision",
-        "description": "Follow all the latest U.S. market action for Monday here as traders prepare for the Federal Reserve's next interest-rate decision.",
-        "published": "7:13 PM UTC",
+        "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says - AP News",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/learjet-motley-crue-landing-gear-report-neil-ab48e10c9be8d9c9cf4a19b373880c2d",
+        "description": "Federal investigators confirm a Learjet owned by Mötley Crue’s frontman crashed in 2025 due to landing gear failure. The crash in Scottsdale, Arizona, killed the pilot and injured others. The National",
+        "published": "12:33 AM UTC",
         "category": "Business"
       },
       {
-        "title": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app - 9to5Mac",
-        "source": "9to5Mac",
-        "url": "https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app/",
-        "description": "iOS 27.3's RC debuted today, and Andreas Storm discovered it includes a hidden new app icon for an unreleased 'Soundscapes' app.",
-        "published": "7:38 PM UTC",
+        "title": "Zelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes - Nintendo Life",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/zelda-tears-of-the-kingdom-update-now-live-version-1-5-0-here-are-the-patch-notes",
+        "description": "A small but welcome patch",
+        "published": "12:55 AM UTC",
         "category": "Technology"
       },
       {
-        "title": "I ‘reverse engineered’ Disney parks — there’s hidden anti-theft tech secretly tracking you - New York Post",
-        "source": "New York Post",
-        "url": "https://nypost.com/2026/12/07/lifestyle/how-disney-uses-magicbands-and-facial-recognition-to-track-park-guests/",
-        "description": "Disney’s magic bands are more than just a collectible wristlet – they’re Disney’s access to your personal data and every move around the park.",
-        "published": "7:04 PM UTC",
+        "title": "Outlook classic users will dodge a 2027 forced migration bullet - Ars Technica",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+        "description": "Microsoft hands migration control to IT administrators.",
+        "published": "11:09 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "California plastic surgeon showcases staggering results of 60-year-old’s $150K facelift - New York Post",
-        "source": "New York Post",
-        "url": "https://nypost.com/2026/12/07/lifestyle/california-plastic-surgeon-shows-60-year-old-womans-150k-facelift/",
-        "description": "Her treatment plan included a facelift, neck lift, upper and lower blepharoplasty, laser resurfacing and fat transfer.",
-        "published": "6:42 PM UTC",
+        "title": "Every Time I See Pissbaby PC Gamers Salivating Over An AI-Generated 'Port' Of GTA VI I Am Driven A Little More Mad - Aftermath",
+        "source": "Aftermath.site",
+        "url": "https://aftermath.site/gta-vi-6-pc-port-repack-download/",
+        "description": "Never thought I'd die standing side-by-side with a lawyer",
+        "published": "10:54 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "Cindy Crawford shares gut-wrenching statement about 27-year-old son Presley’s death: ‘I feel shattered’ - Page Six",
-        "source": "Page Six",
-        "url": "https://pagesix.com/2026/12/07/parents/cindy-crawford-shares-gut-wrenching-statement-about-27-year-old-son-presleys-death/",
-        "description": "Presley Gerber, the son of Cindy Crawford and Rande Gerber and sister of Kaia Gerber, died on Sept. 20 of a suspected overdose.",
-        "published": "7:05 PM UTC",
+        "title": "Celtics vs. Hawks live updates, score: Jayson Tatum, Dyson Daniels clash in NBA Cup semifinal - Yahoo Sports",
+        "source": "Yahoo Entertainment",
+        "url": "https://sports.yahoo.com/nba/live/celtics-hawks-nba-cup-live-updates-score-semifinals-stats-highlights-231713589.html",
+        "description": "The Celtics will face the Grizzlies or Spurs in the NBA Cup championship game on Friday.",
+        "published": "2:32 AM UTC",
+        "category": "General"
+      },
+      {
+        "title": "‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE) - Variety",
+        "source": "Variety",
+        "url": "https://variety.com/2026/film/news/scream-8-isabel-may-returns-vanessa-joseph-winter-directors-guy-busick-1236969355/",
+        "description": "“Scream 8” will directed by Vanessa and Joseph Winter (“Deadstream,” “V/H/S/99”) and feature the return of Isabel May as Sidney’s daughter, Tatum.",
+        "published": "12:00 AM UTC",
         "category": "General"
       }
     ]
@@ -243,19 +251,19 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Arsenal Weighing £65m Move for RB Leipzig Striker Benjamin Sesko",
-        "summary": "Arsenal's recruitment team is understood to have held preliminary talks with RB Leipzig over Slovenian forward Benjamin Sesko, as Mikel Arteta seeks a physical No.9 to complement Gabriel Martinelli and Bukayo Saka. Leipzig are reluctant to sell mid-season but a summer agreement is considered increasingly likely.",
+        "headline": "Arsenal Revive Interest in Benjamin Sesko Amid Striker Search",
+        "summary": "Arsenal are reportedly weighing a summer move for RB Leipzig forward Benjamin Sesko, with the Gunners keen to add a clinical No.9 as competition for and eventual successor to Gabriel Jesus. Leipzig are expected to demand upward of £65 million for the Slovenian international, who has 18 goal contributions this season.",
         "clubs": [
           "Arsenal",
           "RB Leipzig"
         ]
       },
       {
-        "headline": "Manchester United Open to Selling Casemiro in January as Rebuild Accelerates",
-        "summary": "INEOS-backed Manchester United are willing to listen to offers for veteran midfielder Casemiro this January window, with Saudi Pro League clubs among the most credible suitors. The move would free up significant wages as Ruben Amorim reshapes the squad around a younger midfield profile.",
+        "headline": "Manchester United Open Talks Over Rúben Amorim's Summer Rebuild Budget",
+        "summary": "Reports indicate Manchester United's sporting leadership is in advanced internal discussions to grant Rúben Amorim a significant transfer budget this summer, with a central midfielder and a right winger identified as priority positions. Brentford's Bryan Mbeumo and Wolves' Matheus Cunha have both been linked as wide attacking options.",
         "clubs": [
           "Manchester United",
-          "Al-Qadsiah"
+          "Brentford"
         ]
       }
     ],
@@ -263,11 +271,11 @@
       "home": "Liverpool",
       "away": "Manchester City",
       "date": "Sunday, 3:00 PM GMT",
-      "preview": "The standout fixture of the Premier League weekend pits league-leaders Liverpool against a Manchester City side still searching for the form that defined Pep Guardiola's dynasty — making this more than a rivalry match, it is a potential title-defining moment in January. Liverpool arrive on the back of six consecutive league wins, with Arne Slot's high-press system functioning at peak efficiency and Mohamed Salah playing the finest football of his career in what may be his final season at Anfield. City, ravaged by injuries to key defenders and misfiring in front of goal, desperately need a result to stay within striking distance of the top four, let alone the title race.",
+      "preview": "The standout fixture of the Premier League weekend pits league leaders Liverpool against a Manchester City side desperate to close the gap and reignite their title challenge under Pep Guardiola. Liverpool arrive in commanding form with nine wins from their last eleven, while City have shown signs of recapturing defensive solidity but remain vulnerable on the counter — precisely the transition game where Mohamed Salah and Luis Díaz thrive. The Anfield atmosphere, combined with Liverpool's superior goal difference and home record, makes them slight favorites, but City's big-game experience ensures this is far from a foregone conclusion.",
       "key_players": [
         "Mohamed Salah",
         "Erling Haaland",
-        "Virgil van Dijk"
+        "Alexis Mac Allister"
       ]
     },
     "injury_news": [
@@ -275,42 +283,42 @@
         "player": "Trent Alexander-Arnold",
         "team": "Liverpool",
         "status": "Doubtful",
-        "return": "Expected to be assessed on Saturday; targeting return within 7-10 days"
+        "return": "Being assessed ahead of the weekend; could return after the international break if ruled out"
       },
       {
         "player": "Rodri",
         "team": "Manchester City",
-        "status": "Out",
-        "return": "Long-term ACL injury; expected return pre-season 2025-26"
+        "status": "Recovering",
+        "return": "Long-term absentee; targeting return in late spring but match fitness timeline remains uncertain"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "CFA Level 1",
-      "topic": "Fixed Income",
-      "question": "A bond with a 6% annual coupon, 10 years to maturity, and a par value of $1,000 is priced at $950. If the bond's yield to maturity increases by 50 basis points, which of the following best describes the price change, assuming modified duration is 7.2 and convexity is 68?",
+      "exam": "FRM Part 1",
+      "topic": "Credit Risk",
+      "question": "A bank estimates that a corporate borrower has a 2% probability of default (PD) over the next year, a loss given default (LGD) of 60%, and an exposure at default (EAD) of $50 million. Additionally, the asset correlation between this borrower and the bank's overall portfolio is 0.15. Which of the following best describes the relationship between expected loss (EL) and unexpected loss (UL), and what does regulatory capital primarily address?",
       "options": {
-        "A": "The price decreases by approximately $34.20, with convexity adding a small positive adjustment of approximately $0.85",
-        "B": "The price decreases by approximately $36.00, with no convexity adjustment needed for small yield changes",
-        "C": "The price increases by approximately $34.20, because rising yields increase reinvestment income",
-        "D": "The price decreases by approximately $34.20, with convexity adding a negative adjustment of approximately $0.85"
+        "A": "EL = $600,000; regulatory capital covers EL because it represents the most probable loss outcome",
+        "B": "EL = $600,000; regulatory capital covers UL because EL should already be priced into loan spreads and provisioned for",
+        "C": "EL = $1,500,000; regulatory capital covers UL because provisions are insufficient for tail losses",
+        "D": "EL = $600,000; regulatory capital covers both EL and UL equally to ensure full solvency protection"
       },
-      "correct": "A",
-      "explanation": "The duration-based price change is approximated as: −Modified Duration × ΔYTM × Price = −7.2 × 0.005 × $950 ≈ −$34.20. Convexity adjustment adds (0.5 × Convexity × ΔYTM²) × Price = 0.5 × 68 × (0.005)² × $950 ≈ +$0.85, which is always positive for a standard bond. Convexity always benefits the bondholder — prices fall less than duration predicts when yields rise, and rise more when yields fall."
+      "correct": "B",
+      "explanation": "Expected Loss = PD × LGD × EAD = 0.02 × 0.60 × $50,000,000 = $600,000. Under Basel frameworks, EL is considered a cost of doing business and should be covered by loan pricing (spreads) and loan loss provisions (reserves). Regulatory capital — such as Tier 1 and Tier 2 capital — is designed to absorb Unexpected Loss, which represents the volatility around the expected loss and captures tail-risk scenarios. Asset correlation increases UL by amplifying co-movement with the portfolio, further justifying capital held beyond provisioned EL."
     },
     "finance_topic": {
-      "title": "Duration Mismatch Risk in Bank Balance Sheets",
-      "subtitle": "How a gap between asset and liability durations can quietly destroy bank equity when interest rates move.",
+      "title": "Basis Risk and Its Hidden Portfolio Dangers",
+      "subtitle": "Understanding why a hedge that looks perfect on paper can still leave a portfolio dangerously exposed.",
       "paragraphs": [
-        "Duration mismatch occurs when the interest rate sensitivity of a bank's assets differs materially from that of its liabilities. Banks traditionally borrow short — via deposits and overnight funding — and lend long, through mortgages and term loans. This structural mismatch is the foundation of net interest margin profitability, but it also embeds significant interest rate risk. When rates rise rapidly, the market value of long-duration assets falls sharply, while shorter-duration liabilities reprice upward quickly, compressing spreads and eroding the economic value of equity.",
-        "The collapse of Silicon Valley Bank in March 2023 became the defining case study of duration mismatch risk in the post-zero-rate era. SVB had accumulated a large portfolio of long-dated Treasuries and agency mortgage-backed securities during the low-rate environment of 2020–2021. When the Federal Reserve raised rates by over 500 basis points in roughly 18 months, the mark-to-market losses on SVB's held-to-maturity portfolio exceeded its entire equity capital base. A deposit run, accelerated by social media, forced asset liquidation at a loss and triggered one of the largest bank failures in U.S. history.",
-        "For risk managers and investors, duration mismatch demands rigorous monitoring of Economic Value of Equity (EVE) and Net Interest Income (NII) sensitivities under stressed rate scenarios. Regulators increasingly require banks to model parallel and non-parallel rate shocks across a range of tenors. Portfolio managers holding bank equity or subordinated debt should scrutinize unrealized losses in held-to-maturity portfolios, loan-to-deposit ratios, and the composition of funding — particularly the share of uninsured deposits, which are more prone to flight in a stress event."
+        "Basis risk arises when the instrument used to hedge an exposure does not move in perfect lockstep with the underlying position being hedged. It is formally defined as the variability of the spread between the spot price of the asset being hedged and the futures or derivative price of the hedging instrument. Even when a manager selects a closely related instrument — such as hedging jet fuel exposure with crude oil futures — differences in grade, location, timing, and liquidity mean the hedge will rarely be perfect. The residual risk left after the hedge is applied is basis risk, and it can erode or even reverse the intended protection.",
+        "A vivid real-world example emerged during the 2021–2022 commodity supercycle. Airlines that had hedged fuel costs using broad energy futures found that regional refining spreads (crack spreads) blew out independently of crude benchmarks, leaving airlines with significant unhedged fuel cost increases despite holding notional hedges. Similarly, bond portfolio managers who hedge duration with Treasury futures discover that credit spreads on corporate bonds can widen sharply even as Treasury yields remain stable — a phenomenon acutely observed during the March 2020 liquidity crisis when investment-grade spreads surged over 300 basis points while the Fed pinned front-end rates near zero.",
+        "For risk managers and investors, basis risk demands careful attention to hedge ratio calibration, instrument selection, and ongoing monitoring of spread dynamics. A hedge ratio derived from a simple regression may become stale as market regimes shift — correlation between the hedged item and the hedging instrument can break down precisely when protection is most needed (the 'correlation goes to one in a crisis, except when it doesn't' paradox). Managers should stress-test hedges under scenarios where the basis widens materially, maintain a reserve against basis slippage, and re-examine hedges when structural market changes occur, such as index recompositions or commodity supply-chain disruptions."
       ],
       "key_takeaways": [
-        "Duration mismatch is inherent to banking but becomes dangerous when asset durations are extremely long and liabilities are highly rate-sensitive or flighty.",
-        "Economic Value of Equity (EVE) is the most comprehensive measure of duration mismatch, capturing the full present-value impact of rate changes on the balance sheet.",
-        "Investors should treat large unrealized losses in a bank's securities portfolio as a potential equity-destroying liability, not a benign accounting entry."
+        "Basis risk is the imperfect correlation between a hedging instrument and the underlying exposure — it means no hedge is ever truly risk-free.",
+        "Basis can widen most dramatically during market stress, turning a protective hedge into a source of additional loss at the worst possible time.",
+        "Effective hedge management requires continuous recalibration of hedge ratios, scenario testing of basis widening, and selecting instruments as closely correlated to the exposure as liquidity allows."
       ]
     },
     "japanese": {
@@ -320,31 +328,31 @@
       "part_of_speech": "noun",
       "example_jp": "毎月、給料の一部を貯金しています。",
       "example_romaji": "Maitsuki, kyuuryou no ichibu wo chokin shite imasu.",
-      "example_en": "Every month, I save part of my salary.",
-      "grammar_point": "〜ています (ongoing action/habit)",
-      "grammar_explanation": "The pattern 〜ています (te-form of a verb + います) expresses either an action currently in progress or a habitual/repeated action. Here, 貯金しています indicates saving money as a regular, ongoing habit rather than a one-time event.",
-      "memory_tip": "Think of 貯 as a 'storage tank' and 金 as 'gold/money' — you are storing gold in your tank. 'CHO-KIN' sounds like 'cho-ching,' the sound of coins dropping into a piggy bank."
+      "example_en": "Every month, I save a portion of my salary.",
+      "grammar_point": "〜しています",
+      "grammar_explanation": "The pattern 〜しています (shite imasu) expresses an ongoing action or habit. It is formed by taking the て-form of a verb and adding います, and here it shows that saving is a repeated, habitual activity the speaker does regularly.",
+      "memory_tip": "Think of 'chokin' as 'choking' your spending — you hold back your money and store it safely, just like choking a hose to stop the flow of water out of your wallet."
     },
     "ai_strategy": {
-      "headline": "AI-Powered Credit Underwriting Is Quietly Reshaping How Banks Assess Risk",
-      "summary": "Large banks and fintech lenders are deploying machine learning models — particularly gradient boosting and deep neural networks — to supplement or replace traditional FICO-based credit scoring. These models ingest thousands of alternative data points, from cash flow patterns and rental payment history to device metadata, enabling lenders to extend credit to thin-file borrowers who would be invisible to conventional scorecards. The regulatory environment is catching up rapidly: the CFPB and OCC have issued guidance requiring explainability of adverse action decisions, pushing institutions toward interpretable ML frameworks like SHAP values. For risk managers, the central challenge is model risk governance — ensuring that these high-dimensional models are validated, monitored for drift, and do not encode prohibited discriminatory patterns.",
+      "headline": "AI-Powered Credit Underwriting Is Quietly Reshaping Bank Risk Desks",
+      "summary": "Large financial institutions including JPMorgan, HSBC, and several FinTech lenders are deploying large language models and gradient-boosted machine learning ensembles to augment — and in some cases replace — traditional FICO-based credit scoring. These systems ingest alternative data sources including cash-flow patterns, supply-chain signals, and even satellite imagery of retail foot traffic to produce more granular probability-of-default estimates. Early evidence suggests these models reduce Type II errors (failing to identify creditworthy borrowers) meaningfully, particularly in SME lending where financial statement data is thin. Regulators are responding cautiously, with the OCC and CFPB issuing guidance requiring explainability and bias auditing for any model used in adverse action decisions.",
       "concepts": [
         {
           "term": "Gradient Boosting (XGBoost / LightGBM)",
-          "definition": "An ensemble machine learning technique that builds many sequential decision trees, each correcting the errors of the last. In credit risk, it consistently outperforms logistic regression on default prediction tasks while remaining more interpretable than deep neural networks."
+          "definition": "An ensemble machine learning technique that builds many sequential decision trees, each correcting the errors of the previous one. In credit risk, it excels at capturing non-linear relationships between borrower features and default probability that logistic regression misses."
         },
         {
-          "term": "SHAP Values (SHapley Additive exPlanations)",
-          "definition": "A game-theory-based method for explaining individual predictions from any ML model by quantifying how much each input feature contributed to a specific output. Regulators and compliance teams use SHAP to generate auditable adverse action notices for AI-driven loan denials."
+          "term": "Explainable AI (XAI) / SHAP Values",
+          "definition": "Methods that decompose a complex model's output into the contribution of each input feature for a specific prediction. Regulators and compliance teams require these for credit decisions so that adverse action notices can explain why a loan was denied in human-understandable terms."
         },
         {
-          "term": "Model Drift",
-          "definition": "The degradation of a model's predictive accuracy over time as the statistical relationship between inputs and outcomes changes — for example, when macroeconomic conditions shift post-pandemic. In finance, undetected model drift can lead to systematic mispricing of credit risk across a loan portfolio."
+          "term": "Alternative Data",
+          "definition": "Non-traditional data sources — such as transaction histories, geolocation patterns, e-commerce sales velocity, or utility payment records — used to supplement or replace conventional credit bureau data, particularly valuable for thin-file borrowers with limited credit history."
         }
       ],
-      "career_insight": "Credit analysts and risk managers who understand both the mechanics of ML models and the regulatory framework around model risk management (SR 11-7 guidance) are becoming disproportionately valuable to banks and fintech firms. The most future-proof skill set combines domain expertise in credit fundamentals with the ability to critically evaluate model outputs, challenge assumptions, and communicate AI-driven decisions to regulators and board-level stakeholders — not necessarily the ability to build models from scratch."
+      "career_insight": "Risk managers and credit analysts who understand both the statistical mechanics of ML-based underwriting models and the regulatory constraints around fairness and explainability are becoming rare and highly valued. Building fluency in Python-based model validation, familiarity with SR 11-7 model risk guidance, and the ability to challenge model assumptions in business terms — not just technical ones — will differentiate finance professionals as AI adoption accelerates across lending, trading, and stress-testing functions."
     },
     "error": false,
-    "market_sentiment": "Global risk sentiment remains cautiously constructive as markets digest a resilient U.S. labor market against a backdrop of moderating core inflation, keeping the Fed in a prolonged 'higher for longer' holding pattern that continues to support the dollar and pressure rate-sensitive assets. Treasury yields are range-bound in the 4.40–4.65% zone on the 10-year as investors await the next CPI print for directional conviction, while credit spreads in investment grade remain historically tight, suggesting equity and credit markets have not fully priced a deteriorating consumer credit cycle. In Europe, the ECB's rate-cutting trajectory is better defined but growth remains anemic, with China's stimulus measures providing a modest bid to commodities and emerging market assets without yet catalyzing a durable risk-on rotation."
+    "market_sentiment": "Global risk assets are navigating a delicate moment as markets reprice the 'higher for longer' rate narrative following resilient U.S. labor data and stickier-than-expected services inflation, pushing 10-year Treasury yields back toward the 4.6–4.7% range and re-compressing equity multiples in rate-sensitive sectors. The dollar has strengthened against G10 peers, adding pressure to EM sovereign spreads, while commodity markets are catching a bid on renewed China stimulus optimism and Middle East supply-risk premiums in crude. Credit markets remain relatively well-behaved with IG spreads near post-GFC tights, though leveraged loan default rates are quietly ticking up — a divergence between front-end sentiment and underlying credit stress worth watching closely heading into earnings season."
   }
 }
