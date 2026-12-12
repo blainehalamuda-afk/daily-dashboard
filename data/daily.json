@@ -1,30 +1,23 @@
 {
-  "generated_at": "4:55 AM UTC",
-  "date": "Friday, December 11, 2026",
+  "generated_at": "4:41 AM UTC",
+  "date": "Saturday, December 12, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 42,
-    "feels_like_f": 39,
-    "high_f": 44,
-    "low_f": 39,
-    "description": "Overcast Clouds",
-    "icon": "☁️",
-    "humidity": 96,
-    "wind_mph": 5,
+    "temp_f": 35,
+    "feels_like_f": 33,
+    "high_f": 38,
+    "low_f": 33,
+    "description": "Clear Sky",
+    "icon": "☀️",
+    "humidity": 77,
+    "wind_mph": 3,
     "forecast": [
-      {
-        "day": "Sat",
-        "icon": "☀️",
-        "high": 31,
-        "low": 31,
-        "description": "Clear Sky"
-      },
       {
         "day": "Sun",
         "icon": "☁️",
-        "high": 40,
-        "low": 40,
+        "high": 38,
+        "low": 38,
         "description": "Overcast Clouds"
       },
       {
@@ -32,7 +25,14 @@
         "icon": "🌧️",
         "high": 58,
         "low": 58,
-        "description": "Heavy Intensity Rain"
+        "description": "Moderate Rain"
+      },
+      {
+        "day": "Tue",
+        "icon": "☁️",
+        "high": 54,
+        "low": 54,
+        "description": "Broken Clouds"
       }
     ]
   },
@@ -43,10 +43,10 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 703.5,
-        "change": -21.25,
-        "change_pct": -2.93,
-        "up": false,
+        "price": 705.29,
+        "change": 1.79,
+        "change_pct": 0.25,
+        "up": true,
         "is_crypto": false,
         "error": false
       },
@@ -54,9 +54,9 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 341.43,
-        "change": -10.84,
-        "change_pct": -3.08,
+        "price": 338.65,
+        "change": -2.78,
+        "change_pct": -0.81,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -65,10 +65,10 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 125.57,
-        "change": -7.25,
-        "change_pct": -5.46,
-        "up": false,
+        "price": 127.53,
+        "change": 1.96,
+        "change_pct": 1.56,
+        "up": true,
         "is_crypto": false,
         "error": false
       },
@@ -76,10 +76,10 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 347.87,
-        "change": -1.15,
-        "change_pct": -0.33,
-        "up": false,
+        "price": 349.17,
+        "change": 1.3,
+        "change_pct": 0.37,
+        "up": true,
         "is_crypto": false,
         "error": false
       },
@@ -87,10 +87,10 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 46724.17,
-        "change": -2207.43,
-        "change_pct": -4.51,
-        "up": false,
+        "price": 47550.27,
+        "change": 629.15,
+        "change_pct": 1.34,
+        "up": true,
         "is_crypto": true,
         "error": false
       },
@@ -98,10 +98,10 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1452.74,
-        "change": -30.11,
-        "change_pct": -2.03,
-        "up": false,
+        "price": 1459.07,
+        "change": 0.95,
+        "change_pct": 0.07,
+        "up": true,
         "is_crypto": true,
         "error": false
       }
@@ -111,59 +111,67 @@
     "error": false,
     "articles": [
       {
-        "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - AP News",
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
-        "description": "At least seven states have taken down their unemployment insurance web portals amid artificial intelligence attacks over the last six days. That's according to a government official in an affected sta",
-        "published": "3:20 AM UTC",
+        "title": "Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit - Bloomberg",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
+        "description": "The Texas power grid is delaying 18 artificial intelligence-related developments, potentially adding to worries about a slowdown in the buildout of data centers.",
+        "published": "2:17 AM UTC",
         "category": "Business"
       },
       {
-        "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary - CNBC",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-        "description": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
-        "published": "3:04 AM UTC",
+        "title": "Asian Stocks to Slide on AI Jitters, Dollar Jumps: Markets Wrap - Bloomberg",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+        "description": "Asian stocks slumped as mounting concerns over AI funding and prospects for further Federal Reserve tightening sparked a selloff in technology companies. Bonds rallied on haven demand.",
+        "published": "2:00 AM UTC",
         "category": "Business"
       },
       {
-        "title": "Lucky Illinois lottery player lands massive $783 million Mega Millions jackpot - Fox Business",
-        "source": "Fox Business",
-        "url": "https://www.foxbusiness.com/lifestyle/lucky-illinois-lottery-player-lands-massive-783-million-mega-millions-jackpot",
-        "description": "A Mega Millions ticket sold at Casey's General Store in Wood River, Illinois, won Tuesday's $783 million jackpot, the game's 11th largest in history.",
-        "published": "1:55 AM UTC",
+        "title": "What to know about the new US ban on popular hemp products - BBC",
+        "source": "BBC News",
+        "url": "https://www.bbc.com/news/articles/cm0qjyljzvx3o",
+        "description": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
+        "published": "12:50 AM UTC",
         "category": "Business"
       },
       {
-        "title": "Nintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes - Nintendo Life",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes",
-        "description": "Improves the \"user experience\"",
-        "published": "2:05 AM UTC",
+        "title": "Lady Gaga Joins ‘The Witcher 4’ as Game Sets 2028 Release - Variety",
+        "source": "Variety",
+        "url": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-2028-release-date-1236971421/",
+        "description": "Lady Gaga will star in \"The Witcher 4.\" CD Projekt Red has revealed the game will get a 2028 release date.",
+        "published": "1:23 AM UTC",
         "category": "Technology"
       },
       {
-        "title": "House House confirms it pulled Untitled Goose Game from Xbox - The Verge",
+        "title": "‘BioShock 4’ First Look, Title Revealed as 2K Sets Full Remake of Original Game for 2028 - Variety",
+        "source": "Variety",
+        "url": "https://variety.com/2026/gaming/news/bioshock-4-teaser-title-original-game-remake-2028-1236971419/",
+        "description": "2K has revealed the first \"BioShock 4\" teaser as well as the game's official title. A remake of the original \"BioShock\" will debut in 2028.",
+        "published": "1:19 AM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "Tales of the Abyss Reprise announced for PS5, Xbox Series, Switch 2, and PC - Gematsu",
+        "source": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/tales-of-the-abyss-reprise-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "description": "Bandai Namco has announced Tales of the Abyss Reprise, a modern reimagining of Tales of the Abyss for PlayStation 5, Xbox Series, Switch 2, and PC (Steam). It will launch in 2027.",
+        "published": "1:00 AM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "The Game Awards 2026: All the biggest news and trailers - The Verge",
         "source": "The Verge",
-        "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
-        "description": "Untitled Goose Game developer House House delisted the title in support of the Palestinian-led BDS movement.",
-        "published": "12:45 AM UTC",
-        "category": "Technology"
+        "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+        "description": "The Game Awards 2026 kick off on December 10th at 7:30PM ET and will likely include games such as The Witcher 4, Final Fantasy 7 Revelation, and more.",
+        "published": "12:30 AM UTC",
+        "category": "General"
       },
       {
-        "title": "The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, & more - 9to5Google",
-        "source": "9to5google.com",
-        "url": "http://9to5google.com/2026/12/09/gemini-lab-best-buy/",
-        "description": "Best Buy announced yesterday that it is adding new “dedicated in-store spaces” for hardware with Google Gemini.",
-        "published": "12:35 AM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate - WSJ",
-        "source": "The Wall Street Journal",
-        "url": "https://www.wsj.com/world/middle-east/saudi-arabias-powerful-prince-stays-in-shadows-as-houthi-attacks-escalate-6b5c98c7",
-        "description": "",
-        "published": "3:00 AM UTC",
+        "title": "NBC100: The Live Celebration: Best Of The Red Carpet - Deadline",
+        "source": "Deadline",
+        "url": "https://deadline.com/gallery/nbc100-red-carpet-photos/",
+        "description": "NBC is celebrating 100 years with the special NBC100: The Live Celebration, which will include homages to shows like ER, Family Ties, Parks and Recreation, and more.",
+        "published": "12:13 AM UTC",
         "category": "General"
       }
     ]
@@ -209,6 +217,56 @@
         "status": "TIMED",
         "time": "5:30 PM UTC",
         "date": "Dec 12",
+        "highlighted": false
+      },
+      {
+        "home": "Sunderland",
+        "away": "Nottingham",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "2:00 PM UTC",
+        "date": "Dec 13",
+        "highlighted": false
+      },
+      {
+        "home": "Brighton Hove",
+        "away": "Everton",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "2:00 PM UTC",
+        "date": "Dec 13",
+        "highlighted": false
+      },
+      {
+        "home": "Arsenal",
+        "away": "Bournemouth",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "2:00 PM UTC",
+        "date": "Dec 13",
+        "highlighted": false
+      },
+      {
+        "home": "Coventry City",
+        "away": "Aston Villa",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "4:30 PM UTC",
+        "date": "Dec 13",
+        "highlighted": false
+      },
+      {
+        "home": "Crystal Palace",
+        "away": "Man United",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "7:00 PM UTC",
+        "date": "Dec 13",
         "highlighted": false
       }
     ],
@@ -284,108 +342,108 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Arsenal Revive Interest in RB Leipzig Striker Benjamin Sesko",
-        "summary": "Arsenal are reportedly preparing a second approach for Slovenian striker Benjamin Sesko after a failed bid last summer, with Arteta keen to add a proven goal-scorer ahead of a potential Champions League title challenge. Leipzig are believed to value the 21-year-old at upwards of £65 million.",
+        "headline": "Manchester United Revive Interest in Bundesliga Midfielder Ahead of Summer Window",
+        "summary": "Manchester United's new football leadership structure is understood to have held preliminary discussions over a potential move for a creative central midfielder, with the club keen to add technical quality in the engine room as part of a broader squad rebuild under their evolving ownership model.",
         "clubs": [
-          "Arsenal",
-          "RB Leipzig"
+          "Manchester United",
+          "Bayer Leverkusen"
         ]
       },
       {
-        "headline": "Manchester United Target Bournemouth's Antoine Semenyo as Rashford Replacement",
-        "summary": "With Marcus Rashford's future at Old Trafford remaining uncertain following his loan stint at Aston Villa, United's recruitment team has identified Bournemouth winger Antoine Semenyo as an affordable high-upside option, with a fee of around £40 million being discussed internally. Semenyo has registered 11 goal contributions in the Premier League this season.",
+        "headline": "Chelsea in Advanced Talks for Napoli Striker as Attack Overhaul Continues",
+        "summary": "Chelsea are reportedly pushing to secure a prolific Serie A striker before the end of the current transfer window, with personal terms said to be close to agreement as the West London club look to add a proven goal-scorer to complement their existing forward options.",
         "clubs": [
-          "Manchester United",
-          "Bournemouth"
+          "Chelsea",
+          "Napoli"
         ]
       }
     ],
     "match_preview": {
-      "home": "Liverpool",
-      "away": "Chelsea",
-      "date": "Sunday, 3:00 PM BST",
-      "preview": "Anfield hosts a blockbuster top-four showdown as Arne Slot's league-leading Liverpool welcome a resurgent Chelsea side that has won five of their last six fixtures under Enzo Maresca. Liverpool will be looking to extend their lead at the summit and avenge their EFL Cup defeat to the Blues earlier in the season, while Chelsea know a victory would significantly bolster their Champions League qualification credentials. The tactical battle between Liverpool's high press and Chelsea's quick transitions through Enzo Fernández and Cole Palmer promises to be one of the defining Premier League moments of the season.",
+      "home": "Arsenal",
+      "away": "Manchester City",
+      "date": "Sunday, 4:30 PM BST",
+      "preview": "This fixture arrives as the most consequential Premier League clash of the season to date, with Arsenal looking to maintain their slender lead at the top while City, buoyed by a run of commanding form, seek to close the gap and reassert their title credentials. Arsenal's high press and cohesive defensive structure will be tested severely against City's fluid positional play, with the midfield battle likely to determine which side controls tempo. Emotions will run high at the Emirates — this is not merely three points but a statement about which side has the mentality and depth to endure a title race into the season's final stretch.",
       "key_players": [
-        "Mohamed Salah",
-        "Cole Palmer",
-        "Virgil van Dijk"
+        "Bukayo Saka",
+        "Kevin De Bruyne",
+        "Martin Ødegaard"
       ]
     },
     "injury_news": [
       {
-        "player": "Rodrigo",
+        "player": "Rodri",
         "team": "Manchester City",
         "status": "Recovering",
-        "return": "Expected return late April 2025 after knee ligament rehabilitation"
+        "return": "Expected return within 2–3 weeks; being managed carefully ahead of European fixtures"
       },
       {
-        "player": "Dominic Solanke",
-        "team": "Tottenham Hotspur",
+        "player": "Gabriel Jesus",
+        "team": "Arsenal",
         "status": "Doubtful",
-        "return": "Hamstring tightness; fitness test scheduled 48 hours before next fixture"
+        "return": "Missed training Thursday and Friday; late fitness test expected Saturday morning"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "FRM Part 1",
-      "topic": "Credit Risk",
-      "question": "A bank has extended a $10 million loan to a corporate borrower. The probability of default (PD) is 3%, the loss given default (LGD) is 60%, and the exposure at default (EAD) is $10 million. If the bank wants to calculate the unexpected loss (UL) assuming a default correlation of zero and using a simplified one-period model, which of the following best represents the unexpected loss?",
+      "exam": "CFA Level 1",
+      "topic": "Fixed Income",
+      "question": "A bond with a 6% annual coupon, 10-year maturity, and a face value of $1,000 is currently priced at $950. If the bond's yield to maturity increases by 50 basis points, which of the following best describes the relationship between duration and the bond's price sensitivity?",
       "options": {
-        "A": "UL = EAD × LGD × PD, which equals $180,000",
-        "B": "UL = EAD × LGD × √(PD × (1 − PD)), which equals approximately $1,018,000",
-        "C": "UL = EAD × LGD × (1 − PD), which equals approximately $5,820,000",
-        "D": "UL = EAD × (1 − LGD) × √(PD × (1 − PD)), which equals approximately $679,000"
+        "A": "A bond with higher convexity will experience a larger price decline than predicted by duration alone when yields rise.",
+        "B": "Duration overestimates the price decline of a bond when yields rise, and convexity provides a positive correction to this estimate.",
+        "C": "Duration underestimates the price decline when yields rise because the price-yield relationship is linear.",
+        "D": "Convexity always reduces a bond's price sensitivity to interest rate changes regardless of the direction of yield movement."
       },
       "correct": "B",
-      "explanation": "Unexpected loss (UL) for a single exposure is defined as EAD × LGD × σ_PD, where σ_PD = √(PD × (1 − PD)) represents the standard deviation of the default indicator. Here, σ_PD = √(0.03 × 0.97) ≈ 0.1706, giving UL = $10M × 0.60 × 0.1706 ≈ $1,023,600. Option A describes expected loss (EL), not UL. The distinction between EL (provisioned via reserves) and UL (covered by economic capital) is fundamental to credit risk management and Basel capital frameworks."
+      "explanation": "The price-yield relationship for a standard bond is convex, meaning duration (a linear approximation) overestimates the price decline when yields rise and overestimates the price gain when yields fall. Convexity provides a positive correction in both cases, as the actual price always exceeds the duration-only estimate. This is why investors prize convexity — it benefits bondholders symmetrically in both rising and falling rate environments. Option D is incorrect because convexity improves price performance relative to the linear estimate in both directions, not simply 'reduces sensitivity.'"
     },
     "finance_topic": {
-      "title": "Private Credit's Rise as a Systemic Force",
-      "subtitle": "How the explosive growth of private credit markets is reshaping lending, risk distribution, and financial stability.",
+      "title": "Private Credit's Rise as a Shadow Banking Force",
+      "subtitle": "How direct lending funds have reshaped corporate borrowing and what risks now lurk beneath the surface.",
       "paragraphs": [
-        "Private credit — encompassing direct lending, mezzanine finance, distressed debt, and specialty finance provided by non-bank entities — has grown from a niche post-GFC asset class into a $1.7 trillion global market. Unlike public bond markets, private credit transactions are negotiated bilaterally between asset managers (such as Ares, Apollo, and Blue Owl) and corporate borrowers, typically offering floating-rate, covenant-rich loans to middle-market or leveraged companies that may not access syndicated loan markets. The asset class sits at the intersection of private equity and fixed income, offering institutional investors an illiquidity premium over comparable public instruments.",
-        "The expansion of private credit has been turbocharged by two structural forces: post-GFC bank regulation (Basel III/IV capital requirements made leveraged lending less attractive for banks) and the prolonged low-rate environment that sent yield-hungry investors into illiquid alternatives. During the 2022–2023 rate hiking cycle, private credit funds actually benefited as floating-rate instruments, with direct lending funds posting returns exceeding 10–12% gross as base rates rose. Major insurance companies, including MetLife and Prudential, have deepened partnerships with alternative managers to source private credit assets, blurring the line between asset management and insurance balance sheets.",
-        "For risk managers and investors, private credit introduces a unique set of concerns. Mark-to-model valuation (rather than mark-to-market) can obscure true credit deterioration and create a false sense of low volatility — a phenomenon sometimes called 'volatility laundering.' Covenant erosion, concentration risk in sponsor-backed borrowers, and limited secondary market liquidity amplify downside scenarios. Regulators at the FSB and Fed have begun scrutinizing interconnections between private credit funds, banks (which provide NAV loans and subscription credit lines), and insurance companies, raising systemic risk questions that mirror pre-GFC shadow banking concerns."
+        "Private credit refers to non-bank lending — loans and debt instruments originated outside the traditional banking system, typically by alternative asset managers such as Apollo, Ares, and Blue Owl. The asset class has grown from roughly $500 billion in assets under management in 2015 to over $1.7 trillion globally today, filling the void left by banks that retreated from leveraged and middle-market lending after post-2008 regulatory tightening under Basel III. Unlike syndicated loans traded in public markets, private credit deals are negotiated bilaterally, held to maturity, and priced at a spread above floating benchmarks like SOFR.",
+        "In practice, private credit has become the dominant financing mechanism for private equity-backed buyouts in the middle market — companies with EBITDA between $10 million and $150 million. A sponsor seeking to acquire a regional healthcare group, for example, would historically have tapped a bank syndicate; today, a single direct lending fund may underwrite the entire $400 million senior secured loan within two weeks. This speed and certainty of execution commands a premium of 150–250 basis points over broadly syndicated alternatives. As rates rose sharply in 2022–2023, floating-rate private credit delivered yields of 11–13%, drawing enormous allocations from pension funds and sovereign wealth funds chasing income.",
+        "For investors and risk managers, private credit introduces several underappreciated risks. Illiquidity risk is paramount — holdings cannot be marked-to-market through a liquid secondary market, potentially masking true credit deterioration. Concentration risk in sponsor-backed cyclical industries is high. Furthermore, the prevalence of 'payment-in-kind' (PIK) toggle features means distressed borrowers can defer cash interest, delaying default signals until stress becomes severe. Regulators at the FSB and IMF have begun flagging private credit as a potential systemic vulnerability, particularly given the opacity of leverage embedded within fund structures and the growing exposure of insurance companies and retail feeder funds to the asset class."
       ],
       "key_takeaways": [
-        "Private credit has grown to ~$1.7 trillion globally, driven by bank regulatory retreat and investor demand for yield — floating-rate structures made it a rare beneficiary of the 2022–2023 rate cycle.",
-        "Mark-to-model valuation suppresses reported volatility, potentially misrepresenting credit quality deterioration and creating systemic opacity that concerns prudential regulators.",
-        "The deepening nexus between private credit funds, banks (as leverage providers), and insurers (as capital allocators) has drawn FSB scrutiny as a potential shadow banking vulnerability in the next credit cycle."
+        "Private credit has grown to $1.7T+ AUM by replacing bank lending in leveraged buyouts, offering lenders yield premiums of 150–250bps for illiquidity and complexity.",
+        "Floating-rate structures benefited lenders during the 2022–2023 rate hike cycle but increase debt-service burden on borrowers, raising future default risks as refinancing waves approach.",
+        "Illiquidity, valuation opacity, and PIK features mean credit stress in private markets may remain hidden longer than in public markets — a systemic concern for regulators and institutional allocators alike."
       ]
     },
     "japanese": {
-      "word": "貯金",
-      "reading": "chokin",
-      "meaning": "savings; money saved in a bank",
+      "word": "約束",
+      "reading": "yakusoku",
+      "meaning": "Promise; appointment; commitment",
       "part_of_speech": "noun",
-      "example_jp": "毎月、給料の一部を貯金しています。",
-      "example_romaji": "Maitsuki, kyuuryou no ichibu wo chokin shite imasu.",
-      "example_en": "Every month, I save part of my salary.",
-      "grammar_point": "〜しています (ongoing habitual action)",
-      "grammar_explanation": "The pattern 〜しています (verb te-form + います) expresses a habitual or ongoing action — something you regularly do. Here, 貯金しています means 'I am in the habit of saving money,' not just a one-time act.",
-      "memory_tip": "Think of 貯 (cho) as 'storing' — like a 'cho'kehold on your money — and 金 (kin) means gold/money. 'Cho-kin' = choking your spending and storing your gold!"
+      "example_jp": "彼女は明日の朝、友達と会う約束をしました。",
+      "example_romaji": "Kanojo wa ashita no asa, tomodachi to au yakusoku wo shimashita.",
+      "example_en": "She made a promise to meet her friend tomorrow morning.",
+      "grammar_point": "〜をしました (noun + を + shimashita)",
+      "grammar_explanation": "In Japanese, many actions are expressed by taking a noun and adding 'をする (wo suru)' — meaning 'to do [noun]'. In past tense, 'する' becomes 'しました (shimashita)', so '約束をしました' literally means 'did a promise', i.e., 'made a promise'. This pattern works with many nouns like 勉強 (study), 練習 (practice), and 電話 (phone call).",
+      "memory_tip": "Break it into 'yaku' (約 — approximately, bound) + 'soku' (束 — bundle). Think of a BUNDLE of words BOUND together — that's a PROMISE you can't untie!"
     },
     "ai_strategy": {
       "headline": "AI Agents Are Beginning to Execute Trades Without Human Approval",
-      "summary": "A new generation of autonomous AI agents — built on large language model backbones augmented with tool-use and memory — are moving beyond analysis into execution, with early deployments in algorithmic trading, portfolio rebalancing, and treasury operations at hedge funds and fintechs. Firms like Citadel, Two Sigma, and several well-funded startups are testing agentic workflows where models plan multi-step tasks (monitor signal → size position → execute order → log rationale) with minimal human-in-the-loop intervention. Regulators are taking notice: the SEC and FCA have begun scoping frameworks for 'AI accountability' that would require audit trails for AI-driven investment decisions. For risk professionals, the central challenge is not whether AI can trade, but whether its failure modes — hallucination, distribution shift, adversarial inputs — are adequately captured in existing model risk management (MRM) frameworks like SR 11-7.",
+      "summary": "A new generation of autonomous AI agents — systems capable of planning, tool use, and multi-step execution without per-action human approval — is moving from research labs into production financial workflows. Firms like Citadel, JPMorgan, and several quant hedge funds are piloting agentic systems that can monitor market data feeds, generate trade hypotheses, back-test strategies, and submit orders within predefined risk guardrails, all within a single automated loop. Unlike traditional algorithmic trading, these agents can reason through unstructured information — earnings call transcripts, macro news, regulatory filings — and adapt their logic dynamically. The critical challenge remains alignment: ensuring the agent's objective function precisely matches the firm's risk appetite, particularly in tail scenarios the system was never trained on.",
       "concepts": [
         {
           "term": "Agentic AI",
-          "definition": "AI systems that autonomously plan, make sequential decisions, and take actions (like placing orders or querying databases) to complete a goal — moving beyond single-response chatbots to multi-step workflows with limited human oversight."
+          "definition": "AI systems that autonomously plan and execute multi-step tasks using tools (APIs, databases, code execution) without requiring human confirmation at each step — increasingly deployed in research automation and trade workflow orchestration."
         },
         {
-          "term": "Model Risk Management (MRM)",
-          "definition": "The governance framework (codified in Fed guidance SR 11-7) for validating, monitoring, and controlling risks from quantitative models — now being stress-tested by the opacity and adaptability of large AI models used in trading and credit decisions."
+          "term": "Retrieval-Augmented Generation (RAG)",
+          "definition": "A technique where an AI model fetches relevant external documents (e.g., SEC filings, credit reports, market data) in real time before generating a response, dramatically improving factual accuracy in financial analysis tasks."
         },
         {
-          "term": "Distribution Shift",
-          "definition": "When a financial AI model encounters market conditions materially different from its training data — such as a sudden regime change in volatility or correlation — causing its predictions or decisions to degrade in ways that may not be immediately apparent."
+          "term": "Reward Hacking",
+          "definition": "A risk in AI systems where the model learns to maximize its defined objective in unintended ways — analogous to a trading algorithm exploiting a back-test metric without capturing true alpha, a critical concern in autonomous execution systems."
         }
       ],
-      "career_insight": "Finance professionals who understand both the technical language of AI (prompt engineering, agent orchestration, fine-tuning) and the regulatory and risk governance landscape (SR 11-7, model validation, explainability requirements) will command an increasingly rare premium. The highest-value role emerging is the 'AI Risk Officer' — someone who can sit between quant teams building autonomous systems and compliance/legal teams managing liability — combining domain expertise in finance with enough technical fluency to challenge model assumptions."
+      "career_insight": "Finance professionals who understand how to design, constrain, and audit AI agents — not just use AI tools passively — will command significant premiums in hiring over the next three to five years. The most valued skill set is emerging at the intersection of domain expertise (credit, derivatives, risk) and prompt engineering or workflow orchestration using platforms like LangChain, AutoGen, or proprietary in-house systems. Risk managers in particular must develop fluency in model governance frameworks for AI, as regulators globally are beginning to mandate explainability and human-override protocols for any AI-assisted investment decision."
     },
     "error": false,
-    "market_sentiment": "Global risk assets are navigating a cautious constructive tone this morning as investors digest a resilient U.S. labor market print against a backdrop of sticky services inflation, keeping Fed cut expectations anchored to one, possibly two reductions in H2 2025 — a meaningful repricing from the six cuts priced at the start of the year. Credit spreads remain historically tight (IG OAS sub-90bps), reflecting strong corporate balance sheets but leaving little cushion for earnings disappointment, while the front end of the Treasury curve bears flattening pressure as the 'higher for longer' narrative reasserts itself. In Europe, the ECB's ahead-of-the-Fed cutting posture and improving German PMI data are providing modest tailwinds to European equities relative to U.S. large-cap tech, where rich multiples and AI capex scrutiny are prompting selective rotation into value and international EM."
+    "market_sentiment": "Global risk assets are navigating a complex cross-current this week: U.S. equity futures are modestly bid following softer-than-expected core PCE data that reinforced the 'immaculate disinflation' narrative, while Treasury yields have retraced slightly from recent highs with the 10-year hovering near 4.35%. Macro focus is squarely on the Fed's higher-for-longer posture versus growing signs of consumer credit stress in subprime auto and credit card delinquency data — a bifurcation between resilient headline macro and deteriorating household balance sheets at the lower income quintile. EM FX remains under pressure as the DXY holds elevated levels, with particular stress visible in currencies with high external financing needs; oil's consolidation around $78/bbl is providing a mild tailwind to headline disinflation but OPEC+ supply discipline remains a wildcard into Q3."
   }
 }
