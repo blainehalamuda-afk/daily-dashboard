@@ -1,30 +1,23 @@
 {
-  "generated_at": "2:48 AM UTC",
-  "date": "Monday, December 14, 2026",
+  "generated_at": "9:01 AM UTC",
+  "date": "Tuesday, December 15, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 55,
-    "feels_like_f": 54,
-    "high_f": 58,
-    "low_f": 49,
-    "description": "Moderate Rain",
+    "temp_f": 63,
+    "feels_like_f": 63,
+    "high_f": 64,
+    "low_f": 61,
+    "description": "Light Rain",
     "icon": "🌧️",
-    "humidity": 93,
-    "wind_mph": 7,
+    "humidity": 88,
+    "wind_mph": 8,
     "forecast": [
-      {
-        "day": "Tue",
-        "icon": "☁️",
-        "high": 56,
-        "low": 56,
-        "description": "Overcast Clouds"
-      },
       {
         "day": "Wed",
         "icon": "☀️",
-        "high": 32,
-        "low": 32,
+        "high": 33,
+        "low": 33,
         "description": "Clear Sky"
       },
       {
@@ -32,6 +25,13 @@
         "icon": "☀️",
         "high": 28,
         "low": 28,
+        "description": "Clear Sky"
+      },
+      {
+        "day": "Fri",
+        "icon": "☀️",
+        "high": 35,
+        "low": 35,
         "description": "Clear Sky"
       }
     ]
@@ -43,10 +43,10 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 705.29,
-        "change": 1.79,
-        "change_pct": 0.25,
-        "up": true,
+        "price": 697.43,
+        "change": -7.86,
+        "change_pct": -1.11,
+        "up": false,
         "is_crypto": false,
         "error": false
       },
@@ -54,9 +54,9 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 338.65,
-        "change": -2.78,
-        "change_pct": -0.81,
+        "price": 332.67,
+        "change": -5.98,
+        "change_pct": -1.77,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -65,10 +65,10 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 127.53,
-        "change": 1.96,
-        "change_pct": 1.56,
-        "up": true,
+        "price": 123.62,
+        "change": -3.91,
+        "change_pct": -3.07,
+        "up": false,
         "is_crypto": false,
         "error": false
       },
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 349.17,
-        "change": 1.3,
-        "change_pct": 0.37,
+        "price": 362.57,
+        "change": 13.4,
+        "change_pct": 3.84,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -87,9 +87,9 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 47770.75,
-        "change": -159.85,
-        "change_pct": -0.33,
+        "price": 44636.71,
+        "change": -2283.62,
+        "change_pct": -4.87,
         "up": false,
         "is_crypto": true,
         "error": false
@@ -98,10 +98,10 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1483.78,
-        "change": 14.61,
-        "change_pct": 0.99,
-        "up": true,
+        "price": 1370.92,
+        "change": -97.81,
+        "change_pct": -6.66,
+        "up": false,
         "is_crypto": true,
         "error": false
       }
@@ -111,75 +111,59 @@
     "error": false,
     "articles": [
       {
-        "title": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune",
-        "source": "Fortune",
-        "url": "https://fortune.com/2026/12/12/fed-rate-hikes-stock-market-selloff-ai-consumer-spending-inflation-target-cuts/",
-        "description": "BofA pointed out that nominal consumer spending accelerated to an annual pace of 6.4%, but that's too high for the Fed's 2% inflation target.",
-        "published": "9:35 PM UTC",
+        "title": "Microsoft Suffers Second Major Outage in Four Weeks - WSJ",
+        "source": "The Wall Street Journal",
+        "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a",
+        "description": "Disruption at Microsoft’s Azure cloud-storage service leads to flight cancellations",
+        "published": "7:56 AM UTC",
         "category": "Business"
       },
       {
-        "title": "‘Unusual’ cyber activity disrupts health insurance marketplaces in multiple states - NBC News",
-        "source": "NBC News",
-        "url": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
-        "description": "A cybersecurity issue disrupted the health insurance marketplace websites across multiple states, leading to an outage that for some continued into a third day.",
-        "published": "8:32 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "Mamdani reveals plans to transform bustling NYC avenue into a single-lane road - New York Post",
-        "source": "New York Post",
-        "url": "https://nypost.com/2026/12/12/us-news/mamdanis-war-against-cars-to-slam-midtowns-fifth-avenue/",
-        "description": "NYC Mayor Zohran Mamdani amped up his war on cars this week by unveiling plans to turn Midtown’s bustling Fifth Avenue into a single vehicle lane to add more space by cyclists, buses and pedestrian…",
-        "published": "8:23 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "98 People Who Got Absolutely Cooked Online And Couldn’t Take The Heat - Bored Panda",
-        "source": "Boredpanda.com",
-        "url": "https://www.boredpanda.com/people-roasted-internet-posts/",
-        "description": "I can't count how many times I've seen someone share an opinion online, only for the comments to turn against them within minutes. And if you've ever been on the receiving end of that kind of backlash",
-        "published": "11:05 PM UTC",
+        "title": "Eviscerate Master at Arms Build Guide for Path of Exile 2 Conquerors of Wraeclast 1.0 - Maxroll",
+        "source": "Maxroll.gg",
+        "url": "https://maxroll.gg/poe2/build-guides/eviscerate-master-at-arms-build-guide",
+        "description": "Eviscerate Master at Arms Build Guide Skills, Ascendancy, Passive tree, and Gear progression in Path of Exile 2 1.0 Conquerors of Wraeclast",
+        "published": "5:51 AM UTC",
         "category": "Technology"
       },
       {
-        "title": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series - Polygon.com",
-        "source": "Polygon",
-        "url": "https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/",
-        "description": "",
-        "published": "9:28 PM UTC",
+        "title": "Exclusive: Google is giving Pixel's Now Playing a major upgrade, and we've got an early look - Android Authority",
+        "source": "Android Authority",
+        "url": "https://www.androidauthority.com/google-pixel-now-playing-upgrade-3745876/",
+        "description": "Google is preparing a new Deep Dive feature for Pixel’s Now Playing app, giving users more insights into their favorite songs and artists.",
+        "published": "3:24 AM UTC",
         "category": "Technology"
       },
       {
-        "title": "Researchers derailed AI cyberattacks with video games - The Verge",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-        "description": "Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger.",
-        "published": "7:13 PM UTC",
+        "title": "Xbox is banning users for dumb reasons again — this time a GTA 6 achievement - Windows Central",
+        "source": "Windows Central",
+        "url": "https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update",
+        "description": "Have you got the GTA 6 achievement \"Tits Ass Drug Money\" on Xbox? Well, I regret to inform you you could get banned for this thanks to Microsoft AI.",
+        "published": "2:38 AM UTC",
         "category": "Technology"
       },
       {
-        "title": "UFC TONIGHT: Fight By Fight Preview | UFC 335: Oliveira vs Lopes - UFC.com",
-        "source": "The Official Website of the Ultimate Fighting Championship",
-        "url": "https://www.ufc.com/news/ufc-tonight-fight-fight-preview-ufc-335-oliveira-vs-lopes",
-        "description": "Detailing All The Action Set To Hit T-Mobile Arena On Saturday As UFC Wraps Up Another Year Of Action Inside The Octagon",
-        "published": "12:07 AM UTC",
+        "title": "Inside Lee Majors’ turbulent Hollywood love triangle with Farrah Fawcett and Ryan O’Neal - The Independent",
+        "source": "The-independent.com",
+        "url": "https://www.the-independent.com/life-style/lee-majors-death-farrah-fawcett-ryan-oneal-relationship-b3102038.html",
+        "description": "Farrah Fawcett died of cancer in 2009",
+        "published": "7:08 AM UTC",
         "category": "General"
       },
       {
-        "title": "Army vs. Navy Game 2026 live updates: Black Knights, Midshipmen clash in 127th edition of storied rivalry - CBS Sports",
-        "source": "CBS Sports",
-        "url": "https://www.cbssports.com/college-football/news/army-navy-game-2026-live-updates-score-college-football/live/",
-        "description": "The 127th edition of the Army-Navy Game featured plenty of action -- and points -- as the Black Knights finished on top in college football's greatest rivalry",
-        "published": "11:00 PM UTC",
+        "title": "Tracking severe weather threats across Central Florida Monday | Heavy rain, tornadoes possible - WESH",
+        "source": "WESH Orlando",
+        "url": "https://www.wesh.com/article/severe-weather-monday-florida-flood-tornado-possible/74690374",
+        "description": "The First Warning Weather team is tracking a system that could bring damaging winds, tornadoes, and downpours to the region. Monday is a Severe Weather Warning Day.",
+        "published": "6:38 AM UTC",
         "category": "General"
       },
       {
-        "title": "In Israel’s Hostages Square, a place of mourning becomes a site of celebration after new government sworn in - CNN",
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/12/middleeast/israel-hostages-square-eisenkot-celebrations-latam-intl",
-        "description": "Every Saturday night, Hostages Square in Tel Aviv was where Israelis came to grieve, to cry and to protest. Tens of thousands packed the site across the street from the Defense Ministry week after wee",
-        "published": "10:17 PM UTC",
+        "title": "Matt LaFleur: \"I wish we would have punted the football\" - NBC Sports",
+        "source": "NBCSports.com",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-i-wish-we-would-have-punted-the-football",
+        "description": "Of all the decisions for which Packers coach Matt LaFleur can be criticized after a 40-37 loss to the Bills that included a blown 17-point lead, his decision to ask kicker Trey Smack to try a 59-yard ",
+        "published": "5:20 AM UTC",
         "category": "General"
       }
     ]
@@ -188,61 +172,11 @@
     "error": false,
     "matches": [
       {
-        "home": "Sunderland",
-        "away": "Nottingham",
-        "home_score": 2,
-        "away_score": 2,
-        "status": "FINISHED",
-        "time": "2:00 PM UTC",
-        "date": "Dec 13",
-        "highlighted": false
-      },
-      {
-        "home": "Brighton Hove",
-        "away": "Everton",
-        "home_score": 2,
-        "away_score": 1,
-        "status": "FINISHED",
-        "time": "2:00 PM UTC",
-        "date": "Dec 13",
-        "highlighted": false
-      },
-      {
-        "home": "Arsenal",
-        "away": "Bournemouth",
-        "home_score": 4,
-        "away_score": 1,
-        "status": "FINISHED",
-        "time": "2:00 PM UTC",
-        "date": "Dec 13",
-        "highlighted": false
-      },
-      {
-        "home": "Coventry City",
-        "away": "Aston Villa",
-        "home_score": 0,
-        "away_score": 6,
-        "status": "FINISHED",
-        "time": "4:30 PM UTC",
-        "date": "Dec 13",
-        "highlighted": false
-      },
-      {
-        "home": "Crystal Palace",
-        "away": "Man United",
-        "home_score": 2,
-        "away_score": 1,
-        "status": "FINISHED",
-        "time": "7:00 PM UTC",
-        "date": "Dec 13",
-        "highlighted": false
-      },
-      {
         "home": "Hull City",
         "away": "Tottenham",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 2,
+        "away_score": 0,
+        "status": "FINISHED",
         "time": "8:00 PM UTC",
         "date": "Dec 14",
         "highlighted": false
@@ -306,7 +240,7 @@
       },
       {
         "position": 6,
-        "team": "Leeds United",
+        "team": "Hull City",
         "played": 15,
         "won": 6,
         "drawn": 6,
@@ -320,30 +254,29 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Arsenal Target Bundesliga Midfielder as Partey Replacement",
-        "summary": "Arsenal are reportedly in advanced discussions to sign a dynamic box-to-box midfielder from a top Bundesliga side, with Mikel Arteta keen to add defensive midfield depth and athleticism ahead of a potential title challenge. A fee in the region of £55–65 million is said to be under negotiation.",
+        "headline": "Arsenal Weighing Summer Move for Sporting CP Midfielder Viktor Gyökeres",
+        "summary": "Arsenal's recruitment team is reportedly tracking Viktor Gyökeres closely as a potential attacking midfield or striker option ahead of the summer window, with the Swedish international having maintained elite scoring form in the Primeira Liga. Sporting are expected to demand a fee north of £80 million given the clause structure in his contract.",
         "clubs": [
           "Arsenal",
-          "Bayer Leverkusen"
+          "Sporting CP"
         ]
       },
       {
-        "headline": "Chelsea Revive Interest in Napoli Striker as Attack Misfires",
-        "summary": "Chelsea's recruitment team are understood to have reopened dialogue with Napoli over a prolific centre-forward after the Blues' front line has struggled for consistency in the first third of the season. A January approach is considered likely if form does not improve.",
+        "headline": "Manchester United Open Talks Over Defensive Reinforcement as Martinez Faces Extended Absence",
+        "summary": "With Lisandro Martinez facing a prolonged spell on the sidelines due to a recurring muscle injury, Manchester United's hierarchy has opened preliminary discussions with agents regarding centre-back targets to address a vulnerability in their defensive depth. Several Serie A and Bundesliga names are understood to be under consideration ahead of the January window.",
         "clubs": [
-          "Chelsea",
-          "Napoli"
+          "Manchester United"
         ]
       }
     ],
     "match_preview": {
-      "home": "Manchester City",
-      "away": "Liverpool",
+      "home": "Liverpool",
+      "away": "Manchester City",
       "date": "Sunday, 3:00 PM GMT",
-      "preview": "One of English football's defining rivalries resumes at the Etihad in what could be a pivotal moment in the title race, with both clubs separated by just two points at the top of the table. City will look to Haaland to test a Liverpool backline that has conceded only three goals in their last six away matches, while Slot's side will seek to exploit City's occasional vulnerability on the counter-press following the loss of key midfield legs. The tactical duel between Pep Guardiola's structured positional play and Liverpool's relentless vertical transitions promises a match of intense quality and consequence.",
+      "preview": "The standout fixture of the Premier League weekend pits title-chasing Liverpool against a Manchester City side still searching for the defensive consistency that defined their recent dynasty under Guardiola. Liverpool arrive in commanding form at Anfield, buoyed by a settled pressing system and Mohamed Salah operating at the peak of his powers in what may be his final season at the club. City will look to exploit Liverpool's high defensive line on the counter through Erling Haaland's movement, making this a compelling tactical duel between two of Europe's most sophisticated systems.",
       "key_players": [
-        "Erling Haaland",
         "Mohamed Salah",
+        "Erling Haaland",
         "Alexis Mac Allister"
       ]
     },
@@ -352,76 +285,76 @@
         "player": "Rodri",
         "team": "Manchester City",
         "status": "Recovering",
-        "return": "Long-term absence; targeting late-season return"
+        "return": "No confirmed return date; ruled out for remainder of season"
       },
       {
         "player": "Diogo Jota",
         "team": "Liverpool",
         "status": "Doubtful",
-        "return": "Expected to be assessed closer to matchday; 50/50 for Sunday"
+        "return": "Being assessed ahead of the weekend; potential return within 1-2 weeks"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "CFA Level 1",
-      "topic": "Fixed Income",
-      "question": "A bond with a 6% annual coupon, 10 years to maturity, and a par value of $1,000 is priced to yield 8%. If the yield immediately falls to 7%, which of the following best explains why the bond's price increase will be LESS than the price decrease that would occur if yields rose by 1% from 8%?",
+      "exam": "CFA Level 2",
+      "topic": "Fixed Income – Term Structure and Interest Rate Dynamics",
+      "question": "An analyst is evaluating two bonds using the spot rate curve. Bond A is a 3-year zero-coupon bond, and Bond B is a 3-year coupon bond with annual payments. The analyst observes that the yield curve is upward sloping. Which of the following statements is MOST accurate regarding the relationship between the yield-to-maturity (YTM) of Bond B and the spot rates used to price it?",
       "options": {
-        "A": "The bond exhibits negative convexity, meaning price gains are smaller than price losses for equal yield changes.",
-        "B": "The bond exhibits positive convexity, meaning the price-yield relationship is curved such that price gains exceed price losses for equal yield changes — so the premise of the question is incorrect.",
-        "C": "Duration underestimates price increases because the coupon rate is below the yield, reducing the bond's sensitivity.",
-        "D": "The bond's modified duration decreases as yields fall, reducing the magnitude of price appreciation relative to price depreciation."
+        "A": "The YTM of Bond B will equal the 3-year spot rate because both instruments have the same maturity.",
+        "B": "The YTM of Bond B will be less than the 3-year spot rate because coupon payments are discounted at lower short-term spot rates, pulling the YTM below the longest-maturity spot rate.",
+        "C": "The YTM of Bond B will exceed the 3-year spot rate because coupon bonds carry reinvestment risk that must be compensated.",
+        "D": "The YTM of Bond B cannot be determined from spot rates alone without knowing the par value."
       },
       "correct": "B",
-      "explanation": "Option-free bonds exhibit positive convexity: the price-yield curve is convex to the origin, meaning that for a given change in yield, the price increase from a yield decline is actually LARGER than the price decrease from an equivalent yield rise — the opposite of what the question's premise suggests. Therefore, the premise itself is incorrect, making B the best answer. Negative convexity is a feature of callable bonds and mortgage-backed securities, not standard option-free bonds. Positive convexity is a favorable asymmetry that benefits bondholders."
+      "explanation": "When the yield curve is upward sloping, short-term spot rates are lower than long-term spot rates. A coupon bond's YTM is essentially a weighted average of the spot rates used to discount each cash flow, weighted by the present value of those cash flows. Because the intermediate coupon payments are discounted at lower spot rates, the YTM of the coupon bond falls below the longest-maturity spot rate. This is a fundamental result of bootstrapping and arbitrage-free valuation — the YTM of a coupon bond reflects the blend of all relevant spot rates, not just the terminal one."
     },
     "finance_topic": {
-      "title": "Duration Gap and Bank Interest Rate Risk",
-      "subtitle": "How the mismatch between asset and liability durations exposes financial institutions to interest rate volatility.",
+      "title": "Duration of Liabilities in ALM Frameworks",
+      "subtitle": "How insurers and pension funds manage interest rate risk by matching the duration of assets to the duration of their long-dated obligations.",
       "paragraphs": [
-        "The duration gap is a measure of a bank's net interest rate exposure, calculated as the difference between the weighted average duration of its assets and the weighted average duration of its liabilities, adjusted for the leverage ratio. A positive duration gap means a bank's assets reprice more slowly than its liabilities — the classic position of a bank that funds long-term mortgages with short-term deposits. When interest rates rise, the market value of assets falls more than liabilities, compressing the net worth of the institution.",
-        "The 2023 collapse of Silicon Valley Bank (SVB) is a textbook illustration of duration gap risk. SVB had accumulated a large portfolio of long-duration held-to-maturity securities (primarily agency MBS and Treasuries) funded by short-duration, rate-sensitive deposits from tech startups. As the Fed hiked rates aggressively in 2022–2023, the market value of SVB's asset portfolio plummeted while deposit outflows accelerated, creating a fatal mismatch that triggered a classic bank run. The bank's duration gap was extremely positive, amplifying the impact of rising rates on its economic net worth.",
-        "Risk managers and investors use duration gap analysis to stress-test balance sheets and set hedging strategies using interest rate swaps, futures, or caps and floors. Regulators increasingly scrutinize this metric under frameworks like IRRBB (Interest Rate Risk in the Banking Book). For fixed income investors, understanding duration gap dynamics in bank portfolios is essential when evaluating bank equity, subordinated debt, or CDS spreads — particularly in rate-hiking or rate-cutting cycles where the gap can rapidly shift from asset to liability."
+        "Asset-Liability Management (ALM) is the discipline of coordinating a financial institution's assets and liabilities to manage risks arising from mismatches in timing, duration, and cash flow. At its core, duration matching attempts to ensure that when interest rates change, the market value of assets and liabilities moves in tandem, protecting the institution's economic surplus — the excess of asset value over liability value. For insurers and pension funds, liabilities can stretch 20 to 50 years into the future, making duration management both critical and technically demanding.",
+        "Consider a defined benefit pension fund with liabilities that have an effective duration of 18 years. If the fund's bond portfolio has an average duration of only 7 years, a sudden 100 basis point decline in rates would increase the present value of liabilities far more than it would increase the value of assets — creating a funding shortfall. To close this gap, liability-driven investing (LDI) strategies deploy long-duration government bonds, inflation-linked securities, and interest rate swaps to extend asset duration toward the liability benchmark. UK pension funds were thrust into the spotlight in September 2022 when LDI strategies using leveraged gilt exposure triggered forced selling during a rapid rate spike, illustrating the operational risks embedded even in theoretically sound frameworks.",
+        "For risk managers and CIOs, the key implication is that duration matching is a necessary but not sufficient condition for immunization. Convexity mismatches, cash flow timing differences, and credit spread risk on corporate bond holdings can all cause tracking error between assets and liabilities even when headline durations appear aligned. Effective ALM requires ongoing dynamic rebalancing, stress testing against non-parallel yield curve shifts, and clear governance around leverage thresholds in derivative overlays."
       ],
       "key_takeaways": [
-        "A positive duration gap exposes a bank to losses when interest rates rise, as long-duration assets lose value faster than short-duration liabilities.",
-        "SVB's failure in 2023 demonstrated how extreme duration mismatches can become existential threats when combined with concentrated, rate-sensitive depositor bases.",
-        "Banks can hedge duration gaps using interest rate swaps (paying fixed, receiving floating) but must balance hedge costs against earnings volatility and regulatory capital treatment."
+        "Duration matching aligns the interest rate sensitivity of assets and liabilities, protecting economic surplus from rate movements.",
+        "Leveraged LDI strategies amplify efficiency but introduce liquidity and margin-call risks, as evidenced by the 2022 UK gilt crisis.",
+        "True immunization requires matching both duration and convexity, and accounting for non-parallel curve shifts and spread risk."
       ]
     },
     "japanese": {
-      "word": "予算",
-      "reading": "yosan",
-      "meaning": "budget; estimate of expenditure",
+      "word": "約束",
+      "reading": "yakusoku",
+      "meaning": "promise; appointment; agreement",
       "part_of_speech": "noun",
-      "example_jp": "今月の予算をもう使い切ってしまいました。",
-      "example_romaji": "Kongetsu no yosan wo mou tsukaikitta shimaimashita.",
-      "example_en": "I have already used up this month's budget.",
-      "grammar_point": "〜てしまいました",
-      "grammar_explanation": "〜てしまいました expresses that an action has been completed, often with a nuance of regret or that something happened unintentionally. It is formed by attaching しまいました to the te-form of a verb.",
-      "memory_tip": "Think of 'yo-san' as 'your sum' — the total sum of money you plan to spend. When you hear 予算, picture your wallet with a fixed amount inside that you must stay within."
+      "example_jp": "彼は必ず約束を守る人です。",
+      "example_romaji": "Kare wa kanarazu yakusoku wo mamoru hito desu.",
+      "example_en": "He is a person who always keeps his promises.",
+      "grammar_point": "〜を守る (wo mamoru)",
+      "grammar_explanation": "The pattern 〜を守る means 'to keep' or 'to protect' something, often used with rules, promises, or time. It pairs with nouns to express upholding a commitment, such as 約束を守る (keep a promise) or 時間を守る (be punctual).",
+      "memory_tip": "Break it down: 'yaku' sounds like 'yak' — imagine a yak making a solemn promise by bowing. The yak always keeps its word. Yak-u-so-ku = promise!"
     },
     "ai_strategy": {
-      "headline": "AI Agents Are Quietly Automating Sell-Side Research and Credit Analysis Workflows",
-      "summary": "Major investment banks and credit rating agencies are piloting autonomous AI agents capable of drafting equity research notes, spreading financial statements, and generating preliminary credit memos with minimal human input. These systems combine large language models with structured financial databases, allowing them to retrieve filings, compute key ratios, and synthesize narrative commentary in minutes rather than hours. While output still requires analyst review, the productivity multiplier is compressing junior analyst workloads and accelerating deal timelines. Firms that deploy these agents effectively are gaining a measurable competitive edge in coverage breadth and client responsiveness.",
+      "headline": "AI-Driven Credit Underwriting Is Reshaping Risk Teams at Scale",
+      "summary": "Major banks and fintech lenders are deploying large language models combined with gradient boosting ensembles to automate and augment credit underwriting decisions, compressing review cycles from days to minutes. These systems ingest structured financial data alongside unstructured inputs — earnings call transcripts, supply chain filings, and news sentiment — to generate probabilistic default scores that rival or outperform traditional analyst assessments on out-of-sample validation sets. The implications extend beyond efficiency: regulators in the EU and US are actively scrutinizing model explainability requirements, forcing firms to invest in interpretable AI frameworks alongside raw predictive power. Finance professionals who understand both the statistical mechanics and the governance overlay of these systems are emerging as the most valuable talent in credit risk hiring.",
       "concepts": [
         {
-          "term": "Agentic AI",
-          "definition": "AI systems that can autonomously plan and execute multi-step tasks — such as pulling 10-K filings, running DCF models, and drafting summaries — without requiring a human to direct each individual step."
+          "term": "Gradient Boosting (XGBoost / LightGBM)",
+          "definition": "An ensemble machine learning technique that builds sequential decision trees, each correcting the errors of the last, producing highly accurate predictions from tabular financial data like income statements, ratios, and payment history."
         },
         {
-          "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where an AI model fetches relevant, up-to-date documents (e.g., earnings transcripts, credit agreements) from a database before generating a response, dramatically improving accuracy and reducing hallucinations in financial contexts."
+          "term": "Explainable AI (XAI) / SHAP Values",
+          "definition": "Methods that decompose a model's output into individual feature contributions, allowing risk managers and regulators to understand why a model assigned a particular credit score — essential for adverse action notices and fair lending compliance."
         },
         {
-          "term": "Fine-Tuning",
-          "definition": "The process of further training a pre-built language model on domain-specific financial data — such as historical credit memos or analyst reports — so it learns the vocabulary, structure, and reasoning patterns specific to finance."
+          "term": "Alternative Data Integration",
+          "definition": "The practice of feeding non-traditional data sources — satellite imagery, social sentiment, web traffic, and supply chain signals — into credit and investment models to capture risk signals not visible in standard financial statements."
         }
       ],
-      "career_insight": "Analysts who can prompt-engineer, validate, and critically interrogate AI-generated financial outputs will command a premium over those who cannot — the skill is less about coding and more about financial judgment layered on top of AI tools. Credit and research roles are not disappearing, but they are restructuring around higher-value tasks like client relationships, model validation, and complex judgment calls that agents cannot yet reliably perform. Building fluency with tools like Microsoft Copilot for Finance, Bloomberg's AI assistant, and emerging agentic platforms is now a baseline career expectation at leading institutions."
+      "career_insight": "Credit risk analysts and portfolio managers who can bridge the gap between model development and regulatory compliance are commanding significant premiums in today's hiring market. Beyond technical skills in Python and ML frameworks, the ability to articulate model risk governance — validation methodology, backtesting rigor, and bias auditing — is now a core competency expected at the VP and Director level. Building fluency in explainable AI tools and SR 11-7 model risk management guidance will differentiate candidates in both buy-side and sell-side credit roles."
     },
     "error": false,
-    "market_sentiment": "Risk assets are navigating a delicate balance this week as markets digest resilient U.S. labor data against a backdrop of sticky services inflation, keeping Fed cut expectations anchored to fewer than two reductions in 2025 — a meaningful repricing from earlier consensus. The dollar remains broadly supported while EM currencies face renewed pressure, particularly in rate-sensitive economies with elevated external financing needs. Credit spreads in investment grade have held relatively firm, but high-yield is showing early signs of spread widening as refinancing risk and earnings revision cycles converge — watch leverage loan pricing closely as a leading indicator of risk appetite."
+    "market_sentiment": "Global risk assets are navigating a delicate macro crossroads as markets reprice the 'higher for longer' rate narrative following resilient US labor data that continues to push back Fed cut expectations into late 2025. The dollar has firmed modestly on the DXY, applying pressure on EM local currency bonds, while the front end of the Treasury curve remains inverted — though the degree of inversion has narrowed as long-end yields edge higher on renewed term premium concerns tied to fiscal trajectory. Equity sentiment remains cautiously constructive in mega-cap tech driven by AI capex optimism, but breadth is thinning and credit spreads in high yield are worth watching as the lagged impact of prior tightening cycles continues to surface in leveraged balance sheets."
   }
 }
