@@ -1,37 +1,37 @@
 {
-  "generated_at": "5:24 PM UTC",
-  "date": "Thursday, December 17, 2026",
+  "generated_at": "5:00 PM UTC",
+  "date": "Friday, December 18, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 48,
-    "feels_like_f": 44,
-    "high_f": 50,
-    "low_f": 46,
-    "description": "Few Clouds",
-    "icon": "🌤️",
-    "humidity": 46,
-    "wind_mph": 9,
+    "temp_f": 50,
+    "feels_like_f": 48,
+    "high_f": 53,
+    "low_f": 48,
+    "description": "Scattered Clouds",
+    "icon": "⛅",
+    "humidity": 61,
+    "wind_mph": 2,
     "forecast": [
       {
-        "day": "Fri",
-        "icon": "☀️",
-        "high": 30,
-        "low": 30,
-        "description": "Clear Sky"
-      },
-      {
         "day": "Sat",
-        "icon": "⛅",
-        "high": 35,
-        "low": 35,
-        "description": "Scattered Clouds"
+        "icon": "☁️",
+        "high": 31,
+        "low": 31,
+        "description": "Overcast Clouds"
       },
       {
         "day": "Sun",
         "icon": "☀️",
-        "high": 30,
-        "low": 30,
+        "high": 29,
+        "low": 29,
+        "description": "Clear Sky"
+      },
+      {
+        "day": "Mon",
+        "icon": "☀️",
+        "high": 34,
+        "low": 34,
         "description": "Clear Sky"
       }
     ]
@@ -43,9 +43,9 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 715.45,
-        "change": 19.3,
-        "change_pct": 2.77,
+        "price": 727.46,
+        "change": 8.32,
+        "change_pct": 1.16,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -54,9 +54,9 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 329.3,
-        "change": 2.73,
-        "change_pct": 0.84,
+        "price": 337.86,
+        "change": 9.13,
+        "change_pct": 2.78,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -65,9 +65,9 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 135.88,
-        "change": 12.6,
-        "change_pct": 10.22,
+        "price": 138.31,
+        "change": 0.54,
+        "change_pct": 0.39,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 375.8,
-        "change": 12.24,
-        "change_pct": 3.37,
+        "price": 391.24,
+        "change": 15.21,
+        "change_pct": 4.04,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -87,10 +87,10 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 46295.33,
-        "change": 3288.99,
-        "change_pct": 7.65,
-        "up": true,
+        "price": 45520.14,
+        "change": -349.16,
+        "change_pct": -0.76,
+        "up": false,
         "is_crypto": true,
         "error": false
       },
@@ -98,9 +98,9 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1501.84,
-        "change": 185.5,
-        "change_pct": 14.09,
+        "price": 1501.37,
+        "change": 17.25,
+        "change_pct": 1.16,
         "up": true,
         "is_crypto": true,
         "error": false
@@ -111,74 +111,125 @@
     "error": false,
     "articles": [
       {
-        "title": "China’s military sought banned Nvidia chips for shadowy air base, records show - The Washington Post",
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/world/2026/12/16/chinas-military-sought-banned-nvidia-chips-shadowy-air-base-records-show/",
-        "description": "Nvidia’s CEO seeks to downplay the Chinese military’s interest in restricted chips. Documents show it pursued them, including for a base home to experimental drones.",
-        "published": "4:37 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
-        "description": "In sworn declarations, OpenAI employees claimed the company pushed to cut short safety tests before product releases.",
-        "published": "4:26 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours - VentureBeat",
-        "source": "VentureBeat",
-        "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
-        "description": "Google is introducing Fairwind Beacon, a more restrictive tier within its existing Fairwind Program, which provides selected partners with early access to advanced AI capabilities for defensive cybers",
-        "published": "4:00 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "‘Star Wars: Knights of the Old Republic’ Was Nearly Pulled From the Game Awards After Leak - Bloomberg.com",
-        "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak",
-        "description": "A new trailer for the highly anticipated remake leaked the night before the show, sending developer Saber Interactive scrambling",
-        "published": "2:24 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "DokeV launches in 2028 for PS5, Xbox Series, and PC; gameplay trailer - Gematsu",
-        "source": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer",
-        "description": "",
-        "published": "2:00 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "Path of Exile 2 Performance Benchmark Review - TechPowerUp",
-        "source": "Techpowerup.com",
-        "url": "https://www.techpowerup.com/review/path-of-exile-2-performance-benchmark/",
-        "description": "Path of Exile 2 has left Early Access. It runs on Grinding Gear Games' own in-house engine. In our performance review, we examine its graphical fidelity, VRAM usage, upscaling options, and how well it",
-        "published": "2:00 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks - CNBC",
+        "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump - CNBC",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-        "description": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
-        "published": "4:00 PM UTC",
+        "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+        "description": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+        "published": "4:08 PM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "Chipotle moves away from nonstick grills after PFAS backlash - The Washington Post",
+        "source": "The Washington Post",
+        "url": "https://www.washingtonpost.com/health/2026/12/17/chipotle-moves-away-nonstick-grills-after-pfas-backlash/",
+        "description": "Chipotle customers protested after the company said it planned to use nonstick cooking surfaces.",
+        "published": "4:03 PM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review - CNBC",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+        "description": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+        "published": "3:37 PM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "iOS 27.3 adds new Apple Photos feature that’s an instant favorite - 9to5Mac",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/17/ios-27-3-adds-new-apple-photos-feature-thats-an-instant-favorite/",
+        "description": "iOS 27.3 launched this week with many new features, including a powerful Apple Photos upgrade that's become an instant favorite for me.",
+        "published": "3:21 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "‘Witcher IV’ Makers Say They’re in Awe of ‘GTA VI’ - Bloomberg",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi",
+        "description": "Top directors discuss their plans for the open-world fantasy game, how they plan to innovate from The Witcher III and GTA inspirations",
+        "published": "2:51 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "Review | The best video games of 2026 - The Washington Post",
+        "source": "The Washington Post",
+        "url": "https://www.washingtonpost.com/entertainment/video-games/2026/12/17/best-video-games-2026/",
+        "description": "The strength of gaming this year went far beyond “Grand Theft Auto VI.”",
+        "published": "2:34 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates - CNBC",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+        "description": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
+        "published": "4:39 PM UTC",
         "category": "General"
       },
       {
-        "title": "U.S. Army specialist who made $400,000 betting on Maduro's downfall testifies he committed no crimes - CBS News",
+        "title": "Denver Nuggets trade Aaron Gordon to Los Angeles Clippers in package deal - CBS News",
         "source": "CBS News",
-        "url": "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/",
-        "description": "Gannon Ken Van Dyke placed bets on the downfall of former Venezuelan leader Nicolás Maduro before joining the raid that resulted in Maduro's capture.",
-        "published": "3:41 PM UTC",
+        "url": "https://www.cbsnews.com/colorado/news/denver-nuggets-trade-aaron-gordon-los-angeles-clippers-package-deal/",
+        "description": "The Denver Nuggets traded longtime forward Aaron Gordon to the Los Angeles Clippers on Wednesday night.",
+        "published": "4:04 PM UTC",
         "category": "General"
       }
     ]
   },
   "sports": {
     "error": false,
-    "matches": [],
+    "matches": [
+      {
+        "home": "Brentford",
+        "away": "Newcastle",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "12:30 PM UTC",
+        "date": "Dec 19",
+        "highlighted": false
+      },
+      {
+        "home": "Leeds United",
+        "away": "Fulham",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "3:00 PM UTC",
+        "date": "Dec 19",
+        "highlighted": false
+      },
+      {
+        "home": "Man City",
+        "away": "Hull City",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "3:00 PM UTC",
+        "date": "Dec 19",
+        "highlighted": false
+      },
+      {
+        "home": "Bournemouth",
+        "away": "Coventry City",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "3:00 PM UTC",
+        "date": "Dec 19",
+        "highlighted": false
+      },
+      {
+        "home": "Liverpool",
+        "away": "Tottenham",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "5:30 PM UTC",
+        "date": "Dec 19",
+        "highlighted": false
+      }
+    ],
     "standings": [
       {
         "position": 1,
@@ -251,108 +302,108 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Manchester City Eye Bundesliga Midfielder as Rodri Cover",
-        "summary": "With Rodri's recovery from ACL surgery extending into late 2025, City's recruitment team are reportedly tracking a proven ball-playing defensive midfielder from the Bundesliga to provide depth and long-term competition in the pivot role.",
+        "headline": "Arsenal Eye Bundesliga Midfielder as Partey Replacement This January",
+        "summary": "Arsenal are reportedly weighing a move for a combative central midfielder from the Bundesliga as Thomas Partey's injury availability continues to concern the technical staff. The Gunners are said to prefer a loan deal with an option to buy to maintain financial flexibility ahead of the summer window.",
         "clubs": [
-          "Manchester City",
+          "Arsenal",
           "Bayer Leverkusen"
         ]
       },
       {
-        "headline": "Tottenham in Advanced Talks for Serie A Striker as Son Backup",
-        "summary": "Spurs are understood to be in detailed negotiations over a January move for a 24-year-old Serie A forward, with the club keen to add clinical finishing depth following an inconsistent run of results in front of goal this season.",
+        "headline": "Manchester United Open Talks Over Striker Signing as Hojlund Struggles for Form",
+        "summary": "Manchester United's sporting director is understood to be scouting alternatives to Rasmus Hojlund following a lean run of form, with a Serie A forward emerging as a realistic January target. The Old Trafford hierarchy is under pressure to deliver a goalscorer who can immediately impact the club's bid to climb the table.",
         "clubs": [
-          "Tottenham Hotspur",
-          "Atalanta"
+          "Manchester United",
+          "Napoli"
         ]
       }
     ],
     "match_preview": {
-      "home": "Arsenal",
-      "away": "Liverpool",
-      "date": "Sunday, 4:30 PM GMT",
-      "preview": "The standout fixture of the Premier League weekend pits Arsenal against Liverpool in a potential title-defining clash at the Emirates, with both sides separated by just two points at the top of the table. Arteta's side have been imperious at home, winning their last six at the Emirates without conceding, while Slot's Liverpool arrive on a nine-match unbeaten run fuelled by the electrifying form of Mohamed Salah. The tactical battle between Arsenal's high press and Liverpool's relentless transitional speed promises to be compelling, with midfield control likely to prove decisive.",
+      "home": "Liverpool",
+      "away": "Manchester City",
+      "date": "Sunday, 3:00 PM GMT",
+      "preview": "The standout fixture of the Premier League weekend pits league leaders Liverpool against a Manchester City side still searching for the consistency that defined their recent dynasty — City have been uncharacteristically leaky at the back and will face a relentless Liverpool press that has dismantled every side this season. For Arne Slot's Liverpool, a win would extend their lead at the summit and send a commanding statement to the chasing pack; for Guardiola, it is effectively a must-not-lose moment to prevent the gap from becoming psychologically unbridgeable. All eyes will be on whether City's midfield can control possession and deny Liverpool's forwards the transition opportunities that have been their most lethal weapon.",
       "key_players": [
         "Mohamed Salah",
-        "Bukayo Saka",
-        "Martin Ødegaard"
+        "Erling Haaland",
+        "Alexis Mac Allister"
       ]
     },
     "injury_news": [
       {
+        "player": "Trent Alexander-Arnold",
+        "team": "Liverpool",
+        "status": "Doubtful",
+        "return": "Being assessed ahead of the weekend; could return after the international break if ruled out Sunday"
+      },
+      {
         "player": "Rodri",
         "team": "Manchester City",
         "status": "Out",
-        "return": "Unlikely before end of 2024-25 season"
-      },
-      {
-        "player": "Diogo Jota",
-        "team": "Liverpool",
-        "status": "Doubtful",
-        "return": "Assessed ahead of Sunday; targeting return within 10 days"
+        "return": "Long-term absence; not expected to feature before late February at the earliest"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "FRM Part 1",
-      "topic": "Credit Risk",
-      "question": "A bank estimates the following for a corporate loan portfolio: Probability of Default (PD) = 2.5%, Loss Given Default (LGD) = 45%, and Exposure at Default (EAD) = $80 million. Additionally, the unexpected loss (UL) is calculated at $6.2 million. Which of the following statements is MOST accurate regarding the bank's capital allocation?",
+      "exam": "CFA Level 1",
+      "topic": "Fixed Income",
+      "question": "A bond with a 6% annual coupon, 10 years to maturity, and a par value of $1,000 is priced at $1,075. If the bond's yield to maturity (YTM) increases by 50 basis points, which of the following best describes the expected price change, and why does the magnitude differ from a parallel decrease of 50 basis points?",
       "options": {
-        "A": "The bank should hold capital equal to the expected loss of $0.9 million, as this represents the worst-case credit loss.",
-        "B": "Economic capital should be sized to cover unexpected losses of $6.2 million, while expected losses should be covered by loan loss provisions and pricing.",
-        "C": "Regulatory capital under Basel III must equal the sum of expected loss ($0.9 million) and unexpected loss ($6.2 million), totaling $7.1 million.",
-        "D": "The unexpected loss of $6.2 million represents the average loss the bank should anticipate each year and must be expensed through the income statement."
+        "A": "The price will fall by more than it would rise for a 50 bps decrease, due to positive convexity.",
+        "B": "The price will fall by less than it would rise for a 50 bps decrease, due to negative convexity.",
+        "C": "The price change will be symmetric around the current price because duration captures all price sensitivity.",
+        "D": "The price will fall by more than it would rise for a 50 bps decrease, due to negative convexity."
       },
-      "correct": "B",
-      "explanation": "In credit risk management, expected loss (EL = PD × LGD × EAD = 2.5% × 45% × $80M = $0.9M) is the anticipated average loss that should be priced into loan spreads and covered by loan loss reserves, not capital. Economic capital — and by extension, regulatory capital under Basel — is designed to absorb unexpected losses, which represent the volatility around the expected loss up to a chosen confidence level. Holding capital against EL would be double-counting. The UL of $6.2 million is the appropriate basis for capital sizing."
+      "correct": "A",
+      "explanation": "For a standard option-free bond, the price-yield relationship is convex, meaning the price increases more for a given decrease in yield than it decreases for an equal increase in yield — this is called positive convexity. Duration alone gives a linear approximation; convexity accounts for the curvature. Negative convexity (option D framing) applies to callable bonds or mortgage-backed securities, not standard bullet bonds. Therefore, a 50 bps yield increase produces a smaller absolute price decline than the price gain from a 50 bps decrease."
     },
     "finance_topic": {
-      "title": "Basis Risk in Hedging Strategies",
-      "subtitle": "Why hedges are rarely perfect and how residual risk can erode or amplify returns unexpectedly.",
+      "title": "Duration Gap and Bank Interest Rate Risk",
+      "subtitle": "How the mismatch between asset and liability durations exposes banks to devastating losses when rates shift.",
       "paragraphs": [
-        "Basis risk arises when the asset being hedged and the hedging instrument do not move in perfect lockstep, leaving a residual exposure even after the hedge is placed. Formally, basis is defined as the spot price of the hedged asset minus the futures price of the hedging instrument. Because the two prices are influenced by different supply-demand dynamics, credit qualities, geographies, or maturities, basis fluctuates over time and cannot be eliminated entirely. This imperfection means a theoretically fully hedged position can still generate profit or loss.",
-        "A classic real-world example is an airline hedging jet fuel costs using crude oil futures. Jet fuel and crude oil are highly correlated, but refining margins, seasonal demand for distillates, and logistics bottlenecks can cause their spread to widen dramatically. During periods of refinery outages or geopolitical supply shocks — such as those seen in 2022 — jet fuel crack spreads surged well above historical norms, meaning airlines that hedged with crude futures faced far larger-than-expected net fuel costs despite being 'hedged.' The hedge reduced directional exposure but introduced basis risk as a new, underappreciated source of P&L volatility.",
-        "For risk managers and portfolio managers, basis risk demands careful instrument selection, ongoing monitoring of the hedge ratio, and stress-testing scenarios where the basis moves adversely. Minimum variance hedge ratios, calculated using the correlation and volatility of both the spot and futures positions, can help optimize the hedge. However, practitioners must recognize that basis risk is not static — it can spike during market dislocations precisely when reliable hedges are most needed, making liquidity and optionality in hedge design critically important."
+        "The duration gap is a measure of a bank's net interest rate exposure, calculated as the difference between the weighted average duration of its assets and the weighted average duration of its liabilities, adjusted for leverage. A positive duration gap means a bank's assets are more rate-sensitive than its liabilities — so when interest rates rise, the economic value of equity falls, because asset prices drop faster than liability values. This concept sits at the heart of bank balance sheet management and was tragically illustrated during the 2023 U.S. regional banking crisis.",
+        "Silicon Valley Bank (SVB) became the textbook case study. The bank had accumulated a large portfolio of long-duration U.S. Treasuries and agency mortgage-backed securities funded largely by short-term, uninsured deposits — a classic positive duration gap of several years. As the Federal Reserve raised rates aggressively in 2022–2023, the market value of SVB's asset portfolio collapsed while its liability structure remained relatively stable in book value, eroding its economic net worth. When depositors — many of them tech startups with large uninsured balances — became aware of the unrealized losses, a bank run followed within 48 hours.",
+        "Risk managers and investors must monitor duration gap alongside metrics like Net Interest Margin (NIM) sensitivity, Economic Value of Equity (EVE) stress tests, and basis risk. Regulators under Basel III's Interest Rate Risk in the Banking Book (IRRBB) framework require banks to report EVE sensitivity under prescribed rate shock scenarios. For equity investors, a wide positive duration gap in a rising-rate environment signals potential book value erosion, dividend pressure, and elevated refinancing risk — all factors that compress bank price-to-book multiples."
       ],
       "key_takeaways": [
-        "Basis risk is the residual P&L volatility remaining in a hedged position due to imperfect correlation between the hedged asset and the hedging instrument.",
-        "Optimal hedge ratios should be calibrated using historical correlation and volatility data, then dynamically adjusted as market conditions evolve.",
-        "Basis risk tends to widen during market stress events, undermining hedge effectiveness exactly when protection is most needed — a key consideration in tail-risk management."
+        "Duration gap = weighted avg. asset duration − (liabilities/assets) × weighted avg. liability duration; a positive gap means rising rates hurt equity value.",
+        "SVB's failure demonstrated that unrealized losses on held-to-maturity portfolios can become very real when funding is fragile and concentrated.",
+        "Investors and risk managers should stress-test bank balance sheets using EVE analysis and monitor IRRBB disclosures, especially in volatile rate environments."
       ]
     },
     "japanese": {
-      "word": "貯金",
-      "reading": "chokin",
-      "meaning": "savings; money saved up",
+      "word": "約束",
+      "reading": "yakusoku",
+      "meaning": "promise; appointment; commitment",
       "part_of_speech": "noun",
-      "example_jp": "毎月、給料の一部を貯金しています。",
-      "example_romaji": "Maitsuki, kyuuryou no ichibu wo chokin shite imasu.",
-      "example_en": "Every month, I save part of my salary.",
-      "grammar_point": "〜ています (te-form + imasu)",
-      "grammar_explanation": "The pattern 〜ています expresses an ongoing action or habit. Here, 貯金しています means 'I am saving' as a regular practice, not just a one-time event. It's the Japanese equivalent of the English present continuous or habitual present.",
-      "memory_tip": "Think of 貯 (cho) as 'storing' — like a 'storage cho-ice' — and 金 (kin) means 'gold/money.' So 貯金 is literally 'storing your gold,' which is exactly what savings are. Picture a dragon hoarding gold coins in a vault labeled CHO-KIN."
+      "example_jp": "明日の会議に遅れないと約束します。",
+      "example_romaji": "Ashita no kaigi ni okurenai to yakusoku shimasu.",
+      "example_en": "I promise I won't be late for tomorrow's meeting.",
+      "grammar_point": "〜と約束する",
+      "grammar_explanation": "The pattern 〜と約束する means 'to promise that...' where と is a quotation particle linking the content of the promise to the verb 約束する (to promise). Think of と as the word 'that' in English — you are quoting what you are committing to.",
+      "memory_tip": "Imagine a 'yak' (a fluffy mountain ox) wearing a 'sock' and making a solemn bow — the yak-o-soku keeps its promises no matter what!"
     },
     "ai_strategy": {
-      "headline": "AI Agents Are Quietly Automating the Front Office of Finance",
-      "summary": "A new generation of autonomous AI agents — systems capable of planning, executing multi-step tasks, and using external tools without human prompting — is beginning to move from research labs into production environments at major financial institutions. Unlike chatbots that answer questions, these agents can independently pull earnings data, generate equity research drafts, run scenario analyses, and flag anomalies in trading activity, compressing workflows that once took analyst teams hours into minutes. Goldman Sachs, JPMorgan, and several quantitative hedge funds have disclosed internal deployments of agent-based systems for research automation and compliance monitoring. The implication is not mass redundancy but rather a dramatic reshaping of the analyst role toward higher-order judgment, client interaction, and model oversight.",
+      "headline": "AI Agents Are Quietly Automating Financial Analysis Workflows at Scale",
+      "summary": "A new generation of autonomous AI agents — systems that can plan, execute multi-step tasks, and use external tools without constant human prompting — is being deployed by major asset managers and investment banks to handle research synthesis, earnings call summarization, covenant monitoring, and portfolio attribution reporting. Firms like BlackRock, JPMorgan, and Bloomberg are embedding large language model (LLM)-powered agents into internal workflows, compressing tasks that once took junior analysts hours into minutes. Unlike simple chatbots, these agents can browse data sources, write and execute code, and iterate on outputs — representing a qualitative leap in automation capability. The shift is forcing finance organizations to rethink analyst headcount, skill composition, and the value-add expected at every level of the investment process.",
       "concepts": [
         {
           "term": "Agentic AI",
-          "definition": "AI systems that autonomously plan and execute sequences of actions — such as querying databases, writing code, and generating reports — to complete a goal, with minimal human intervention between steps."
+          "definition": "An AI system that autonomously breaks down a complex goal into sub-tasks, uses tools (web search, code execution, APIs), and iterates toward a result without step-by-step human instruction — in finance, this means an agent that can pull earnings data, build a DCF model, and draft an investment memo on its own."
         },
         {
           "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where an AI model fetches relevant, up-to-date documents or data (e.g., SEC filings, market data) before generating a response, reducing hallucinations and grounding outputs in factual financial information."
+          "definition": "A technique where an AI model retrieves relevant documents or data from a private database before generating a response, grounding its output in firm-specific or up-to-date information — critical for compliance, credit analysis, and proprietary research where the LLM's training data alone is insufficient."
         },
         {
-          "term": "Fine-Tuning",
-          "definition": "The process of further training a pre-built large language model on domain-specific data — such as credit agreements, analyst reports, or risk policies — so its outputs are better calibrated for specialized financial tasks."
+          "term": "Structured Output Parsing",
+          "definition": "The ability of AI models to return responses in machine-readable formats like JSON or SQL rather than free text, allowing seamless integration of AI-generated insights directly into financial systems, risk dashboards, and reporting pipelines without manual reformatting."
         }
       ],
-      "career_insight": "Finance professionals who understand how to design, prompt, audit, and govern AI agents will have a significant edge over the next five years, as firms increasingly treat AI orchestration as a core competency rather than an IT function. The most defensible career positions will combine domain expertise — credit analysis, derivatives structuring, risk modeling — with the ability to critically evaluate AI outputs and translate business problems into effective AI workflows. Investing now in literacy around LLM capabilities, limitations, and evaluation frameworks is fast becoming as essential as Excel proficiency was in the 1990s."
+      "career_insight": "Finance professionals who can design, evaluate, and govern AI agent workflows — rather than simply use AI as a search tool — will command a significant premium in the next hiring cycle. The most resilient career path combines deep domain expertise (credit judgment, portfolio construction, regulatory knowledge) with the ability to prompt-engineer, audit AI outputs for hallucinations, and translate business problems into AI-solvable specifications. Junior roles focused purely on data gathering and report formatting face the highest displacement risk, while those who become 'AI orchestrators' within investment and risk teams will see their leverage multiply dramatically."
     },
     "error": false,
-    "market_sentiment": "Global risk assets are navigating a cautious but resilient tone this week as markets digest a firmer-than-expected US services PMI print alongside renewed uncertainty over the Federal Reserve's rate path, with fed funds futures now pricing fewer than two cuts for the remainder of the year. Treasury yields have edged higher across the belly of the curve, flattening the 2s10s modestly, while the dollar index holds near three-month highs — a headwind for EM currencies and commodity exporters. Equity markets are showing bifurcation, with mega-cap tech buoyed by continued AI capex optimism offsetting softness in rate-sensitive sectors like utilities and REITs, leaving the broader tape in a grinding, low-conviction consolidation pattern ahead of next week's CPI release."
+    "market_sentiment": "Global risk assets are navigating a delicate balancing act as markets reprice the Federal Reserve's rate path following a string of resilient U.S. labor market prints that have pushed terminal rate expectations modestly higher, pressuring the long end of the Treasury curve and strengthening the dollar against EM peers. Equity markets remain range-bound with dispersion widening — mega-cap tech continues to benefit from AI capital expenditure narratives while rate-sensitive sectors like REITs and regional banks lag on renewed duration concerns. Credit spreads have held relatively tight in investment-grade but are quietly gapping wider in the lower-quality high-yield space, suggesting institutional risk appetite is becoming more selective heading into the next earnings season."
   }
 }
