@@ -1,37 +1,37 @@
 {
-  "generated_at": "5:00 PM UTC",
-  "date": "Friday, December 18, 2026",
+  "generated_at": "4:11 PM UTC",
+  "date": "Saturday, December 19, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 50,
-    "feels_like_f": 48,
-    "high_f": 53,
-    "low_f": 48,
-    "description": "Scattered Clouds",
-    "icon": "⛅",
-    "humidity": 61,
-    "wind_mph": 2,
+    "temp_f": 36,
+    "feels_like_f": 28,
+    "high_f": 39,
+    "low_f": 34,
+    "description": "Overcast Clouds",
+    "icon": "☁️",
+    "humidity": 85,
+    "wind_mph": 11,
     "forecast": [
-      {
-        "day": "Sat",
-        "icon": "☁️",
-        "high": 31,
-        "low": 31,
-        "description": "Overcast Clouds"
-      },
       {
         "day": "Sun",
         "icon": "☀️",
-        "high": 29,
-        "low": 29,
+        "high": 24,
+        "low": 24,
         "description": "Clear Sky"
       },
       {
         "day": "Mon",
         "icon": "☀️",
-        "high": 34,
-        "low": 34,
+        "high": 35,
+        "low": 35,
+        "description": "Clear Sky"
+      },
+      {
+        "day": "Tue",
+        "icon": "☀️",
+        "high": 37,
+        "low": 37,
         "description": "Clear Sky"
       }
     ]
@@ -43,9 +43,9 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 727.46,
-        "change": 8.32,
-        "change_pct": 1.16,
+        "price": 727.39,
+        "change": 8.25,
+        "change_pct": 1.15,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -54,9 +54,9 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 337.86,
-        "change": 9.13,
-        "change_pct": 2.78,
+        "price": 337.76,
+        "change": 9.03,
+        "change_pct": 2.75,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -65,9 +65,9 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 138.31,
-        "change": 0.54,
-        "change_pct": 0.39,
+        "price": 141.22,
+        "change": 3.45,
+        "change_pct": 2.5,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 391.24,
-        "change": 15.21,
-        "change_pct": 4.04,
+        "price": 393.33,
+        "change": 17.3,
+        "change_pct": 4.6,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -87,10 +87,10 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 45520.14,
-        "change": -349.16,
-        "change_pct": -0.76,
-        "up": false,
+        "price": 47219.99,
+        "change": 2030.73,
+        "change_pct": 4.49,
+        "up": true,
         "is_crypto": true,
         "error": false
       },
@@ -98,9 +98,9 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1501.37,
-        "change": 17.25,
-        "change_pct": 1.16,
+        "price": 1562.75,
+        "change": 73.15,
+        "change_pct": 4.91,
         "up": true,
         "is_crypto": true,
         "error": false
@@ -111,67 +111,75 @@
     "error": false,
     "articles": [
       {
-        "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump - CNBC",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-        "description": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
-        "published": "4:08 PM UTC",
+        "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - AP News",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/heating-costs-oil-winter-natural-gas-49d7833246b8204821e06565215f1a9f",
+        "description": "Natural gas is the most popular choice for home heating across the U.S., and the federal government expects most households will spend less to stay warm this winter. But there are some outliers in the",
+        "published": "1:21 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Chipotle moves away from nonstick grills after PFAS backlash - The Washington Post",
+        "title": "NYC Council votes to overhaul Amazon's delivery model, defying threats of price hikes - Gothamist",
+        "source": "Gothamist",
+        "url": "https://gothamist.com/news/nyc-council-votes-to-overhaul-amazons-delivery-model-defying-threats-of-price-hikes",
+        "description": "The retail giant had said the measure would add as much as $5 to each delivery and result in thousands of job cuts.",
+        "published": "12:42 PM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "Airlines bet on the rich like never before to fuel profits for years to come - CNBC",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+        "description": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+        "published": "12:00 PM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "BBC Travel's favourite stories of 2026 - BBC",
+        "source": "BBC News",
+        "url": "https://www.bbc.com/travel/article/20261217-bbc-travels-favourite-stories-of-2026",
+        "description": "From witnessing a once-in-a-lifetime event in Spain to meeting the \"wildest woman in America\", these are the eight stories we couldn't stop talking about this year.",
+        "published": "1:00 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "Pixel 11a may have just been leaked by an Australian electronics store - 9to5Google",
+        "source": "9to5google.com",
+        "url": "http://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/",
+        "description": "An Australian electronics store's phone comparison display curiously has a Pixel 11a on it, and it seems to match up with previous leaks.",
+        "published": "12:49 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "The Path: How David Fajgenbaum saved his own life from a rare disease - CNBC",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/the-path-how-david-fajgenbaum-saved-his-own-life-from-castleman.html",
+        "description": "David Fajgenbaum joins Becky Quick on The Path to discuss how he found a treatment for his rare disease, and how AI is finding new uses for existing drugs.",
+        "published": "11:00 AM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "D.C. sues to stop special meeting intended to rush Trump projects - The Washington Post",
         "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/health/2026/12/17/chipotle-moves-away-nonstick-grills-after-pfas-backlash/",
-        "description": "Chipotle customers protested after the company said it planned to use nonstick cooking surfaces.",
-        "published": "4:03 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review - CNBC",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-        "description": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-        "published": "3:37 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "iOS 27.3 adds new Apple Photos feature that’s an instant favorite - 9to5Mac",
-        "source": "9to5Mac",
-        "url": "https://9to5mac.com/2026/12/17/ios-27-3-adds-new-apple-photos-feature-thats-an-instant-favorite/",
-        "description": "iOS 27.3 launched this week with many new features, including a powerful Apple Photos upgrade that's become an instant favorite for me.",
-        "published": "3:21 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "‘Witcher IV’ Makers Say They’re in Awe of ‘GTA VI’ - Bloomberg",
-        "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi",
-        "description": "Top directors discuss their plans for the open-world fantasy game, how they plan to innovate from The Witcher III and GTA inspirations",
-        "published": "2:51 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "Review | The best video games of 2026 - The Washington Post",
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/entertainment/video-games/2026/12/17/best-video-games-2026/",
-        "description": "The strength of gaming this year went far beyond “Grand Theft Auto VI.”",
-        "published": "2:34 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates - CNBC",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-        "description": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
-        "published": "4:39 PM UTC",
+        "url": "https://www.washingtonpost.com/politics/2026/12/17/dc-sues-stop-special-meeting-intended-rush-trump-projects/",
+        "description": "The District is aiming to thwart a last-minute push to expedite Trump’s construction projects in Washington before Democrats gain new power to block them.",
+        "published": "2:02 PM UTC",
         "category": "General"
       },
       {
-        "title": "Denver Nuggets trade Aaron Gordon to Los Angeles Clippers in package deal - CBS News",
-        "source": "CBS News",
-        "url": "https://www.cbsnews.com/colorado/news/denver-nuggets-trade-aaron-gordon-los-angeles-clippers-package-deal/",
-        "description": "The Denver Nuggets traded longtime forward Aaron Gordon to the Los Angeles Clippers on Wednesday night.",
-        "published": "4:04 PM UTC",
+        "title": "Every record Brock Purdy, Christian McCaffrey, 49ers set in demolition of Chargers - NFL.com",
+        "source": "NFL News",
+        "url": "https://www.nfl.com/news/brock-purdy-christian-mccaffrey-49ers-records-chargers",
+        "description": "The Niners shellacked the Chargers, 31-21, on Thursday night, in a game that wasn’t even as close as the 10-point final margin for much of the contest.",
+        "published": "1:17 PM UTC",
+        "category": "General"
+      },
+      {
+        "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says - AP News",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68",
+        "description": "A powerful offshore quake with a magnitude of 7.2 has struck near Japan’s northern main island of Hokkaido, according to the Japan Meteorological Agency. The quake hit Friday night off Hokkaido's east",
+        "published": "1:11 PM UTC",
         "category": "General"
       }
     ]
@@ -182,9 +190,9 @@
       {
         "home": "Brentford",
         "away": "Newcastle",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 1,
+        "away_score": 4,
+        "status": "FINISHED",
         "time": "12:30 PM UTC",
         "date": "Dec 19",
         "highlighted": false
@@ -192,9 +200,9 @@
       {
         "home": "Leeds United",
         "away": "Fulham",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 0,
+        "away_score": 0,
+        "status": "IN_PLAY",
         "time": "3:00 PM UTC",
         "date": "Dec 19",
         "highlighted": false
@@ -202,9 +210,9 @@
       {
         "home": "Man City",
         "away": "Hull City",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 1,
+        "away_score": 0,
+        "status": "IN_PLAY",
         "time": "3:00 PM UTC",
         "date": "Dec 19",
         "highlighted": false
@@ -212,9 +220,9 @@
       {
         "home": "Bournemouth",
         "away": "Coventry City",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 1,
+        "away_score": 0,
+        "status": "IN_PLAY",
         "time": "3:00 PM UTC",
         "date": "Dec 19",
         "highlighted": false
@@ -227,6 +235,46 @@
         "status": "TIMED",
         "time": "5:30 PM UTC",
         "date": "Dec 19",
+        "highlighted": false
+      },
+      {
+        "home": "Brighton Hove",
+        "away": "Ipswich Town",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "2:00 PM UTC",
+        "date": "Dec 20",
+        "highlighted": false
+      },
+      {
+        "home": "Nottingham",
+        "away": "Everton",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "2:00 PM UTC",
+        "date": "Dec 20",
+        "highlighted": false
+      },
+      {
+        "home": "Sunderland",
+        "away": "Crystal Palace",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "2:00 PM UTC",
+        "date": "Dec 20",
+        "highlighted": false
+      },
+      {
+        "home": "Arsenal",
+        "away": "Man United",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "4:30 PM UTC",
+        "date": "Dec 20",
         "highlighted": false
       }
     ],
@@ -245,12 +293,12 @@
       {
         "position": 2,
         "team": "Man City",
-        "played": 15,
-        "won": 8,
+        "played": 16,
+        "won": 9,
         "drawn": 4,
         "lost": 3,
-        "gd": 10,
-        "points": 28,
+        "gd": 11,
+        "points": 31,
         "highlighted": false
       },
       {
@@ -278,23 +326,23 @@
       {
         "position": 5,
         "team": "Brentford",
-        "played": 15,
+        "played": 16,
         "won": 6,
         "drawn": 7,
-        "lost": 2,
-        "gd": 15,
+        "lost": 3,
+        "gd": 12,
         "points": 25,
         "highlighted": false
       },
       {
         "position": 6,
-        "team": "Hull City",
-        "played": 15,
+        "team": "Leeds United",
+        "played": 16,
         "won": 6,
-        "drawn": 6,
+        "drawn": 7,
         "lost": 3,
         "gd": 7,
-        "points": 24,
+        "points": 25,
         "highlighted": false
       }
     ]
@@ -302,45 +350,45 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Arsenal Eye Bundesliga Midfielder as Partey Replacement This January",
-        "summary": "Arsenal are reportedly weighing a move for a combative central midfielder from the Bundesliga as Thomas Partey's injury availability continues to concern the technical staff. The Gunners are said to prefer a loan deal with an option to buy to maintain financial flexibility ahead of the summer window.",
+        "headline": "Arsenal Weighing £70m Move for Bundesliga Midfielder as Partey Replacement",
+        "summary": "Arsenal's recruitment team has identified a dynamic box-to-box midfielder from the Bundesliga as a long-term replacement for the injury-prone Thomas Partey, with initial contacts reportedly made with the player's representatives ahead of the summer window.",
         "clubs": [
           "Arsenal",
           "Bayer Leverkusen"
         ]
       },
       {
-        "headline": "Manchester United Open Talks Over Striker Signing as Hojlund Struggles for Form",
-        "summary": "Manchester United's sporting director is understood to be scouting alternatives to Rasmus Hojlund following a lean run of form, with a Serie A forward emerging as a realistic January target. The Old Trafford hierarchy is under pressure to deliver a goalscorer who can immediately impact the club's bid to climb the table.",
+        "headline": "Manchester United Open to Selling Midfielder as Amorim Restructures Squad",
+        "summary": "New United boss Ruben Amorim is understood to have made clear to the club's hierarchy that at least two midfielders are surplus to requirements under his 3-4-3 system, with a Championship and a Serie A club already registering interest.",
         "clubs": [
           "Manchester United",
-          "Napoli"
+          "Juventus"
         ]
       }
     ],
     "match_preview": {
       "home": "Liverpool",
       "away": "Manchester City",
-      "date": "Sunday, 3:00 PM GMT",
-      "preview": "The standout fixture of the Premier League weekend pits league leaders Liverpool against a Manchester City side still searching for the consistency that defined their recent dynasty — City have been uncharacteristically leaky at the back and will face a relentless Liverpool press that has dismantled every side this season. For Arne Slot's Liverpool, a win would extend their lead at the summit and send a commanding statement to the chasing pack; for Guardiola, it is effectively a must-not-lose moment to prevent the gap from becoming psychologically unbridgeable. All eyes will be on whether City's midfield can control possession and deny Liverpool's forwards the transition opportunities that have been their most lethal weapon.",
+      "date": "Sunday, 4:30 PM GMT",
+      "preview": "The standout fixture of the Premier League weekend pits league leaders Liverpool against a Manchester City side still searching for the defensive consistency that defined their recent dynasty. Liverpool arrive on the back of five straight league wins and will look to exploit City's vulnerability from set pieces, a weakness that has cost Pep Guardiola's men crucial points this season. For City, this represents a must-not-lose moment in their top-four battle, and the return of Rodri from injury could prove pivotal in controlling the tempo against an energetic Liverpool press.",
       "key_players": [
         "Mohamed Salah",
         "Erling Haaland",
-        "Alexis Mac Allister"
+        "Virgil van Dijk"
       ]
     },
     "injury_news": [
       {
-        "player": "Trent Alexander-Arnold",
-        "team": "Liverpool",
-        "status": "Doubtful",
-        "return": "Being assessed ahead of the weekend; could return after the international break if ruled out Sunday"
-      },
-      {
         "player": "Rodri",
         "team": "Manchester City",
-        "status": "Out",
-        "return": "Long-term absence; not expected to feature before late February at the earliest"
+        "status": "Recovering",
+        "return": "Available for selection this weekend"
+      },
+      {
+        "player": "Alisson Becker",
+        "team": "Liverpool",
+        "status": "Doubtful",
+        "return": "Late fitness test Saturday; expected back within 1-2 weeks if ruled out"
       }
     ]
   },
@@ -348,62 +396,62 @@
     "cfa_frm": {
       "exam": "CFA Level 1",
       "topic": "Fixed Income",
-      "question": "A bond with a 6% annual coupon, 10 years to maturity, and a par value of $1,000 is priced at $1,075. If the bond's yield to maturity (YTM) increases by 50 basis points, which of the following best describes the expected price change, and why does the magnitude differ from a parallel decrease of 50 basis points?",
+      "question": "A bond with a 6% annual coupon, 10 years to maturity, and a par value of $1,000 is priced to yield 8%. If the yield immediately falls to 7%, which of the following best explains why the bond's price increase will be LESS than the price decrease that would occur if the yield rose to 9%?",
       "options": {
-        "A": "The price will fall by more than it would rise for a 50 bps decrease, due to positive convexity.",
-        "B": "The price will fall by less than it would rise for a 50 bps decrease, due to negative convexity.",
-        "C": "The price change will be symmetric around the current price because duration captures all price sensitivity.",
-        "D": "The price will fall by more than it would rise for a 50 bps decrease, due to negative convexity."
+        "A": "Negative convexity causes prices to fall faster than they rise for investment-grade bonds.",
+        "B": "Positive convexity means price increases from yield decreases are larger than price decreases from equivalent yield increases.",
+        "C": "Duration underestimates price increases and overestimates price decreases for bonds with positive convexity.",
+        "D": "The bond's modified duration decreases as yields fall, dampening the price appreciation relative to the price decline when yields rise."
       },
-      "correct": "A",
-      "explanation": "For a standard option-free bond, the price-yield relationship is convex, meaning the price increases more for a given decrease in yield than it decreases for an equal increase in yield — this is called positive convexity. Duration alone gives a linear approximation; convexity accounts for the curvature. Negative convexity (option D framing) applies to callable bonds or mortgage-backed securities, not standard bullet bonds. Therefore, a 50 bps yield increase produces a smaller absolute price decline than the price gain from a 50 bps decrease."
+      "correct": "C",
+      "explanation": "For a standard option-free bond, convexity is positive, meaning the price-yield relationship is curved (convex) rather than linear. Duration alone (a linear approximation) underestimates the actual price increase when yields fall and overestimates the price decrease when yields rise. Therefore, the actual price gain from a 1% yield decline is greater — not less — than the price loss from a 1% yield increase. Option C correctly states this relationship, making the premise of the question (that the price increase is less) the scenario that contradicts positive convexity, testing whether candidates understand the asymmetric nature of the price-yield curve."
     },
     "finance_topic": {
-      "title": "Duration Gap and Bank Interest Rate Risk",
-      "subtitle": "How the mismatch between asset and liability durations exposes banks to devastating losses when rates shift.",
+      "title": "Duration Gap and Bank Balance Sheet Risk",
+      "subtitle": "How mismatches between asset and liability durations expose banks to interest rate risk and shape modern ALM strategy.",
       "paragraphs": [
-        "The duration gap is a measure of a bank's net interest rate exposure, calculated as the difference between the weighted average duration of its assets and the weighted average duration of its liabilities, adjusted for leverage. A positive duration gap means a bank's assets are more rate-sensitive than its liabilities — so when interest rates rise, the economic value of equity falls, because asset prices drop faster than liability values. This concept sits at the heart of bank balance sheet management and was tragically illustrated during the 2023 U.S. regional banking crisis.",
-        "Silicon Valley Bank (SVB) became the textbook case study. The bank had accumulated a large portfolio of long-duration U.S. Treasuries and agency mortgage-backed securities funded largely by short-term, uninsured deposits — a classic positive duration gap of several years. As the Federal Reserve raised rates aggressively in 2022–2023, the market value of SVB's asset portfolio collapsed while its liability structure remained relatively stable in book value, eroding its economic net worth. When depositors — many of them tech startups with large uninsured balances — became aware of the unrealized losses, a bank run followed within 48 hours.",
-        "Risk managers and investors must monitor duration gap alongside metrics like Net Interest Margin (NIM) sensitivity, Economic Value of Equity (EVE) stress tests, and basis risk. Regulators under Basel III's Interest Rate Risk in the Banking Book (IRRBB) framework require banks to report EVE sensitivity under prescribed rate shock scenarios. For equity investors, a wide positive duration gap in a rising-rate environment signals potential book value erosion, dividend pressure, and elevated refinancing risk — all factors that compress bank price-to-book multiples."
+        "Duration gap measures the difference between the weighted-average duration of a bank's assets and the weighted-average duration of its liabilities, adjusted for leverage. When assets have longer durations than liabilities — a positive duration gap — a bank's economic net worth is sensitive to rising interest rates. If rates increase, the present value of assets falls more sharply than the present value of liabilities, eroding the equity cushion. This concept sits at the core of Asset-Liability Management (ALM), the discipline banks use to control interest rate exposure across their entire balance sheet.",
+        "The 2023 collapse of Silicon Valley Bank became a textbook illustration of duration gap risk. SVB had accumulated a large portfolio of long-duration Treasuries and agency mortgage-backed securities funded by short-term, rate-sensitive deposits. As the Federal Reserve raised rates aggressively from near-zero to above 5%, the market value of SVB's assets cratered while deposit outflows forced asset sales at a loss. The bank's duration gap — estimated at over 5 years — meant it was acutely vulnerable to exactly the rate environment that materialized. Regulators and analysts now cite SVB as the defining modern case study in ALM failure.",
+        "For risk managers and investors, duration gap analysis is essential when evaluating banks, insurance companies, and pension funds. A large positive duration gap signals vulnerability to rate hikes, while a negative gap signals vulnerability to rate cuts. Prudent ALM involves using interest rate swaps, futures, and careful liability structuring to bring the duration gap close to zero, or to deliberately position it based on a rate outlook. Investors analyzing financial sector equities should routinely examine disclosed duration gap metrics in earnings filings and stress-test results, as they are leading indicators of earnings volatility and capital adequacy under rate shocks."
       ],
       "key_takeaways": [
-        "Duration gap = weighted avg. asset duration − (liabilities/assets) × weighted avg. liability duration; a positive gap means rising rates hurt equity value.",
-        "SVB's failure demonstrated that unrealized losses on held-to-maturity portfolios can become very real when funding is fragile and concentrated.",
-        "Investors and risk managers should stress-test bank balance sheets using EVE analysis and monitor IRRBB disclosures, especially in volatile rate environments."
+        "Duration gap = asset duration minus leverage-adjusted liability duration; positive gaps create rate-hike vulnerability.",
+        "SVB's 2023 failure demonstrated how a large duration mismatch, combined with concentrated and flighty depositors, can produce a rapid solvency crisis.",
+        "Banks manage duration gap using interest rate derivatives (swaps, caps, floors) and by actively matching asset and liability maturities through ALM committees."
       ]
     },
     "japanese": {
-      "word": "約束",
-      "reading": "yakusoku",
-      "meaning": "promise; appointment; commitment",
+      "word": "貯金",
+      "reading": "chokin",
+      "meaning": "savings; money saved in a bank",
       "part_of_speech": "noun",
-      "example_jp": "明日の会議に遅れないと約束します。",
-      "example_romaji": "Ashita no kaigi ni okurenai to yakusoku shimasu.",
-      "example_en": "I promise I won't be late for tomorrow's meeting.",
-      "grammar_point": "〜と約束する",
-      "grammar_explanation": "The pattern 〜と約束する means 'to promise that...' where と is a quotation particle linking the content of the promise to the verb 約束する (to promise). Think of と as the word 'that' in English — you are quoting what you are committing to.",
-      "memory_tip": "Imagine a 'yak' (a fluffy mountain ox) wearing a 'sock' and making a solemn bow — the yak-o-soku keeps its promises no matter what!"
+      "example_jp": "毎月、給料の一部を貯金しています。",
+      "example_romaji": "Maitsuki, kyuuryou no ichibu wo chokin shite imasu.",
+      "example_en": "Every month, I save part of my salary.",
+      "grammar_point": "〜しています (ongoing habitual action)",
+      "grammar_explanation": "The pattern 〜しています is used to express an action that is habitually or regularly done, not just happening right now. Here, 貯金しています means 'I regularly save money' rather than 'I am saving money at this exact moment.'",
+      "memory_tip": "Think of 'chokin' as 'choking' your spending — you squeeze your wallet tight and stash the coins away as savings."
     },
     "ai_strategy": {
-      "headline": "AI Agents Are Quietly Automating Financial Analysis Workflows at Scale",
-      "summary": "A new generation of autonomous AI agents — systems that can plan, execute multi-step tasks, and use external tools without constant human prompting — is being deployed by major asset managers and investment banks to handle research synthesis, earnings call summarization, covenant monitoring, and portfolio attribution reporting. Firms like BlackRock, JPMorgan, and Bloomberg are embedding large language model (LLM)-powered agents into internal workflows, compressing tasks that once took junior analysts hours into minutes. Unlike simple chatbots, these agents can browse data sources, write and execute code, and iterate on outputs — representing a qualitative leap in automation capability. The shift is forcing finance organizations to rethink analyst headcount, skill composition, and the value-add expected at every level of the investment process.",
+      "headline": "AI-Powered Credit Underwriting Is Quietly Reshaping Lending Risk Models",
+      "summary": "Major banks and fintech lenders are deploying large language models and gradient-boosting algorithms to underwrite credit in real time, incorporating thousands of non-traditional signals — from cash-flow patterns to supply-chain data — that FICO-based models ignore. JPMorgan, Goldman Sachs, and a wave of fintech challengers have reported meaningfully lower default rates on AI-underwritten portfolios compared to legacy scorecards, particularly in SME lending. Regulators in the US and EU are racing to build explainability frameworks, concerned that opaque AI decisions may violate fair lending statutes. For finance professionals, the shift means credit risk is increasingly a data engineering and model governance problem as much as a financial analysis problem.",
       "concepts": [
         {
-          "term": "Agentic AI",
-          "definition": "An AI system that autonomously breaks down a complex goal into sub-tasks, uses tools (web search, code execution, APIs), and iterates toward a result without step-by-step human instruction — in finance, this means an agent that can pull earnings data, build a DCF model, and draft an investment memo on its own."
+          "term": "Gradient Boosting (XGBoost/LightGBM)",
+          "definition": "An ensemble machine learning technique that builds many sequential decision trees, each correcting the errors of the last — widely used in credit scoring because it handles mixed data types, missing values, and non-linear relationships better than traditional logistic regression."
         },
         {
-          "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where an AI model retrieves relevant documents or data from a private database before generating a response, grounding its output in firm-specific or up-to-date information — critical for compliance, credit analysis, and proprietary research where the LLM's training data alone is insufficient."
+          "term": "Explainability (SHAP Values)",
+          "definition": "SHAP (SHapley Additive exPlanations) values quantify how much each input variable contributed to a specific model prediction, allowing risk teams and regulators to audit why an AI system denied a loan — critical for fair lending compliance."
         },
         {
-          "term": "Structured Output Parsing",
-          "definition": "The ability of AI models to return responses in machine-readable formats like JSON or SQL rather than free text, allowing seamless integration of AI-generated insights directly into financial systems, risk dashboards, and reporting pipelines without manual reformatting."
+          "term": "Alternative Data",
+          "definition": "Non-traditional data sources — such as bank transaction history, rental payment records, e-commerce behavior, or satellite imagery — used to supplement or replace conventional credit bureau data, particularly valuable for underwriting thin-file or unbanked borrowers."
         }
       ],
-      "career_insight": "Finance professionals who can design, evaluate, and govern AI agent workflows — rather than simply use AI as a search tool — will command a significant premium in the next hiring cycle. The most resilient career path combines deep domain expertise (credit judgment, portfolio construction, regulatory knowledge) with the ability to prompt-engineer, audit AI outputs for hallucinations, and translate business problems into AI-solvable specifications. Junior roles focused purely on data gathering and report formatting face the highest displacement risk, while those who become 'AI orchestrators' within investment and risk teams will see their leverage multiply dramatically."
+      "career_insight": "Credit analysts and risk managers who understand how to validate, audit, and govern AI models will command a premium in the job market over the next decade. The most valuable skill combination is not pure data science but rather the hybrid ability to interrogate model outputs with financial intuition — asking whether a model's risk signals make economic sense, not just statistical sense. Professionals pursuing FRM or CFA credentials should supplement with courses in Python, ML fundamentals, and model risk management (SR 11-7 guidance in the US) to stay relevant."
     },
     "error": false,
-    "market_sentiment": "Global risk assets are navigating a delicate balancing act as markets reprice the Federal Reserve's rate path following a string of resilient U.S. labor market prints that have pushed terminal rate expectations modestly higher, pressuring the long end of the Treasury curve and strengthening the dollar against EM peers. Equity markets remain range-bound with dispersion widening — mega-cap tech continues to benefit from AI capital expenditure narratives while rate-sensitive sectors like REITs and regional banks lag on renewed duration concerns. Credit spreads have held relatively tight in investment-grade but are quietly gapping wider in the lower-quality high-yield space, suggesting institutional risk appetite is becoming more selective heading into the next earnings season."
+    "market_sentiment": "Global risk appetite remains cautiously constructive this week as markets digest a firmer-than-expected US labor market print alongside renewed disinflation signals in core goods prices, leaving Fed rate-cut timing as the dominant macro debate heading into the next FOMC. The dollar has softened modestly, providing a tailwind to EM equities and commodities, while front-end Treasury yields remain rangebound as traders price roughly two cuts by year-end — a view that feels increasingly consensus and therefore fragile. Credit spreads in investment-grade are historically tight, suggesting either remarkable confidence in the soft-landing narrative or complacency that a negative data surprise could quickly reprice."
   }
 }
