@@ -1,38 +1,38 @@
 {
-  "generated_at": "4:27 PM UTC",
-  "date": "Sunday, December 20, 2026",
+  "generated_at": "8:31 PM UTC",
+  "date": "Monday, December 21, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 44,
-    "feels_like_f": 39,
-    "high_f": 46,
-    "low_f": 41,
+    "temp_f": 62,
+    "feels_like_f": 60,
+    "high_f": 64,
+    "low_f": 61,
     "description": "Few Clouds",
     "icon": "🌤️",
-    "humidity": 56,
-    "wind_mph": 8,
+    "humidity": 34,
+    "wind_mph": 5,
     "forecast": [
-      {
-        "day": "Mon",
-        "icon": "☀️",
-        "high": 35,
-        "low": 35,
-        "description": "Clear Sky"
-      },
       {
         "day": "Tue",
         "icon": "☀️",
-        "high": 36,
-        "low": 36,
+        "high": 33,
+        "low": 33,
         "description": "Clear Sky"
       },
       {
         "day": "Wed",
-        "icon": "☁️",
-        "high": 54,
-        "low": 54,
-        "description": "Overcast Clouds"
+        "icon": "🌧️",
+        "high": 51,
+        "low": 51,
+        "description": "Moderate Rain"
+      },
+      {
+        "day": "Thu",
+        "icon": "🌧️",
+        "high": 63,
+        "low": 63,
+        "description": "Light Rain"
       }
     ]
   },
@@ -43,9 +43,9 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 727.39,
-        "change": 8.25,
-        "change_pct": 1.15,
+        "price": 731.1,
+        "change": 3.71,
+        "change_pct": 0.51,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -54,9 +54,9 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 337.76,
-        "change": 9.03,
-        "change_pct": 2.75,
+        "price": 341.62,
+        "change": 3.86,
+        "change_pct": 1.14,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -65,10 +65,10 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 141.22,
-        "change": 3.45,
-        "change_pct": 2.5,
-        "up": true,
+        "price": 141.21,
+        "change": -0.01,
+        "change_pct": -0.01,
+        "up": false,
         "is_crypto": false,
         "error": false
       },
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 393.33,
-        "change": 17.3,
-        "change_pct": 4.6,
+        "price": 394.65,
+        "change": 1.32,
+        "change_pct": 0.34,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -87,9 +87,9 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 46519.51,
-        "change": -696.39,
-        "change_pct": -1.47,
+        "price": 44628.35,
+        "change": -2113.87,
+        "change_pct": -4.52,
         "up": false,
         "is_crypto": true,
         "error": false
@@ -98,9 +98,9 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1538.86,
-        "change": -24.14,
-        "change_pct": -1.54,
+        "price": 1464.97,
+        "change": -84.09,
+        "change_pct": -5.43,
         "up": false,
         "is_crypto": true,
         "error": false
@@ -111,75 +111,67 @@
     "error": false,
     "articles": [
       {
-        "title": "After years of booming business, America’s breweries are tapped out - The Washington Post",
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/nation/2026/12/19/after-years-booming-business-americas-breweries-are-tapped-out/",
-        "description": "ConfluxCity Brewing Company is one of hundreds of breweries closing as Americans drink less alcohol and enthusiasm for craft beer fades.",
-        "published": "2:15 PM UTC",
+        "title": "Exclusive | The half-mile of hell plaguing SoCal’s $1.3B ultra-luxe new airport: ‘Shocked to see it’ - New York Post",
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/20/us-news/filthy-la-homeless-rvs-line-metrolink-walk-to-new-1-3b-burbank-airport-terminal/",
+        "description": "For some fliers the surprising squalor is one of the first things they see after walking through the new luxurious air terminal.",
+        "published": "7:00 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Got an adult child on your forever payroll? Time for layoffs - USA Today",
+        "title": "The trillion-dollar gamble on America’s economic future is looking more uncertain - The Washington Post",
         "source": "Google News",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd01TSWxsdks1ZUVmVUM1U2NtamRodW5rNk8yTDJjYnFhc21Pd01TZDN1NXZiamMyc2hZMFNSOTl2MmZHWUM2RnRkdU1Sa1p2c0Mybzd1TXpSRndZVUYxSHlWZ1IwMnlJc3Vzb2NnZTRPNmVBQ1FrRW1MNHRPTXgxMzFtUGFuUndfZ2NDRl9qcjgwTERHaHkxRmd5MFRkLURUcUJ2bmNnSm1rMXlORGRleWMzZ1N4SVM0TDAyVw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHkwMVd0SlJpZlNJNmZma0xKdG53S0duaFJmbldJcXFfVWxZSWlHVGdWVElqQ09tOXR6UVl5WFdhUnN6QXBBWUlENzJwNXdRTW5Gb3M3eE5Gc3I4VHhTMWJJZ1d1YVZUa19Ja2Y1QVdmYThtWmFsVlNtMHhyT19CMS1qTURNaEdoN2t0S0xWMDN0ZVQwcTJPZGU5YXNSd1pfaTdRdThMZEw5bW9M?oc=5",
         "description": "",
-        "published": "12:32 PM UTC",
+        "published": "6:00 PM UTC",
         "category": "Business"
       },
       {
-        "title": "All kids want for Christmas … is a dumpling-shaped squishy - NPR",
-        "source": "NPR",
-        "url": "https://www.npr.org/2026/12/19/nx-s1-6078679/2026-toys-squishy-slime",
-        "description": "Experts say grown-ups and kids alike are turning to tactile, low-stakes silliness this holiday season.",
-        "published": "11:00 AM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand - Fox News",
+        "title": "Costco's prepared foods ranked best to worst — and dead last is an oily comfort-food flop - Fox News",
         "source": "Fox News",
-        "url": "https://www.foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand",
-        "description": "Avi Davidson can feel his wife's hand through a Star Wars-inspired bionic arm in a University of Utah trial, sensing pressure while holding a strawberry.",
-        "published": "12:05 PM UTC",
+        "url": "https://www.foxnews.com/food-drink/costco-prepared-foods-ranked-best-worst-dead-last-oily-comfort-food-flop",
+        "description": "Kirkland Signature Rotisserie Chicken earns a near-perfect 9.5 score from two chefs in a Food & Wine taste test that ranked 11 Costco prepared foods. In dead last was an oily comfort food.",
+        "published": "5:34 PM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price - IGN",
+        "source": "IGN",
+        "url": "https://www.ign.com/articles/you-might-see-the-ps6-and-xbox-helix-in-2027-but-youll-absolutely-hate-the-price",
+        "description": "There's a good chance the PS6 and Xbox Helix are officially revealed in 2027. There's an even bigger chance that you'll absolutely hate their price tags.",
+        "published": "6:00 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
+        "title": "Former Nintendo designer worries that Nintendo could lean in too heavily to freedom and open world design - My Nintendo News",
+        "source": "My Nintendo News",
+        "url": "https://mynintendonews.com/2026/12/20/former-nintendo-designer-worries-that-nintendo-could-lean-in-too-heavily-to-freedom-and-open-world-design/",
+        "description": "Nintendo has been hitting home runs out of the park for years and in recent times the Kyoto-based company has been experimenting with open world design to much success. Former Nintendo Designer…",
+        "published": "5:42 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "Man says he gave his struggling sister gas and grocery money, and his girlfriend called her another bill, then gave him the silent treatment - Yahoo",
+        "source": "The Mary Sue",
+        "url": "https://www.themarysue.com/man-says-he-gave-his-struggling-sister-gas-and-grocery-money-and-his-girlfriend-called-her-another-bill-then-gave-him-the-silent-treatment/",
+        "description": "Reddit user ThrowRAForAllTime posted on the Am I Overreacting subreddit after an argument with his girlfriend about finances. Specifically, the user helped h...",
+        "published": "4:00 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "'RHOBH' star Bozoma Saint John hospitalized with 'severe' injuries after 'devastating' fall at hotel - Page Six",
+        "source": "Page Six",
+        "url": "https://pagesix.com/2026/12/20/celebrity-news/rhobh-star-bozoma-saint-john-hospitalized-with-severe-injuries-after-falling-from-hotel-balcony/",
+        "description": "“Every doctor and nurse” in the Miami hospital’s intensive care unit told her it was a “miracle” she survived.",
+        "published": "6:44 PM UTC",
+        "category": "General"
+      },
+      {
+        "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House - CNBC",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-        "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-        "published": "9:46 AM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2 - Nintendo Life",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
-        "description": "Try campaign, multiplayer and DMZ",
-        "published": "2:55 AM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "19 migrants dead after boat sinks off Italian island: \"Small children lying lifeless on the beach\" - CBS News",
-        "source": "CBS News",
-        "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
-        "description": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
-        "published": "1:58 PM UTC",
-        "category": "General"
-      },
-      {
-        "title": "BYU, Bear Bachmeier take down defending champion Indiana in CFP opener - USA Today",
-        "source": "USA Today",
-        "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/18/byu-indiana-cfp-bear-bachmeier/93303095007/",
-        "description": "There will be a new national champion in college football after Brigham Young defeated Indiana in the first round of the CFP",
-        "published": "1:18 PM UTC",
-        "category": "General"
-      },
-      {
-        "title": "Retailers fear shopping disruption as France braces for pre-Christmas protests - CNN",
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/19/europe/france-protests-holiday-intl",
-        "description": "France is preparing for another round of nationwide protests on Saturday, with thousands of police set to be deployed as the government warns of potential travel disruption ahead of the busy Christmas",
-        "published": "1:08 PM UTC",
+        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+        "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+        "published": "5:39 PM UTC",
         "category": "General"
       }
     ]
@@ -188,61 +180,11 @@
     "error": false,
     "matches": [
       {
-        "home": "Brentford",
-        "away": "Newcastle",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
-        "time": "12:30 PM UTC",
-        "date": "Dec 19",
-        "highlighted": false
-      },
-      {
-        "home": "Leeds United",
-        "away": "Fulham",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
-        "time": "3:00 PM UTC",
-        "date": "Dec 19",
-        "highlighted": false
-      },
-      {
-        "home": "Man City",
-        "away": "Hull City",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
-        "time": "3:00 PM UTC",
-        "date": "Dec 19",
-        "highlighted": false
-      },
-      {
-        "home": "Bournemouth",
-        "away": "Coventry City",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
-        "time": "3:00 PM UTC",
-        "date": "Dec 19",
-        "highlighted": false
-      },
-      {
-        "home": "Liverpool",
-        "away": "Tottenham",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
-        "time": "5:30 PM UTC",
-        "date": "Dec 19",
-        "highlighted": false
-      },
-      {
         "home": "Brighton Hove",
         "away": "Ipswich Town",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 4,
+        "away_score": 0,
+        "status": "FINISHED",
         "time": "2:00 PM UTC",
         "date": "Dec 20",
         "highlighted": false
@@ -250,9 +192,9 @@
       {
         "home": "Nottingham",
         "away": "Everton",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 2,
+        "away_score": 1,
+        "status": "FINISHED",
         "time": "2:00 PM UTC",
         "date": "Dec 20",
         "highlighted": false
@@ -260,9 +202,9 @@
       {
         "home": "Sunderland",
         "away": "Crystal Palace",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 2,
+        "away_score": 2,
+        "status": "FINISHED",
         "time": "2:00 PM UTC",
         "date": "Dec 20",
         "highlighted": false
@@ -270,9 +212,9 @@
       {
         "home": "Arsenal",
         "away": "Man United",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 3,
+        "away_score": 2,
+        "status": "FINISHED",
         "time": "4:30 PM UTC",
         "date": "Dec 20",
         "highlighted": false
@@ -292,12 +234,12 @@
       {
         "position": 1,
         "team": "Arsenal",
-        "played": 15,
-        "won": 10,
+        "played": 16,
+        "won": 11,
         "drawn": 4,
         "lost": 1,
-        "gd": 13,
-        "points": 34,
+        "gd": 14,
+        "points": 37,
         "highlighted": false
       },
       {
@@ -360,45 +302,45 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Manchester United Target Sporting CP Midfielder in January Window",
-        "summary": "Manchester United are reportedly weighing a January move for Sporting CP's highly-rated central midfielder as Erik ten Hag seeks more dynamism and press-resistance in the engine room. Sporting value the player at around £55m, and United face competition from Atletico Madrid.",
+        "headline": "Arsenal Revive Interest in Sporting CP Midfielder Viktor Gyökeres",
+        "summary": "Arsenal are reportedly preparing a second approach for the prolific Swedish striker after failing to agree terms in the summer window, with Sporting's €100m release clause understood to be a sticking point in negotiations. Mikel Arteta is believed to view Gyökeres as the proven clinical finisher needed to close the gap on Manchester City in the title race.",
         "clubs": [
-          "Manchester United",
+          "Arsenal",
           "Sporting CP"
         ]
       },
       {
-        "headline": "Chelsea Hold Talks Over Permanent Deal for Striker on Loan",
-        "summary": "Chelsea are understood to have opened preliminary discussions about converting an existing loan arrangement into a permanent transfer ahead of the summer window, with the striker's strong form over recent weeks strengthening the club's negotiating resolve. The fee is expected to be in the region of £40m with performance add-ons.",
+        "headline": "Manchester United Target Nice Defender Jean-Clair Todibo as Centre-Back Search Continues",
+        "summary": "Manchester United's new football leadership structure is accelerating a move for Jean-Clair Todibo as the club looks to address defensive fragility that has contributed to their inconsistent Premier League campaign. Nice are believed to be open to a January sale in the region of £55m, though competition from West Ham remains active.",
         "clubs": [
-          "Chelsea",
-          "Napoli"
+          "Manchester United",
+          "Nice"
         ]
       }
     ],
     "match_preview": {
-      "home": "Arsenal",
-      "away": "Manchester City",
+      "home": "Manchester City",
+      "away": "Liverpool",
       "date": "Sunday, 3:00 PM GMT",
-      "preview": "This is the standout fixture of the Premier League weekend — a potential title six-pointer between two sides separated by just two points at the top of the table. Arsenal come in on a run of four consecutive league wins and will look to press high and exploit City's slightly more cautious build-up play under squad rotation pressures, while Pep Guardiola's side historically elevate their performance in top-of-the-table clashes. The atmosphere at the Emirates will be electric, and with both sides carrying injury concerns in midfield, the tactical battle between the coaches could prove decisive.",
+      "preview": "The title race storyline takes centre stage at the Etihad as a resurgent Liverpool side under Arne Slot travel to face a Manchester City team still searching for the defensive solidity that defined their recent dynasty — City have conceded in seven of their last nine Premier League fixtures. Liverpool's high press and Salah's exceptional form this season make them genuine threats to end City's home dominance in this fixture, while Erling Haaland's return from a minor knock adds an element of uncertainty to City's starting line-up. All four points gap between the sides means this result carries genuine title implications with the winter window on the horizon.",
       "key_players": [
-        "Bukayo Saka",
+        "Mohamed Salah",
         "Erling Haaland",
-        "Martin Ødegaard"
+        "Alexis Mac Allister"
       ]
     },
     "injury_news": [
       {
-        "player": "Gabriel Jesus",
-        "team": "Arsenal",
-        "status": "Doubtful",
-        "return": "Expected to be assessed Friday ahead of weekend fixture; could return within 7-10 days"
-      },
-      {
         "player": "Kevin De Bruyne",
         "team": "Manchester City",
+        "status": "Doubtful",
+        "return": "Expected to be assessed on the morning of the match; targeting return within 7-10 days if ruled out"
+      },
+      {
+        "player": "Diogo Jota",
+        "team": "Liverpool",
         "status": "Recovering",
-        "return": "Targeting return to full training within two weeks; unlikely to feature this weekend"
+        "return": "Targeting return after the international break; expected back in full training within two weeks"
       }
     ]
   },
@@ -406,62 +348,62 @@
     "cfa_frm": {
       "exam": "FRM Part 1",
       "topic": "Credit Risk",
-      "question": "A bank estimates the following for a corporate loan: Probability of Default (PD) = 2%, Loss Given Default (LGD) = 45%, and Exposure at Default (EAD) = $10,000,000. The bank also estimates an asset correlation of 12% under the Basel IRB framework. Which of the following statements best describes the relationship between Expected Loss (EL) and Unexpected Loss (UL) for regulatory capital purposes?",
+      "question": "A bank estimates the following for a corporate loan portfolio: Probability of Default (PD) = 2.5%, Loss Given Default (LGD) = 45%, and Exposure at Default (EAD) = $10,000,000. The bank also estimates an asset correlation of 12% under the Basel IRB framework. Which of the following best describes the relationship between expected loss (EL) and unexpected loss (UL) in the context of economic capital allocation?",
       "options": {
-        "A": "EL = $90,000 and UL is covered by loan loss provisions; regulatory capital covers EL only.",
-        "B": "EL = $90,000 and is typically covered by loan loss provisions; regulatory capital (economic capital) is designed to cover UL, not EL.",
-        "C": "EL = $90,000 and both EL and UL must be fully covered by Tier 1 regulatory capital.",
-        "D": "EL = $45,000 because LGD applies only to 50% of EAD, and UL is immaterial for well-diversified portfolios."
+        "A": "EL is covered by economic capital; UL is covered by loan loss provisions.",
+        "B": "Both EL and UL are covered by regulatory capital under Basel III.",
+        "C": "EL is covered by loan loss provisions and pricing; UL is covered by economic capital.",
+        "D": "UL equals the standard deviation of EL and requires no additional capital buffer."
       },
-      "correct": "B",
-      "explanation": "Expected Loss is calculated as PD × LGD × EAD = 0.02 × 0.45 × $10,000,000 = $90,000. Under the Basel framework and standard credit risk management practice, EL represents the average loss a bank anticipates and is covered by loan loss provisions (pre-set pricing and reserves). Unexpected Loss, which captures the volatility around EL driven by asset correlation and tail risk, is what regulatory and economic capital is designed to absorb. Requiring Tier 1 capital to cover EL would be double-counting against provisions, which is why option C is incorrect."
+      "correct": "C",
+      "explanation": "Expected Loss (EL = PD × LGD × EAD) represents the average anticipated loss and should be absorbed through loan loss provisions and risk-adjusted pricing — it is a cost of doing business. Unexpected Loss (UL) represents the volatility around that average, capturing tail credit events, and is the basis for economic capital allocation. Under the Basel IRB framework, regulatory capital is calibrated to cover unexpected losses at a high confidence level (99.9%), not expected losses, which are assumed to be provisioned for separately."
     },
     "finance_topic": {
-      "title": "Basis Risk in Hedging Strategies",
-      "subtitle": "Why perfect hedges rarely exist in practice, and how residual basis risk can erode a hedge's effectiveness.",
+      "title": "Basis Risk and Its Hidden Dangers",
+      "subtitle": "Understanding why hedges fail — and how imperfect correlations between a hedging instrument and the underlying exposure can leave risk managers dangerously exposed.",
       "paragraphs": [
-        "Basis risk arises when the asset being hedged and the hedging instrument do not move in perfect lockstep, leaving a residual, unhedged exposure. Formally, basis is defined as the spot price of the asset minus the futures (or hedging instrument) price. Even when a hedger selects the most correlated available instrument, differences in contract specifications, delivery location, credit quality, liquidity, or tenor mean that the basis itself becomes a source of uncertainty. In an ideal world, as a futures contract approaches expiration the basis converges to zero — but prior to expiration it can widen or narrow unpredictably.",
-        "A classic real-world example occurs in jet fuel hedging by airlines. Airlines often hedge using crude oil or heating oil futures because liquid jet fuel futures markets are limited. If crude oil prices rise but refinery crack spreads compress simultaneously, jet fuel prices may rise more than the crude hedge appreciates — resulting in a net loss larger than an unhedged position might imply. Similarly, a corporate treasurer hedging a GBP/USD exposure with EUR/USD futures because of tighter spreads accepts cross-currency basis risk: the EUR/GBP cross may move adversely, undermining the hedge.",
-        "For risk managers and portfolio hedgers, basis risk demands careful attention to hedge ratio construction. The minimum-variance hedge ratio — calculated as the correlation between the spot and futures price changes multiplied by the ratio of their standard deviations — explicitly accounts for imperfect correlation. Practitioners must also monitor and dynamically rebalance hedges as basis levels shift, particularly around futures roll dates, macroeconomic releases, or structural market dislocations such as the March 2020 oil basis blow-out."
+        "Basis risk arises when the price of a hedging instrument does not move in perfect lockstep with the underlying exposure being hedged. It is formally defined as the difference between the spot price of the asset being hedged and the futures or derivative price used to hedge it. Even when a hedge is carefully constructed, residual basis risk can remain because the two instruments differ in maturity, credit quality, geographic location, or liquidity profile. This residual exposure can erode — or in extreme cases completely negate — the intended risk reduction.",
+        "A classic real-world example emerged during the 2008 financial crisis, when banks hedging mortgage-backed securities using generic credit index products (like CDX) found that their specific portfolio spread widened dramatically more than the index. Jet fuel hedgers frequently encounter commodity basis risk: airlines typically hedge using crude oil or Brent futures, but their actual cost is linked to jet fuel prices, which can diverge sharply during supply disruptions. Similarly, a U.S. corporate treasurer hedging euro receivables with EUR/USD futures faces basis risk if the actual settlement currency is a euro-linked regional currency that decorrelates under stress.",
+        "For risk managers and portfolio hedgers, the practical implication is that basis risk must be explicitly measured and budgeted — not ignored simply because a hedge has been placed. The hedge ratio should be optimized using the minimum-variance approach (h* = ρ × σS/σF), where correlation ρ is estimated under stressed as well as normal conditions. Institutions that treat hedge placement as a binary 'hedged/unhedged' decision rather than a continuous risk management problem are systematically underestimating their true risk exposure, particularly in tail scenarios where correlations break down most severely."
       ],
       "key_takeaways": [
-        "Basis risk is the residual price risk remaining after a hedge is put on; it can never be fully eliminated when the hedging instrument differs from the underlying exposure.",
-        "The minimum-variance hedge ratio (ρ × σS/σF) is the standard tool for optimizing hedge effectiveness under imperfect correlation.",
-        "Basis risk tends to spike during market stress events — precisely when reliable hedging is most critical — making ongoing monitoring and dynamic rebalancing essential."
+        "Basis risk is the residual price risk remaining after a hedge is placed, arising from imperfect correlation between the hedging instrument and the underlying exposure.",
+        "The minimum-variance hedge ratio explicitly accounts for basis risk by scaling hedge size to the ratio of volatilities and their correlation.",
+        "In market stress scenarios, basis risk typically increases as liquidity diverges between hedging instruments and underlying positions — precisely when protection is most needed."
       ]
     },
     "japanese": {
       "word": "予算",
       "reading": "yosan",
-      "meaning": "budget; estimate of expenditure",
+      "meaning": "budget; financial plan",
       "part_of_speech": "noun",
       "example_jp": "今月の予算をもう使い切ってしまいました。",
       "example_romaji": "Kongetsu no yosan wo mou tsukaikitta shimaimashita.",
       "example_en": "I have already used up this month's budget.",
       "grammar_point": "〜てしまいました",
-      "grammar_explanation": "The pattern 〜てしまいました is used to express that an action has been completed, often with a nuance of regret or that the result is irreversible. In this sentence it conveys the unfortunate finality of having exhausted the budget.",
-      "memory_tip": "Break it into 予 (yo = beforehand/in advance) + 算 (san = calculate/count). A budget is literally money you 'calculate in advance' — like a 'yo-plan' for your 'san-ity' when spending!"
+      "grammar_explanation": "The pattern 〜てしまいました (te shimaimashita) indicates that an action has been completed, often with a nuance of regret or that something happened unintentionally or entirely. It is the polite past form of 〜てしまう, commonly used when expressing that something undesirable has fully occurred.",
+      "memory_tip": "Think of 'yo-SAN' as 'your SUM' — your budget is literally 'your sum' of money planned out. Picture counting yen coins into a box labeled 'YO-SAN' every month."
     },
     "ai_strategy": {
-      "headline": "AI Agents Are Quietly Reshaping How Banks Conduct Credit Analysis",
-      "summary": "A new generation of autonomous AI agents — systems that can plan multi-step tasks, query databases, interpret documents, and synthesize outputs without human intervention at each step — is being piloted at several large financial institutions for credit underwriting and loan monitoring. Unlike earlier NLP tools that simply extracted data, these agents can dynamically retrieve a borrower's latest filings, cross-reference sector risk indicators, flag covenant breaches, and generate draft credit memos in minutes. Early results from institutions including JPMorgan and HSBC suggest 30-50% reductions in analyst time per credit file, though model governance and explainability remain significant regulatory hurdles. The technology does not eliminate credit analyst roles but fundamentally restructures them toward oversight, exception handling, and relationship judgment.",
+      "headline": "AI Agents Are Quietly Reshaping How Banks Execute Complex Financial Analysis",
+      "summary": "Agentic AI systems — where models autonomously plan, execute multi-step tasks, and use external tools — are moving from research labs into live deployment at major financial institutions. Banks including JPMorgan and Goldman Sachs have piloted AI agents that can autonomously query databases, run scenario analyses, draft credit memos, and flag anomalies across large datasets without line-by-line human prompting. Unlike copilot tools that assist a human operator, agents can be assigned an objective and independently determine the workflow to complete it, raising both efficiency and governance questions. The implication for finance professionals is not just productivity gains but a fundamental shift in what constitutes skilled analytical work.",
       "concepts": [
         {
           "term": "Agentic AI",
-          "definition": "An AI system capable of autonomously breaking down a complex goal into sub-tasks, using tools (web search, code execution, database queries) to complete them sequentially, and adapting its plan based on intermediate results — going well beyond single-prompt question answering."
+          "definition": "An AI system capable of autonomously breaking down a complex goal into sub-tasks, selecting tools (e.g., databases, calculators, APIs), executing those steps iteratively, and self-correcting — without requiring a human to specify each action in the workflow."
         },
         {
           "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where a language model's responses are grounded by dynamically retrieving relevant documents or data at inference time, reducing hallucinations and ensuring outputs reference current, firm-specific information rather than stale training data — critical for financial analysis."
+          "definition": "A technique where a language model's responses are grounded in real-time retrieved documents (e.g., earnings filings, term sheets, market data) rather than relying solely on its training data — dramatically improving factual accuracy for finance-specific tasks."
         },
         {
-          "term": "Model Explainability (XAI)",
-          "definition": "The ability to provide human-interpretable reasons for an AI model's output or decision; in regulated financial contexts, explainability is not optional — regulators require institutions to justify credit decisions, making black-box models legally and operationally risky."
+          "term": "Human-in-the-Loop (HITL)",
+          "definition": "A governance design where AI systems flag decisions above a defined risk or materiality threshold for mandatory human review before execution — critical in credit decisioning, trade surveillance, and regulatory reporting contexts."
         }
       ],
-      "career_insight": "Finance and risk professionals who can act as effective 'AI orchestrators' — designing workflows, writing precise prompts, validating model outputs, and translating results into business decisions — are emerging as the most valuable hybrid talent in the industry. Deep domain expertise in credit, risk, or capital markets is not being replaced; it is becoming the essential quality-control layer that makes AI outputs trustworthy and defensible. Professionals who invest now in understanding AI tool capabilities and limitations, alongside their core technical finance skills, will command a durable competitive advantage."
+      "career_insight": "As AI agents automate first-pass analysis, credit screening, and report generation, the premium in finance careers is shifting toward professionals who can design AI workflows, critically evaluate model outputs, and exercise judgment on ambiguous or high-stakes decisions. Quantitative fluency combined with domain expertise — understanding why a model's output might be wrong in a specific market context — is becoming the defining skill differential. Risk managers and analysts who treat AI as a tool they actively govern, rather than passively consume, will command outsized influence in restructured teams."
     },
     "error": false,
-    "market_sentiment": "Global risk appetite remains cautiously constructive this week as markets digest a resilient U.S. labor market print against a backdrop of moderating core CPI, reinforcing the 'higher for longer but no further hikes' narrative that has anchored front-end rates. Equities are grinding higher on a narrow tech and AI-driven base, while credit spreads in IG remain tight though HY shows early signs of fatigue in the most leveraged consumer-facing names. The key macro overhang is the trajectory of Chinese domestic demand — disappointing PMI data and continued property sector stress are keeping commodity-linked EM currencies under pressure and capping any meaningful rotation into cyclicals."
+    "market_sentiment": "Global risk appetite remains cautious this week as markets digest a durable-goods miss in the U.S. alongside sticky core services inflation, keeping front-end rate expectations elevated and flattening the 2s10s curve further into inversion territory. Equity markets are showing defensive rotation — healthcare and utilities outperforming technology — as earnings guidance from several large-cap industrials flagged softening order books and margin compression from persistent input costs. EM FX is under pressure with the dollar index holding near multi-week highs, particularly weighing on commodity-linked currencies; credit spreads in high yield are widening modestly, suggesting the market is beginning to price a higher-for-longer scenario with more conviction than it did three weeks ago."
   }
 }
