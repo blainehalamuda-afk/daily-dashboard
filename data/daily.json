@@ -1,38 +1,38 @@
 {
-  "generated_at": "6:26 PM UTC",
-  "date": "Tuesday, December 22, 2026",
+  "generated_at": "6:00 PM UTC",
+  "date": "Thursday, December 24, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 63,
-    "feels_like_f": 61,
-    "high_f": 65,
-    "low_f": 62,
-    "description": "Clear Sky",
-    "icon": "☀️",
-    "humidity": 39,
-    "wind_mph": 8,
+    "temp_f": 54,
+    "feels_like_f": 53,
+    "high_f": 57,
+    "low_f": 52,
+    "description": "Light Rain",
+    "icon": "🌧️",
+    "humidity": 87,
+    "wind_mph": 15,
     "forecast": [
-      {
-        "day": "Wed",
-        "icon": "🌧️",
-        "high": 49,
-        "low": 49,
-        "description": "Moderate Rain"
-      },
-      {
-        "day": "Thu",
-        "icon": "🌧️",
-        "high": 64,
-        "low": 64,
-        "description": "Light Rain"
-      },
       {
         "day": "Fri",
         "icon": "☀️",
         "high": 31,
         "low": 31,
         "description": "Clear Sky"
+      },
+      {
+        "day": "Sat",
+        "icon": "🌤️",
+        "high": 28,
+        "low": 28,
+        "description": "Few Clouds"
+      },
+      {
+        "day": "Sun",
+        "icon": "☁️",
+        "high": 36,
+        "low": 36,
+        "description": "Overcast Clouds"
       }
     ]
   },
@@ -43,10 +43,10 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 726.84,
-        "change": -4.64,
-        "change_pct": -0.63,
-        "up": false,
+        "price": 740.27,
+        "change": 5.83,
+        "change_pct": 0.79,
+        "up": true,
         "is_crypto": false,
         "error": false
       },
@@ -54,10 +54,10 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 341.67,
-        "change": -0.34,
-        "change_pct": -0.1,
-        "up": false,
+        "price": 345.71,
+        "change": 3.28,
+        "change_pct": 0.96,
+        "up": true,
         "is_crypto": false,
         "error": false
       },
@@ -65,10 +65,10 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 134.99,
-        "change": -6.45,
-        "change_pct": -4.56,
-        "up": false,
+        "price": 141.86,
+        "change": 1.05,
+        "change_pct": 0.75,
+        "up": true,
         "is_crypto": false,
         "error": false
       },
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 390.59,
-        "change": -0.95,
-        "change_pct": -0.24,
+        "price": 393.56,
+        "change": -0.46,
+        "change_pct": -0.12,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -87,9 +87,9 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 45153,
-        "change": 273.08,
-        "change_pct": 0.61,
+        "price": 49541.46,
+        "change": 2587.68,
+        "change_pct": 5.51,
         "up": true,
         "is_crypto": true,
         "error": false
@@ -98,10 +98,10 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1465.67,
-        "change": -17.21,
-        "change_pct": -1.16,
-        "up": false,
+        "price": 1571.05,
+        "change": 56.36,
+        "change_pct": 3.72,
+        "up": true,
         "is_crypto": true,
         "error": false
       }
@@ -111,85 +111,66 @@
     "error": false,
     "articles": [
       {
-        "title": "SpaceX shares land in kids' Trump Accounts: 'Just incredible' - Fox Business",
-        "source": "Fox Business",
-        "url": "https://www.foxbusiness.com/personal-finance/spacex-shares-land-kids-trump-accounts-incredible",
-        "description": "Meta description: SpaceX shares began hitting Trump Accounts on Monday as Elon Musk fulfills his post-IPO pledge to donate stock to eligible American children.",
-        "published": "5:47 PM UTC",
+        "title": "Claude is refusing to do a ton of math now - The Verge",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "description": "Mathematicians say Anthropic’s new AI safeguards are rendering Opus 5.6 and Sonnet 5.6 useless for some research.",
+        "published": "3:13 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Top Democrats warn Nvidia’s $13 billion deal could cement its AI dominance - The Washington Post",
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/technology/2026/12/21/top-democrats-warn-nvidias-13-billion-deal-could-cement-its-ai-dominance/",
-        "description": "Sens. Chuck Schumer (New York) and Elizabeth Warren (Massachusetts) called on the Justice Department to consider blocking a major acquisition by the chipmaker.",
-        "published": "5:31 PM UTC",
+        "title": "Slate's sub-$25k electric truck goes into production - Ars Technica",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+        "description": "Now it’s time to see how many of those preorders turn into real orders.",
+        "published": "2:41 PM UTC",
         "category": "Business"
       },
       {
-        "title": "How to claim a share of Apple’s $250M Siri settlement - Fox Business",
-        "source": "Fox Business",
-        "url": "https://www.foxbusiness.com/markets/how-claim-share-apples-250m-siri-settlement",
-        "description": "Eligible U.S. iPhone buyers have until Monday to file a claim in the $250 million Siri Apple Intelligence settlement, with estimated payments of $25 per device, and potentially up to $95.",
-        "published": "5:06 PM UTC",
+        "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
+        "source": "Yahoo Entertainment",
+        "url": "https://finance.yahoo.com/economy/policy/articles/traders-bet-further-fed-rate-134340104.html",
+        "description": "By Ann Saphir Dec 23 (Reuters) - The US Federal Reserve will likely follow this month's interest-rate hike with two more in the first months of 2027, traders...",
+        "published": "2:24 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Nintendo kicks off new \"Play the Hits\" sale for Switch 2 and Switch - Nintendo Everything",
-        "source": "Nintendoeverything.com",
-        "url": "https://nintendoeverything.com/nintendo-kicks-off-new-play-the-hits-sale-for-switch-2-and-switch/",
-        "description": "New 2026 Nintendo Play the Hits sale for Switch 2 and Switch includes deals on a ton of popular games.",
-        "published": "5:39 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "The 10 Worst Games Of 2026 According To Metacritic - Kotaku",
+        "title": "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack - Kotaku",
         "source": "Kotaku",
-        "url": "https://kotaku.com/the-10-worst-games-of-2026-according-to-metacritic-2001010765",
-        "description": "The worst-reviewed games this year include Code Violet, Agefield High, and Samson",
-        "published": "5:30 PM UTC",
+        "url": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
+        "description": "Vimm's Lair is telling users to reinstall Windows and change their passwords",
+        "published": "3:30 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "Google releases Antigravity app on Android and iPhone - 9to5Google",
-        "source": "9to5google.com",
-        "url": "http://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
-        "description": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS.",
-        "published": "4:52 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "What to know about MERS cases in China after 1st cases reported in more than a decade - ABC News - Breaking News, Latest News and Videos",
-        "source": "Abcnews.com",
-        "url": "https://abcnews.com/Health/mers-cases-china-after-1st-cases-reported-decade/story?id\\\\u003d139088934",
+        "title": "A new Warhammer animation – and YOU decide who’s in it - Warhammer Community",
+        "source": "Warhammer-community.com",
+        "url": "https://www.warhammer-community.com/en-gb/articles/9wshzkwp/a-new-warhammer-animation-and-you-decide-whos-in-it/",
         "description": "",
-        "published": "5:12 PM UTC",
-        "category": "General"
+        "published": "2:56 PM UTC",
+        "category": "Technology"
       },
       {
-        "title": "U.K. man gets 24 years in prison for drugging and raping wife, inviting other men to take part in abuse - CBS News",
-        "source": "CBS News",
-        "url": "https://www.cbsnews.com/news/uk-philip-young-sentenced-drugging-raping-wife-other-men-abuse/",
-        "description": "Philip Young was sentenced to at least 24 years in prison for drugging and raping his ex-wife, Joanne Young, and inviting others to take part in the abuse.",
-        "published": "4:48 PM UTC",
+        "title": "19 date-specific Xbox achievements you don't want to miss over the holidays - TrueAchievements",
+        "source": "TrueAchievements",
+        "url": "https://www.trueachievements.com/news/date-specific-xbox-achievements-holidays-2026",
+        "description": "The holidays are here, but that doesn't mean you can slack off on hunting achievements! Here are all the date-specific achievements you can unlock over the festive period.",
+        "published": "2:49 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - AP News",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/russia-ukraine-war-kyiv-missiles-attack-16ed459d78e231239a6012df8f8ef2d6",
+        "description": "Ukrainian officials say that a Russian missile and drone barrage on the eve of a U.S.-brokered Christmas ceasefire has killed 17 people and wounded dozens of others across Ukraine. Authorities were fo",
+        "published": "3:10 PM UTC",
         "category": "General"
       }
     ]
   },
   "sports": {
     "error": false,
-    "matches": [
-      {
-        "home": "Chelsea",
-        "away": "Aston Villa",
-        "home_score": 0,
-        "away_score": 2,
-        "status": "FINISHED",
-        "time": "8:00 PM UTC",
-        "date": "Dec 21",
-        "highlighted": false
-      }
-    ],
+    "matches": [],
     "standings": [
       {
         "position": 1,
@@ -262,45 +243,45 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Arsenal Revive Interest in Bundesliga Midfielder Ahead of Summer Window",
-        "summary": "Arsenal's recruitment team is understood to have sent scouts to multiple Bundesliga fixtures this month as Mikel Arteta seeks a dynamic box-to-box midfielder to replace the aging Thomas Partey. The target is valued at around £55 million by his club, and initial conversations between intermediaries are reported to have begun.",
+        "headline": "Manchester United Revive Interest in Bundesliga Midfielder Ahead of January Window",
+        "summary": "Manchester United's new football leadership is reportedly targeting a dynamic box-to-box midfielder from the Bundesliga as a priority signing in January, with the club seeking to address a creative deficit in the center of the park. Personal terms are said to be straightforward, with the sticking point being the selling club's valuation in excess of £55 million.",
         "clubs": [
-          "Arsenal",
+          "Manchester United",
           "Bayer Leverkusen"
         ]
       },
       {
-        "headline": "Manchester City in Talks Over Striker as Haaland Future Remains Uncertain",
-        "summary": "With Erling Haaland's rumored release clause attracting interest from Real Madrid, Manchester City are reportedly drawing up contingency plans and have opened preliminary discussions with a 24-year-old Serie A striker valued at €80 million. City's hierarchy insists Haaland is not for sale, but the club's planning horizon is said to extend beyond this summer.",
+        "headline": "Tottenham Hotspur in Advanced Talks to Sign Brazilian Winger on Permanent Deal",
+        "summary": "Spurs are understood to be close to finalizing a deal for a highly-rated Brazilian winger who has been outstanding in the Primeira Liga this season, as Ange Postecoglou looks to add width and directness to his attacking unit. The transfer fee is expected to land around £40 million with significant add-ons tied to appearances and trophies.",
         "clubs": [
-          "Manchester City",
-          "Napoli"
+          "Tottenham Hotspur",
+          "Sporting CP"
         ]
       }
     ],
     "match_preview": {
-      "home": "Liverpool",
-      "away": "Manchester City",
-      "date": "Sunday, 4:30 PM BST",
-      "preview": "This fixture arrives at a pivotal moment in the title race, with Liverpool holding a four-point cushion at the top and Manchester City desperate to close the gap after a run of inconsistent results. Arne Slot's side have been clinical at Anfield, losing just once at home all season, while Pep Guardiola will look to exploit Liverpool's high defensive line with City's pace on the counter. The tactical battle between Slot's structured 4-3-3 press and Guardiola's positional play promises to be one of the defining matches of the Premier League season.",
+      "home": "Arsenal",
+      "away": "Liverpool",
+      "date": "Sunday, 4:30 PM GMT",
+      "preview": "This top-of-the-table clash at the Emirates has genuine title implications, with both sides separated by just two points and carrying impressive form into the fixture. Arsenal will be buoyed by their dominant home record this season and the return of key personnel, while Liverpool arrive full of confidence after a devastating midweek European performance. The tactical battle between Arteta's high press and Slot's possession-based build-up promises to make this one of the defining matches of the Premier League season.",
       "key_players": [
+        "Bukayo Saka",
         "Mohamed Salah",
-        "Phil Foden",
-        "Virgil van Dijk"
+        "Martin Ødegaard"
       ]
     },
     "injury_news": [
       {
         "player": "Rodri",
         "team": "Manchester City",
-        "status": "Recovering",
-        "return": "Long-term absentee; return date subject to ongoing assessment, potentially late season"
+        "status": "Out",
+        "return": "Long-term — unlikely to feature before March 2025 following ACL surgery"
       },
       {
-        "player": "Alisson Becker",
-        "team": "Liverpool",
+        "player": "Dominic Calvert-Lewin",
+        "team": "Brentford",
         "status": "Doubtful",
-        "return": "Expected to be assessed on the morning of the match; backup Caoimhin Kelleher on standby"
+        "return": "Assessed day-to-day; targeting return within 10-14 days after hamstring tightness"
       }
     ]
   },
@@ -308,62 +289,62 @@
     "cfa_frm": {
       "exam": "FRM Part 2",
       "topic": "Credit Risk",
-      "question": "A risk manager is evaluating the credit valuation adjustment (CVA) for an interest rate swap with a counterparty rated BB. The counterparty's credit spread widens significantly due to sector-specific stress, while the swap's mark-to-market value moves deeply in-the-money for the bank. Which of the following best describes the resulting effect on CVA and the concept it illustrates?",
+      "question": "A risk manager is evaluating a credit portfolio using the Gaussian copula model. Which of the following is the most significant limitation of this approach, as highlighted during the 2008 financial crisis?",
       "options": {
-        "A": "CVA decreases because a higher mark-to-market value reduces the probability of loss given default.",
-        "B": "CVA increases because both exposure at default and credit spread have risen simultaneously, amplifying wrong-way risk.",
-        "C": "CVA remains unchanged because CVA only depends on the risk-free discount rate and recovery rate assumptions.",
-        "D": "CVA decreases because the bank can net the swap exposure against the counterparty's increased credit spread benefit."
+        "A": "The model overestimates individual obligor default probabilities during periods of market stress.",
+        "B": "The model assumes static pairwise correlations and fails to capture tail dependence between asset defaults.",
+        "C": "The Gaussian copula cannot incorporate credit default swap spreads as market inputs.",
+        "D": "The model requires too many parameters, making it computationally intractable for large portfolios."
       },
       "correct": "B",
-      "explanation": "CVA is defined as the risk-neutral expected loss from counterparty default, equal to the product of exposure, probability of default, and loss given default. When the counterparty's credit quality deteriorates at the same time the trade becomes more in-the-money for the bank, the exposure at default (EAD) and default probability rise together — a classic example of wrong-way risk (WWR). This positive correlation between exposure and counterparty credit risk amplifies CVA far beyond what independent models would predict, making it a critical concern for derivatives desks and risk managers."
+      "explanation": "The Gaussian copula model assumes that correlations between obligors are constant and drawn from a normal distribution, which dramatically underestimates the probability of simultaneous defaults during extreme market stress — a phenomenon known as tail dependence. During the 2008 crisis, this caused CDO pricing models to severely misprice systemic risk because joint default clustering was far higher than the model predicted. Alternative copulas such as the Student-t or Clayton copula better capture tail dependence. This limitation, not computational cost or parameter availability, was the central criticism of the model."
     },
     "finance_topic": {
-      "title": "Basis Risk in Fixed Income Hedging",
-      "subtitle": "Understanding why hedges rarely deliver perfect protection and how residual risk can be managed.",
+      "title": "Basis Risk in Hedging Strategies",
+      "subtitle": "Understanding why a seemingly perfect hedge can still leave investors exposed to unexpected losses.",
       "paragraphs": [
-        "Basis risk arises when the instrument used to hedge a position does not move in perfect lockstep with the exposure being hedged. In fixed income markets, basis is typically defined as the difference between the spot price (or yield) of the asset being hedged and the futures or swap rate used as the hedging vehicle. Even when hedges are carefully constructed, differences in coupon structure, maturity, credit quality, liquidity, and contractual conventions mean that basis fluctuates over time, leaving a residual, unhedged component of profit and loss.",
-        "A vivid real-world example emerged during the March 2020 COVID-19 liquidity shock, when corporate bond managers who had hedged duration risk using U.S. Treasury futures experienced sharp, unexpected losses. Treasury yields fell as investors fled to safety, but investment-grade corporate spreads widened dramatically. The hedge neutralized rate duration but left full exposure to the credit spread component — a form of basis risk. Similarly, in 2022, U.K. pension funds using liability-driven investment (LDI) strategies faced basis risk when gilt repo markets froze, breaking the assumed relationship between their swap-based hedges and the underlying liability cash flows.",
-        "For risk managers, basis risk demands that hedge effectiveness be tested and documented continuously rather than assumed at inception. Under IFRS 9 and ASC 815, hedge accounting requires prospective and retrospective effectiveness testing, and significant basis can disqualify a hedge relationship entirely, forcing mark-to-market volatility through the income statement. Sophisticated managers track the 'dollar basis' — the P&L impact of a one-basis-point change in basis — alongside DV01, and they stress-test hedge portfolios under scenarios where historically stable relationships break down, particularly in crisis periods when correlations are most unreliable."
+        "Basis risk arises when the asset being hedged and the instrument used to hedge it do not move in perfect lockstep. The 'basis' is defined as the difference between the spot price of the asset and the futures or derivatives price used to offset exposure. Even when a hedge is carefully constructed, mismatches in underlying assets, maturities, or geographies can cause the basis to widen or narrow unexpectedly, leaving a residual, unhedged exposure that can be material in volatile markets.",
+        "A classic real-world example occurred in energy markets when jet fuel prices diverged sharply from crude oil futures — the standard hedging instrument airlines use. During COVID-19 demand shocks and again during the 2022 energy crisis, refiners' crack spreads moved in unusual ways, meaning airlines that hedged with Brent crude contracts still faced significant unhedged fuel cost exposure. Similarly, fixed-income portfolio managers who hedge U.S. Treasury duration with interest rate futures may face basis risk if the underlying bonds are off-the-run or agency securities that do not track on-the-run Treasuries precisely.",
+        "For risk managers, basis risk must be explicitly quantified and monitored rather than assumed away. A hedge ratio should be calibrated using regression analysis of historical price movements between the exposure and the hedging instrument, with the R-squared of that regression indicating hedge effectiveness. Investors and corporate treasurers should regularly stress-test their hedging programs under scenarios where basis widens — particularly around futures roll dates, liquidity crises, or structural market dislocations — since these are precisely the moments when hedges are most needed and most likely to fail."
       ],
       "key_takeaways": [
-        "Basis risk is the imperfect correlation between a hedging instrument and the underlying exposure, and it can never be fully eliminated in fixed income markets.",
-        "Real-world basis blowouts — like the 2020 credit spread dislocation and the 2022 LDI crisis — demonstrate that basis risk is most dangerous precisely when hedges are most needed.",
-        "Effective risk management requires monitoring dollar basis and DV01 together, stress-testing under correlation breakdown scenarios, and understanding hedge accounting implications under IFRS 9 or ASC 815."
+        "Basis risk is the residual risk remaining after a hedge is put on, caused by imperfect correlation between the hedged asset and the hedging instrument.",
+        "Hedge effectiveness should be measured statistically, not assumed — a low R-squared in a spot-futures regression signals high basis risk.",
+        "Basis risk tends to spike exactly when markets are stressed, making it a critical but often underappreciated component of enterprise risk management."
       ]
     },
     "japanese": {
       "word": "約束",
       "reading": "yakusoku",
-      "meaning": "promise; appointment; commitment",
+      "meaning": "promise, appointment, commitment",
       "part_of_speech": "noun",
-      "example_jp": "明日の三時に会う約束をしました。",
-      "example_romaji": "Ashita no sanji ni au yakusoku wo shimashita.",
-      "example_en": "I made a promise to meet at three o'clock tomorrow.",
-      "grammar_point": "〜をする (to do / to make)",
-      "grammar_explanation": "In Japanese, many noun actions are expressed by attaching をする (wo suru) to the noun. Here, 約束をする means 'to make a promise' — the noun 約束 becomes a verb phrase simply by adding をする, a very common and useful pattern for beginners.",
-      "memory_tip": "Think of 約束 as 'yak-so-ku' — imagine a yak making a solemn bow (a cultural gesture of commitment) to seal a deal. The yak always keeps its word!"
+      "example_jp": "明日の会議は約束があるので、早めに来てください。",
+      "example_romaji": "Ashita no kaigi wa yakusoku ga aru node, hayame ni kite kudasai.",
+      "example_en": "I have a commitment for tomorrow's meeting, so please come early.",
+      "grammar_point": "〜があるので",
+      "grammar_explanation": "This pattern uses 'ga aru' (there is / I have) followed by 'node' (because/since) to give a reason for a request or statement. 'Node' is softer and more explanatory than 'kara', making it polite and appropriate in formal or semi-formal contexts.",
+      "memory_tip": "Think of 'yaku' (役) as a 'role' and 'soku' sounding like 'sock' — imagine sealing a promise by shaking hands while wearing a single sock, making it unforgettable."
     },
     "ai_strategy": {
-      "headline": "AI Agents Are Quietly Reshaping How Risk Teams Process Information",
-      "summary": "A new generation of autonomous AI agents — systems that can plan, execute multi-step tasks, and call external tools without human input at each step — is moving from research labs into financial workflows. Major banks and asset managers are piloting agent frameworks that can ingest earnings transcripts, cross-reference macro data, draft preliminary credit memos, and flag covenant breaches in loan documentation simultaneously. Unlike earlier chatbot deployments, these agents operate across connected data sources and can iterate on their own outputs, dramatically compressing the time between data arrival and analyst-ready insight. The implications for headcount, workflow design, and model governance are substantial and are already prompting regulatory bodies to revisit AI oversight frameworks.",
+      "headline": "Agentic AI Systems Are Beginning to Automate Complex Financial Workflows End-to-End",
+      "summary": "A new generation of 'agentic' AI systems — capable of planning, tool use, and multi-step reasoning without human intervention at each step — is moving from research labs into production financial environments. Major banks and asset managers are piloting agents that can autonomously pull market data, run scenario analyses, draft credit memos, and flag compliance issues within a single orchestrated workflow. Unlike traditional RPA or single-task LLMs, these agents can adapt mid-task when encountering unexpected data or errors, dramatically compressing analyst turnaround times. The transition from AI as assistant to AI as autonomous operator marks a structural shift in how financial firms think about headcount, process design, and risk oversight.",
       "concepts": [
         {
           "term": "Agentic AI",
-          "definition": "AI systems that autonomously break down complex goals into sub-tasks, use tools (web search, code execution, database queries), and iterate toward a solution without requiring human prompts at each step — enabling end-to-end automation of multi-stage financial workflows."
+          "definition": "AI systems that can autonomously break down complex goals into sub-tasks, use external tools (APIs, databases, code execution), and iterate on their outputs without requiring step-by-step human instruction — think of it as an AI that can run a research project, not just answer a question."
         },
         {
           "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique that grounds a language model's responses by retrieving relevant documents from a private knowledge base at query time, allowing banks and asset managers to build AI tools that answer questions using proprietary research, filings, and internal reports without fine-tuning the model."
+          "definition": "A technique that grounds LLM responses in real, up-to-date documents (e.g., earnings transcripts, regulatory filings, market data) by dynamically retrieving relevant information before generating an answer, reducing hallucination risk and making AI outputs auditable."
         },
         {
-          "term": "Model Governance Risk",
-          "definition": "The operational and regulatory risk that arises when AI-generated outputs influence financial decisions but lack sufficient documentation, auditability, or human review — a growing concern as AI moves from decision-support into semi-autonomous execution in trading and credit contexts."
+          "term": "Human-in-the-Loop (HITL)",
+          "definition": "A design principle where AI systems pause at critical decision points to seek human confirmation before proceeding — especially important in regulated financial workflows such as credit approvals, trade execution, or regulatory reporting."
         }
       ],
-      "career_insight": "Risk managers and analysts who can bridge quantitative finance and AI tooling — understanding both model assumptions and prompt engineering or agent orchestration — are commanding significant premiums in the job market. Firms are less focused on hiring pure AI engineers and increasingly want finance professionals who can critically evaluate AI outputs, design governance frameworks, and translate model limitations into risk appetite language. Building fluency in Python, familiarity with LLM APIs, and a working knowledge of model validation principles is becoming as expected as Excel proficiency was a decade ago."
+      "career_insight": "Finance professionals who understand how to design, supervise, and audit agentic AI workflows — rather than simply use AI tools — will command a significant premium over the next five years. The highest-value skill is not prompt engineering but systems thinking: knowing where to insert human checkpoints, how to validate AI-generated outputs against ground truth, and how to structure data environments that AI agents can reliably navigate. Risk managers with both domain expertise and AI literacy are becoming among the most sought-after profiles at Tier 1 institutions."
     },
     "error": false,
-    "market_sentiment": "Global risk assets are navigating a delicate balancing act as markets reprice the trajectory of Fed easing in light of stickier-than-expected services inflation and a resilient U.S. labor market, pushing the 2-year Treasury yield back toward 4.70% and flattening near-term rate cut expectations to roughly one-to-two cuts in 2025. Equities remain supported by robust earnings revisions in technology and healthcare, though stretched valuations — the S&P 500 forward P/E sitting near 21x — leave little margin for macro disappointment, particularly with geopolitical risk premia in energy markets creeping higher. Credit spreads in investment grade are holding firm but high-yield is showing early signs of bifurcation, with CCC-rated issuers facing widening as refinancing risk moves into focus for the 2026 maturity wall."
+    "market_sentiment": "Global risk appetite remains cautious this morning as markets digest a higher-for-longer rate narrative from major central banks, with Fed officials continuing to push back against early 2025 rate cut expectations. The USD has extended its recent strength, pressuring EM currencies and commodities, while front-end Treasury yields hover near cycle highs as the market reprices the terminal rate. Equities face a bifurcated tape — mega-cap tech continues to find support on AI earnings tailwinds, while rate-sensitive sectors including REITs and utilities remain under pressure; credit spreads are marginally wider, suggesting investors are selectively de-risking ahead of a heavy week of macro data including CPI and retail sales."
   }
 }
