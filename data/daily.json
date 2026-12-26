@@ -1,38 +1,38 @@
 {
-  "generated_at": "6:00 PM UTC",
-  "date": "Friday, December 25, 2026",
+  "generated_at": "5:03 PM UTC",
+  "date": "Saturday, December 26, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 41,
-    "feels_like_f": 41,
-    "high_f": 44,
-    "low_f": 38,
-    "description": "Clear Sky",
-    "icon": "☀️",
-    "humidity": 41,
-    "wind_mph": 2,
+    "temp_f": 46,
+    "feels_like_f": 46,
+    "high_f": 48,
+    "low_f": 44,
+    "description": "Overcast Clouds",
+    "icon": "☁️",
+    "humidity": 43,
+    "wind_mph": 3,
     "forecast": [
-      {
-        "day": "Sat",
-        "icon": "⛅",
-        "high": 29,
-        "low": 29,
-        "description": "Scattered Clouds"
-      },
       {
         "day": "Sun",
         "icon": "☁️",
-        "high": 38,
-        "low": 38,
+        "high": 35,
+        "low": 35,
         "description": "Overcast Clouds"
       },
       {
         "day": "Mon",
         "icon": "⛅",
-        "high": 37,
-        "low": 37,
+        "high": 36,
+        "low": 36,
         "description": "Scattered Clouds"
+      },
+      {
+        "day": "Tue",
+        "icon": "☀️",
+        "high": 30,
+        "low": 30,
+        "description": "Clear Sky"
       }
     ]
   },
@@ -43,8 +43,8 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 740.27,
-        "change": 5.83,
+        "price": 740.23,
+        "change": 5.79,
         "change_pct": 0.79,
         "up": true,
         "is_crypto": false,
@@ -54,9 +54,9 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 345.71,
-        "change": 3.28,
-        "change_pct": 0.96,
+        "price": 345.67,
+        "change": 3.24,
+        "change_pct": 0.95,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -65,9 +65,9 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 141.86,
-        "change": 1.05,
-        "change_pct": 0.75,
+        "price": 141.83,
+        "change": 1.02,
+        "change_pct": 0.72,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 393.56,
-        "change": -0.46,
-        "change_pct": -0.12,
+        "price": 393.52,
+        "change": -0.5,
+        "change_pct": -0.13,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -87,9 +87,9 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 49396.43,
-        "change": -147.69,
-        "change_pct": -0.3,
+        "price": 49393.28,
+        "change": -121.25,
+        "change_pct": -0.24,
         "up": false,
         "is_crypto": true,
         "error": false
@@ -98,9 +98,9 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1571.2,
-        "change": 0.15,
-        "change_pct": 0.01,
+        "price": 1578.96,
+        "change": 2.14,
+        "change_pct": 0.14,
         "up": true,
         "is_crypto": true,
         "error": false
@@ -111,59 +111,67 @@
     "error": false,
     "articles": [
       {
-        "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end: Live updates - CNBC",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-        "description": "U.S. equities closed higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
-        "published": "6:39 PM UTC",
+        "title": "Christmas Day Reveal – The Warhound Titan, now in plastic - Warhammer Community",
+        "source": "Warhammer-community.com",
+        "url": "https://www.warhammer-community.com/articles/lhed7nqy/christmas-day-reveal-the-warhound-titan-now-in-plastic",
+        "description": "See the largest plastic Warhammer miniature ever.",
+        "published": "12:01 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Trump will sign sweeping export controls bill despite reservations - NBC News",
-        "source": "NBC News",
-        "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
-        "description": "President Donald Trump told NBC News that despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
-        "published": "5:38 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "Megaspeed is facing criminal charges in Singapore - NBC News",
-        "source": "NBC News",
-        "url": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278",
-        "description": "Prosecutors in Singapore are preparing to present criminal charges against Megaspeed International on Monday, the company at the center of the scandal involving Nvidia CEO Jensen Huang and his affair ",
-        "published": "4:42 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "Sea of Stars: Sunset Edition is free to claim on Epic Games Store today - Neowin",
+        "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says - Business Insider",
         "source": "Google News",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUGk2QWVQMjBTa01iYkdreHRRNC1oMzJ1QmtrWm96MUZfVWhjM0xnUHJXWGZzU1VaVGJKVkNyc0x1a25JYmM4MVFGWHVrOTFad0ZlakQxZVVNV0ZoSXFzeTZPcGM1Nlc4aXVScndmeHVEa3RnR3FZM2R6YlgwNWVuNVJLZ2NnRlh3UjFiUV9YUnl4LUVZcTFEYy0xZDZtNWhz?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFBRaGl1TzhjVHNVWC1reDZTLXdUSUJ1TnhBU1p0UzFJMkNLQWpEMTdLakhrWWNRak1PSXJKV0psVkxkZ2MxS0d3YnNnUld2Y2VZSkFTRHlNaG5rQ3ZYVVZHdkV2UUlnR1NLeWxiMGVSb2IwbVFVUVBYRjMybW9ldTc2R19VamhPcE5LRWQ5S1kzVlNfUTFqdTF4TXNmdw?oc=5",
         "description": "",
-        "published": "4:19 PM UTC",
+        "published": "11:23 AM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "How Kalshi and Polymarket are losing the fight over whether they’re ‘trading’ or ‘gambling’ - CNN",
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/25/business/prediction-markets-gambling-trading-debate",
+        "description": "Are prediction sites like Kalshi and Polymarket financial trading platforms, or are they exploiting a loophole to offer gambling by another name?",
+        "published": "10:00 AM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "Android phones can now share photos with a simple tap - Fox News",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/tech/android-phones-share-photos-simple-tap",
+        "description": "Google's Android Tap to Share lets you send photos in Google Photos by tapping two phones together, but an unlocked phone could trigger a request.",
+        "published": "12:28 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "466-Mile 2021 Mercedes-AMG GT Black Series on Bring a Trailer: Lot 281,291, 720 HP - stupidDOPE",
-        "source": "Stupiddope.com",
-        "url": "https://stupiddope.com/2026/12/466-mile-2021-mercedes-amg-gt-black-series-obsidian-black-bring-a-trailer/",
+        "title": "Mario Party Trinity Combines The First 3 Mario Party Games Into One, And It’s Incredible - Steam Deck HQ",
+        "source": "Google News",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1VZdDVWTGZQQ2NHNGxDcDVSNjJqM1JiZWd1V05tNFZIdHkzYXh2MGd6NjZ2azc2OEE4c0J6dmF5R2QyX1BURWdvTkJlRjVpa1RWRl9TVlRNODNGOElJcVlyeXhXZXRyNEJ0OS15SHlldGhYOC1wbi02RWZaUlJLSlc5dFBmZw?oc=5",
         "description": "",
-        "published": "3:37 PM UTC",
+        "published": "11:21 AM UTC",
         "category": "Technology"
       },
       {
-        "title": "Only One New Movie Captures the Delicious Truth About Tech Gurus Like Elon Musk and Sam Altman. - Slate",
-        "source": "Slate Magazine",
-        "url": "https://slate.com/culture/2026/12/artificial-openai-movie-intelligence-sam-altman-elon-musk.html",
-        "description": "Andrew Garfield’s Sam Altman is nothing like the real one, and that’s what makes him so delicious to watch.",
-        "published": "3:00 PM UTC",
+        "title": "Leaked Pokemon Winds & Waves battle gameplay surfaces on Christmas Day - My Nintendo News",
+        "source": "My Nintendo News",
+        "url": "https://mynintendonews.com/2026/12/25/leaked-pokemon-winds-waves-battle-gameplay-surface-on-christmas/",
+        "description": "To celebrate the fact that it is now finally Christmas Day, Pokemon leak station Centro Leaks has shared some Pokemon Winds & Waves battle gameplay. The previously unreleased footage shows an…",
+        "published": "10:21 AM UTC",
         "category": "Technology"
       },
       {
-        "title": "Pope at Audience: Let us be filled with wonder at Child Jesus - Vatican News",
-        "source": "Vatican News",
-        "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-audience-let-us-be-filled-with-wonder-at-baby-jesus.html",
-        "description": "Pope Leo XIV reflects on the message of Christmas in his final General Audience before this year’s celebration of the Christ’s birth.",
-        "published": "4:58 PM UTC",
+        "title": "Trump's Christmas Eve calls with kids take unexpected turns: ‘Nobody plays games with us' - NBC4 Washington",
+        "source": "NBC4 Washington",
+        "url": "https://www.nbcwashington.com/news/national-international/trump-christmas-eve-calls-kids-service-members/4200011/",
+        "description": "President Donald Trump spent part of his Christmas Eve speaking with children and military members.",
+        "published": "12:08 PM UTC",
+        "category": "General"
+      },
+      {
+        "title": "Trump faces latest deadline in Canada trade war - Politico",
+        "source": "Politico",
+        "url": "https://www.politico.com/news/2026/12/25/trump-faces-latest-deadline-in-canada-trade-war-01227124",
+        "description": "Washington and Ottawa have been negotiating a new deal for months, but have yet to resolve some core differences.",
+        "published": "12:00 PM UTC",
         "category": "General"
       }
     ]
@@ -240,6 +248,36 @@
         "time": "8:00 PM UTC",
         "date": "Dec 26",
         "highlighted": false
+      },
+      {
+        "home": "Coventry City",
+        "away": "Chelsea",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "2:00 PM UTC",
+        "date": "Dec 27",
+        "highlighted": false
+      },
+      {
+        "home": "Man United",
+        "away": "Nottingham",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "4:30 PM UTC",
+        "date": "Dec 27",
+        "highlighted": false
+      },
+      {
+        "home": "Crystal Palace",
+        "away": "Arsenal",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "7:00 PM UTC",
+        "date": "Dec 27",
+        "highlighted": false
       }
     ],
     "standings": [
@@ -256,6 +294,17 @@
       },
       {
         "position": 2,
+        "team": "Brighton Hove",
+        "played": 17,
+        "won": 10,
+        "drawn": 3,
+        "lost": 4,
+        "gd": 25,
+        "points": 33,
+        "highlighted": false
+      },
+      {
+        "position": 3,
         "team": "Man City",
         "played": 16,
         "won": 9,
@@ -263,17 +312,6 @@
         "lost": 3,
         "gd": 11,
         "points": 31,
-        "highlighted": false
-      },
-      {
-        "position": 3,
-        "team": "Brighton Hove",
-        "played": 16,
-        "won": 9,
-        "drawn": 3,
-        "lost": 4,
-        "gd": 21,
-        "points": 30,
         "highlighted": false
       },
       {
@@ -289,24 +327,24 @@
       },
       {
         "position": 5,
-        "team": "Leeds United",
-        "played": 16,
+        "team": "Aston Villa",
+        "played": 17,
         "won": 7,
-        "drawn": 6,
+        "drawn": 7,
         "lost": 3,
-        "gd": 10,
-        "points": 27,
+        "gd": 8,
+        "points": 28,
         "highlighted": false
       },
       {
         "position": 6,
-        "team": "Brentford",
-        "played": 16,
-        "won": 6,
-        "drawn": 7,
-        "lost": 3,
-        "gd": 12,
-        "points": 25,
+        "team": "Leeds United",
+        "played": 17,
+        "won": 7,
+        "drawn": 6,
+        "lost": 4,
+        "gd": 8,
+        "points": 27,
         "highlighted": false
       }
     ]
@@ -314,108 +352,108 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Arsenal Target Bundesliga Midfielder in £65m Summer Move",
-        "summary": "Arsenal are reportedly leading the chase for a dynamic box-to-box midfielder from a top Bundesliga club, with talks said to be at an advanced stage as Mikel Arteta looks to add Champions League-ready depth in the engine room ahead of next season.",
+        "headline": "Manchester United Reignite Interest in Sporting CP Midfielder Viktor Gyökeres",
+        "summary": "United's new footballing leadership is understood to have held preliminary talks with Sporting's representatives over a potential summer move for the prolific Swedish striker, with a fee in the region of £80–90 million being discussed. Gyökeres has been in exceptional form in the Primeira Liga, drawing interest from across Europe's top clubs.",
         "clubs": [
-          "Arsenal",
-          "Bayer Leverkusen"
+          "Manchester United",
+          "Sporting CP"
         ]
       },
       {
-        "headline": "Chelsea Hold Talks Over Signing Ligue 1 Center-Back",
-        "summary": "Chelsea's recruitment team has held preliminary discussions with representatives of a highly-rated French defender as the club looks to address defensive consistency issues that have plagued their season, with a fee in the region of £50m being discussed.",
+        "headline": "Chelsea Close to Agreeing Loan Extension for Ian Maatsen Amid Aston Villa Competition",
+        "summary": "Chelsea are exploring options for left-back Ian Maatsen as his long-term future at Stamford Bridge remains unclear, with Aston Villa reportedly pushing to make a permanent move this summer after benefiting from his loan spell. Chelsea value the Dutch international at around £35 million but face a decision complicated by their crowded defensive squad.",
         "clubs": [
           "Chelsea",
-          "Paris Saint-Germain"
+          "Aston Villa"
         ]
       }
     ],
     "match_preview": {
-      "home": "Manchester City",
-      "away": "Liverpool",
+      "home": "Arsenal",
+      "away": "Manchester City",
       "date": "Sunday, 4:30 PM GMT",
-      "preview": "One of English football's defining fixtures arrives at a pivotal moment, with both sides separated by just two points in the title race and neither able to afford dropped points. City come into this on the back of a commanding midweek Champions League performance, but Liverpool's high press under Slot has looked particularly well-suited to exploiting the transitional moments that City's new-look midfield occasionally surrenders. Expect a tactically intense first half as both managers play the game within the game before the match opens up — this fixture has a habit of delivering late drama.",
+      "preview": "The title race storyline delivers its marquee fixture as Arsenal host Manchester City at the Emirates in what could prove a defining moment in the Premier League season. Arsenal arrive on the back of four consecutive league wins and will look to press their home advantage with Saka and Martinelli exploiting City's known vulnerability to direct, high-tempo pressing — a tactic that yielded dividends when these sides met earlier in the campaign. City, however, have found momentum at precisely the right moment with Haaland returning to something close to his best, and Pep Guardiola's ability to solve tactical puzzles in big matches makes this matchup as genuinely unpredictable as any in English football.",
       "key_players": [
+        "Bukayo Saka",
         "Erling Haaland",
-        "Mohamed Salah",
-        "Kevin De Bruyne"
+        "Martin Ødegaard"
       ]
     },
     "injury_news": [
       {
-        "player": "Trent Alexander-Arnold",
-        "team": "Liverpool",
-        "status": "Doubtful",
-        "return": "Being assessed ahead of the weekend; potential return within 7-10 days"
-      },
-      {
         "player": "Rodri",
         "team": "Manchester City",
         "status": "Recovering",
-        "return": "Long-term absence; not expected until late in the season at the earliest"
+        "return": "Long-term absence — not expected until next season"
+      },
+      {
+        "player": "Ben White",
+        "team": "Arsenal",
+        "status": "Doubtful",
+        "return": "Being assessed ahead of the weekend; fitness test scheduled Saturday"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "FRM Part 1",
+      "exam": "FRM Part 2",
       "topic": "Credit Risk",
-      "question": "A bank estimates the following for a corporate loan: Probability of Default (PD) = 2%, Loss Given Default (LGD) = 45%, and Exposure at Default (EAD) = $10,000,000. The bank also estimates an asset correlation of 12% under the Basel IRB framework. Which of the following best describes the relationship between unexpected loss (UL) and economic capital?",
+      "question": "A risk manager is evaluating a portfolio of corporate bonds using the KMV-Merton structural credit model. The firm's asset value is $500 million, asset volatility is 20%, total liabilities (debt face value) are $300 million, and the risk-free rate is 4%. The time horizon is one year. Which of the following statements best describes the Distance to Default (DD) in this framework?",
       "options": {
-        "A": "Economic capital equals expected loss, as regulators require banks to fully reserve for average credit losses.",
-        "B": "Economic capital is determined by the difference between Value-at-Risk at a chosen confidence level and expected loss, covering tail credit risk.",
-        "C": "Unexpected loss equals EAD × PD × LGD and is directly used as the regulatory capital charge under Basel III.",
-        "D": "Economic capital and expected loss are equal under a Gaussian copula assumption because diversification eliminates tail risk."
+        "A": "DD measures the number of standard deviations the firm's asset value must fall to reach the default point, calculated as (ln(V/K) + (μ - 0.5σ²)T) / (σ√T), where μ is the risk-free rate under the risk-neutral measure.",
+        "B": "DD is calculated using accounting book values of equity and debt, making it directly observable from financial statements without requiring option pricing theory.",
+        "C": "A higher DD always implies a lower credit spread in the market regardless of the firm's industry, capital structure, or liquidity conditions.",
+        "D": "In the KMV-Merton model, the default point is set equal to the firm's total liabilities, including both short-term and long-term debt at full face value."
       },
-      "correct": "B",
-      "explanation": "Economic capital in credit risk frameworks is sized to cover unexpected losses — defined as the difference between the credit VaR at a supervisory confidence level (e.g., 99.9% under Basel IRB) and the expected loss (EL = PD × LGD × EAD). Expected losses are covered by loan loss provisions and pricing, not capital. Unexpected loss captures tail risk from correlation and concentration, which is precisely what economic capital is designed to absorb. Options A and C confuse EL with capital, and D incorrectly implies diversification eliminates tail credit risk."
+      "correct": "A",
+      "explanation": "In the KMV-Merton structural model, Distance to Default measures how many standard deviations of asset value change separate the firm from insolvency. The formula ln(V/K) + (μ - 0.5σ²)T, divided by σ√T, reflects the drift-adjusted log-normal process governing asset value. Option B is incorrect because the model requires unobservable asset values derived through option pricing (equity as a call on assets). Option C is false because credit spreads also incorporate liquidity and market risk premia. Option D is incorrect — KMV specifically sets the default point at short-term debt plus 50% of long-term debt, not total liabilities, to better reflect near-term default triggers."
     },
     "finance_topic": {
-      "title": "Basis Risk and the Limits of Hedging",
-      "subtitle": "Why hedges are rarely perfect and how residual basis risk can turn risk management into a source of unexpected loss.",
+      "title": "Basis Risk in Fixed Income Hedging",
+      "subtitle": "Why hedging with derivatives doesn't always eliminate risk — and how basis risk can turn a hedge into a source of loss.",
       "paragraphs": [
-        "Basis risk arises when the price of the instrument used to hedge does not move in perfect lockstep with the underlying exposure being hedged. In theory, a hedge eliminates price risk; in practice, the hedge and the hedged item diverge due to differences in tenor, credit quality, liquidity, geographic location, or contractual specification. This divergence — the 'basis' — means that even a well-constructed hedge leaves residual risk on the books. For example, a jet fuel consumer hedging with crude oil futures faces commodity basis risk because jet fuel crack spreads can widen independently of crude prices.",
-        "The 2008 financial crisis provided a stark real-world lesson in basis risk. Many institutions hedged mortgage-backed security (MBS) exposure using ABX index credit default swaps. When MBS markets froze and ABX spreads widened dramatically but not uniformly across tranches and vintages, the hedges failed to offset losses precisely — exposing firms to substantial basis risk losses even when their directional view was correct. Similarly, fixed-income portfolio managers who hedge interest rate duration with Treasury futures face basis risk when corporate or agency spreads move independently of the risk-free rate.",
-        "For risk managers and investors, basis risk demands explicit measurement rather than the assumption that a hedge is equivalent to a full offset. Under IFRS 9 and ASC 815 hedge accounting rules, hedge effectiveness must be demonstrated quantitatively, and significant basis risk can disqualify a relationship from hedge accounting treatment, creating P&L volatility. Practitioners should decompose total risk into hedged and residual (basis) components, stress-test hedges under scenarios where correlations break down, and size hedge ratios dynamically rather than assuming a static one-to-one offset."
+        "Basis risk arises when the price movements of a hedging instrument and the underlying exposure being hedged do not move in perfect lockstep. In fixed income markets, basis is typically defined as the difference between the spot price of the asset being hedged (e.g., a corporate bond) and the futures or swap price used to offset that exposure. Even when two instruments are economically similar, differences in credit quality, maturity, coupon structure, liquidity, and repo rates mean that the hedge will rarely be perfect. The residual risk — the basis — can fluctuate materially, particularly during periods of market stress.",
+        "A classic real-world example occurred during the 2008 financial crisis, when traders who were long mortgage-backed securities (MBS) and short Treasury futures as a hedge suffered devastating losses not from their directional interest rate view, but from the dramatic widening of the MBS-Treasury basis. What appeared to be a rates hedge was in fact a leveraged bet on credit and liquidity spreads remaining stable. Similarly, in 2020, the basis between on-the-run and off-the-run Treasuries blew out as hedge funds facing margin calls were forced to unwind relative value trades, causing the Federal Reserve to intervene with emergency repo operations.",
+        "For risk managers and portfolio managers, basis risk must be explicitly modeled, stressed, and allocated capital against — it cannot simply be ignored because a hedge is 'in place.' Duration-matched hedges using liquid futures (e.g., 10-year Treasury futures against an investment-grade corporate bond portfolio) still leave the manager exposed to credit spread widening, liquidity deterioration, and curve shape changes. Best practice involves decomposing total P&L into rate hedge effectiveness, spread carry, and realized basis change, so that the true sources of risk are transparent to senior management and risk committees."
       ],
       "key_takeaways": [
-        "Basis risk is the residual risk remaining after hedging, arising from imperfect correlation between the hedge instrument and the underlying exposure.",
-        "Real-world basis risk events — such as the ABX hedge failures in 2008 — demonstrate that correlation assumptions embedded in hedge ratios can break down precisely when protection is most needed.",
-        "Effective risk management requires measuring, monitoring, and stress-testing basis risk separately, not treating a hedge as a complete elimination of exposure."
+        "Basis risk is the residual risk remaining after a hedge is applied — it reflects the imperfect correlation between the hedging instrument and the underlying exposure.",
+        "Basis can widen dramatically during market stress (e.g., 2008 MBS-Treasury basis, 2020 UST on/off-the-run) precisely when hedges are most needed, potentially amplifying rather than dampening losses.",
+        "Effective risk management requires explicitly measuring, reporting, and stress-testing basis risk as a standalone risk factor — not treating a hedged position as risk-free."
       ]
     },
     "japanese": {
       "word": "約束",
       "reading": "yakusoku",
-      "meaning": "promise; appointment; agreement",
+      "meaning": "promise, appointment, commitment",
       "part_of_speech": "noun",
-      "example_jp": "明日の三時に会う約束があります。",
-      "example_romaji": "Ashita no sanji ni au yakusoku ga arimasu.",
-      "example_en": "I have a promise (appointment) to meet at three o'clock tomorrow.",
-      "grammar_point": "〜があります (there is / I have)",
-      "grammar_explanation": "〜があります is used to express the existence of something or that someone possesses something non-living, including abstract things like appointments or plans. Here, 約束があります means 'I have a promise/commitment,' treating the agreement as something that exists in your schedule.",
-      "memory_tip": "Think of 'yaku' sounding like 'lock' — a promise LOCKS (yaku) you into something, and 'soku' sounds like 'sock' — you've got a sock full of commitments you can't escape!"
+      "example_jp": "友達と明日の三時に会う約束をしました。",
+      "example_romaji": "Tomodachi to ashita no sanji ni au yakusoku wo shimashita.",
+      "example_en": "I made a promise to meet my friend at 3 o'clock tomorrow.",
+      "grammar_point": "〜をする (noun + をする)",
+      "grammar_explanation": "In Japanese, many action nouns (like 約束, 勉強, 電話) are made into verbs by adding をする (wo suru), meaning 'to do [noun].' This is a highly productive pattern — 約束をする means 'to make a promise,' 勉強をする means 'to study,' and so on.",
+      "memory_tip": "Think of 'yaku' sounding like 'yak' — a yak always keeps its promises to carry your luggage up the mountain. 約束 = a reliable, committed yak!"
     },
     "ai_strategy": {
-      "headline": "AI Agents Are Beginning to Automate Entire Financial Workflows End-to-End",
-      "summary": "Agentic AI systems — where large language models autonomously plan, use tools, and execute multi-step tasks — are moving from research demos into production pilots at major banks and asset managers. Firms including JPMorgan, BlackRock, and several European investment banks are deploying agent frameworks to automate workflows such as earnings analysis, regulatory report drafting, and credit memo generation, reducing analyst time on structured tasks by an estimated 30–60%. Unlike copilots that assist humans, agents can retrieve live data, run code, query databases, and produce draft outputs with minimal human intervention, raising both productivity and new model governance challenges. Risk managers are now grappling with how to audit, validate, and set confidence thresholds for decisions partially delegated to AI agents.",
+      "headline": "AI Agents Are Automating Financial Research Workflows at Scale",
+      "summary": "A new generation of autonomous AI agents — systems that can plan multi-step tasks, use tools like web search and code execution, and self-correct — is beginning to reshape how buy-side and sell-side firms conduct financial research. Firms including Bloomberg, Morgan Stanley, and several quant hedge funds are deploying agentic AI pipelines that can ingest earnings transcripts, run DCF sensitivity analyses, screen news sentiment, and draft preliminary research memos with minimal human intervention. Unlike simple chatbots, these agents can maintain context over long workflows, call external APIs for live data, and iterate on outputs based on structured feedback. The near-term implication is not mass replacement of analysts, but a dramatic compression of the time required to produce first-draft research, shifting analyst value-add toward judgment, client relationships, and creative hypothesis generation.",
       "concepts": [
         {
           "term": "Agentic AI",
-          "definition": "An AI system that autonomously breaks down a complex goal into sub-tasks, selects tools (web search, code execution, database queries), and iterates toward a result without step-by-step human instruction — think of it as an AI analyst that can run its own research process."
+          "definition": "AI systems capable of autonomously executing multi-step tasks by planning, using tools (search, calculators, code), and self-correcting — going far beyond single-turn question answering. In finance, this means AI that can run an end-to-end earnings analysis workflow without step-by-step human direction."
         },
         {
           "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where an AI model fetches relevant, up-to-date documents or data from an external source before generating a response, allowing financial AI tools to cite current filings, market data, or internal research rather than relying solely on static training data."
+          "definition": "A technique where an AI model retrieves relevant documents from a live database before generating a response, grounding its output in current, specific information rather than relying solely on training data. Financial applications include pulling live filings, analyst reports, or market data to inform generated summaries."
         },
         {
-          "term": "Model Governance",
-          "definition": "The policies, validation procedures, and audit trails that ensure AI models used in financial decisions are accurate, explainable, fair, and compliant — the AI equivalent of model risk management frameworks already required by regulators like the Fed's SR 11-7 guidance."
+          "term": "Fine-Tuning",
+          "definition": "The process of further training a pre-built foundation AI model on domain-specific data (e.g., financial disclosures, credit agreements, earnings calls) so that its outputs are better calibrated to specialized professional vocabulary, reasoning patterns, and regulatory nuance."
         }
       ],
-      "career_insight": "Finance professionals who understand how to design, prompt, and critically evaluate agentic AI outputs are becoming significantly more productive than those who use AI only as a search tool. The highest-value skill in 2025 is not coding per se, but 'AI workflow design' — knowing how to decompose a financial problem (credit analysis, risk reporting, portfolio construction) into steps an AI agent can execute reliably, and knowing when to override it. Roles in model risk management, compliance, and quantitative research are expanding to include AI validation as a core responsibility."
+      "career_insight": "Finance professionals who understand how to design, prompt, and critically evaluate AI agent workflows — rather than just consume their outputs — will command a significant premium in the next hiring cycle. The most durable skills are financial judgment (knowing when AI output is wrong), structured problem decomposition (breaking complex analyses into agent-ready tasks), and data literacy (understanding what training data and retrieval systems underpin the tools being used)."
     },
     "error": false,
-    "market_sentiment": "Global equity markets are navigating a complex macro backdrop as sticky services inflation in the US tempers expectations for Fed rate cuts, with fed funds futures now pricing fewer than two cuts for 2025 — a material repricing from earlier in the year. The dollar remains bid against G10 peers, adding headwinds to emerging market assets and multinational earnings, while credit spreads have widened modestly in high yield as refinancing concerns resurface for lower-rated issuers. Commodities are in focus as Brent crude holds above the $80 handle amid OPEC+ supply discipline, though demand signals from China remain ambiguous, keeping energy equities caught between supply support and demand uncertainty."
+    "market_sentiment": "Risk appetite has turned cautiously defensive into the week as investors digest a resilient but cooling U.S. labor market alongside persistent uncertainty over the Fed's terminal rate path, with fed funds futures now pricing fewer than two cuts through year-end. The dollar has firmed modestly on relative growth outperformance versus Europe, where weak German industrial data continues to weigh on EUR/USD, while commodity markets are watching a tightening in Middle East shipping risk premia that is nudging Brent back toward the $85 handle. Credit spreads have widened marginally at the IG index level — not a stress signal in isolation, but worth monitoring given elevated all-in yields have begun to attract real money rotation out of equities and into short-duration fixed income."
   }
 }
