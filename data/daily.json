@@ -1,30 +1,23 @@
 {
-  "generated_at": "5:03 PM UTC",
-  "date": "Saturday, December 26, 2026",
+  "generated_at": "5:35 PM UTC",
+  "date": "Sunday, December 27, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
     "temp_f": 46,
-    "feels_like_f": 46,
-    "high_f": 48,
+    "feels_like_f": 43,
+    "high_f": 47,
     "low_f": 44,
-    "description": "Overcast Clouds",
+    "description": "Broken Clouds",
     "icon": "☁️",
-    "humidity": 43,
-    "wind_mph": 3,
+    "humidity": 59,
+    "wind_mph": 5,
     "forecast": [
-      {
-        "day": "Sun",
-        "icon": "☁️",
-        "high": 35,
-        "low": 35,
-        "description": "Overcast Clouds"
-      },
       {
         "day": "Mon",
         "icon": "⛅",
-        "high": 36,
-        "low": 36,
+        "high": 34,
+        "low": 34,
         "description": "Scattered Clouds"
       },
       {
@@ -32,6 +25,13 @@
         "icon": "☀️",
         "high": 30,
         "low": 30,
+        "description": "Clear Sky"
+      },
+      {
+        "day": "Wed",
+        "icon": "☀️",
+        "high": 31,
+        "low": 31,
         "description": "Clear Sky"
       }
     ]
@@ -87,10 +87,10 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 49393.28,
-        "change": -121.25,
-        "change_pct": -0.24,
-        "up": false,
+        "price": 49941.53,
+        "change": 548.21,
+        "change_pct": 1.11,
+        "up": true,
         "is_crypto": true,
         "error": false
       },
@@ -98,9 +98,9 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1578.96,
-        "change": 2.14,
-        "change_pct": 0.14,
+        "price": 1598.27,
+        "change": 19.59,
+        "change_pct": 1.24,
         "up": true,
         "is_crypto": true,
         "error": false
@@ -111,67 +111,67 @@
     "error": false,
     "articles": [
       {
-        "title": "Christmas Day Reveal – The Warhound Titan, now in plastic - Warhammer Community",
-        "source": "Warhammer-community.com",
-        "url": "https://www.warhammer-community.com/articles/lhed7nqy/christmas-day-reveal-the-warhound-titan-now-in-plastic",
-        "description": "See the largest plastic Warhammer miniature ever.",
-        "published": "12:01 PM UTC",
+        "title": "JPMorgan Wouldn't Pay a Widow the $331 a Month From Her Late Husband's Pension. She Fought for 13 Years. Then Two Strangers Read About Her and Sent a Check for the Whole $53,000 - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/personal-finance/2026/12/26/jpmorgan-wouldnt-pay-a-widow-the-331-a-month-from-her-late-husbands-pension-she-fought-for-13-years-then-two-strangers-read-about-her-and-sent-a-check-for-the-whole-53000/",
+        "description": "Elaine Silverberg's husband died at 43, and the bank said no survivor benefit existed. Her case turned on a 1984 law, a missing signature, and one date that may decide whether your own spouse's pensio",
+        "published": "2:08 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says - Business Insider",
-        "source": "Google News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFBRaGl1TzhjVHNVWC1reDZTLXdUSUJ1TnhBU1p0UzFJMkNLQWpEMTdLakhrWWNRak1PSXJKV0psVkxkZ2MxS0d3YnNnUld2Y2VZSkFTRHlNaG5rQ3ZYVVZHdkV2UUlnR1NLeWxiMGVSb2IwbVFVUVBYRjMybW9ldTc2R19VamhPcE5LRWQ5S1kzVlNfUTFqdTF4TXNmdw?oc=5",
-        "description": "",
-        "published": "11:23 AM UTC",
+        "title": "A woman traded a life in corporate tech for an off-grid tiny house without a refrigerator or a bathroom - Business Insider",
+        "source": "Business Insider",
+        "url": "https://www.businessinsider.com/woman-tiny-home-maine-no-refrigerator-bathroom-2026-12#article",
+        "description": "Bree Hansteen lives in the woods in a tiny house. It's under 150 square feet and has an open-concept design.",
+        "published": "1:23 PM UTC",
         "category": "Business"
       },
       {
-        "title": "How Kalshi and Polymarket are losing the fight over whether they’re ‘trading’ or ‘gambling’ - CNN",
+        "title": "Final Fantasy 7 Rebirth's New Path Tracing Mod Is Incredible - Digital Foundry",
+        "source": "Digitalfoundry.net",
+        "url": "https://www.digitalfoundry.net/features/final-fantasy-7-rebirths-new-path-tracing-mod-is-incredible",
+        "description": "A wakeup call for Square Enix?",
+        "published": "3:00 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "12 James Bond Car Gadgets From Across Generations Of Film, Ranked From Most To Least Realistic - Jalopnik",
+        "source": "Jalopnik",
+        "url": "https://www.jalopnik.com/2352727/james-bond-car-gadgets-across-generations-actors-film-most-to-least-realistic/",
+        "description": "Many iconic James Bond car gadgets have proven less unrealistic over the years. Others, like a submarine car or one that turns invisible, are still ridiculous.",
+        "published": "1:45 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "Xbox Countdown Sale 2026: Games at their lowest-ever price - TrueAchievements",
+        "source": "TrueAchievements",
+        "url": "https://www.trueachievements.com/news/xbox-countdown-sale-2026-games-at-their-lowest-ever-price",
+        "description": "This year's Xbox Countdown Sale is huge, and to help find the best bargains, we've listed all the games on sale at their lowest-ever price.",
+        "published": "1:40 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "Two crowd crushes at Christmas events in Nigeria leave dozens dead - CNN",
         "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/25/business/prediction-markets-gambling-trading-debate",
-        "description": "Are prediction sites like Kalshi and Polymarket financial trading platforms, or are they exploiting a loophole to offer gambling by another name?",
-        "published": "10:00 AM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "Android phones can now share photos with a simple tap - Fox News",
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/tech/android-phones-share-photos-simple-tap",
-        "description": "Google's Android Tap to Share lets you send photos in Google Photos by tapping two phones together, but an unlocked phone could trigger a request.",
-        "published": "12:28 PM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "Mario Party Trinity Combines The First 3 Mario Party Games Into One, And It’s Incredible - Steam Deck HQ",
-        "source": "Google News",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1VZdDVWTGZQQ2NHNGxDcDVSNjJqM1JiZWd1V05tNFZIdHkzYXh2MGd6NjZ2azc2OEE4c0J6dmF5R2QyX1BURWdvTkJlRjVpa1RWRl9TVlRNODNGOElJcVlyeXhXZXRyNEJ0OS15SHlldGhYOC1wbi02RWZaUlJLSlc5dFBmZw?oc=5",
-        "description": "",
-        "published": "11:21 AM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "Leaked Pokemon Winds & Waves battle gameplay surfaces on Christmas Day - My Nintendo News",
-        "source": "My Nintendo News",
-        "url": "https://mynintendonews.com/2026/12/25/leaked-pokemon-winds-waves-battle-gameplay-surface-on-christmas/",
-        "description": "To celebrate the fact that it is now finally Christmas Day, Pokemon leak station Centro Leaks has shared some Pokemon Winds & Waves battle gameplay. The previously unreleased footage shows an…",
-        "published": "10:21 AM UTC",
-        "category": "Technology"
-      },
-      {
-        "title": "Trump's Christmas Eve calls with kids take unexpected turns: ‘Nobody plays games with us' - NBC4 Washington",
-        "source": "NBC4 Washington",
-        "url": "https://www.nbcwashington.com/news/national-international/trump-christmas-eve-calls-kids-service-members/4200011/",
-        "description": "President Donald Trump spent part of his Christmas Eve speaking with children and military members.",
-        "published": "12:08 PM UTC",
+        "url": "https://www.cnn.com/2026/12/26/africa/nigeria-christmas-crowd-crush-intl",
+        "description": "At least 39 people have been killed in crowd crushes at Christmas gatherings in Nigeria in the past two days, local authorities said.",
+        "published": "4:05 PM UTC",
         "category": "General"
       },
       {
-        "title": "Trump faces latest deadline in Canada trade war - Politico",
+        "title": "'It’s a dire situation right now': Raman's Hollywood challenge - Politico",
         "source": "Politico",
-        "url": "https://www.politico.com/news/2026/12/25/trump-faces-latest-deadline-in-canada-trade-war-01227124",
-        "description": "Washington and Ottawa have been negotiating a new deal for months, but have yet to resolve some core differences.",
-        "published": "12:00 PM UTC",
+        "url": "https://www.politico.com/news/2026/12/26/raman-mayor-hollywood-01228081",
+        "description": "Nithya Raman made reinvigorating Hollywood a focus of her campaign for Los Angeles mayor. It’s unclear how much difference she can make.",
+        "published": "4:00 PM UTC",
+        "category": "General"
+      },
+      {
+        "title": "Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers - WSJ",
+        "source": "The Wall Street Journal",
+        "url": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
+        "description": "",
+        "published": "3:00 PM UTC",
         "category": "General"
       }
     ]
@@ -182,9 +182,9 @@
       {
         "home": "Aston Villa",
         "away": "Leeds United",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 2,
+        "away_score": 0,
+        "status": "FINISHED",
         "time": "12:30 PM UTC",
         "date": "Dec 26",
         "highlighted": false
@@ -192,9 +192,9 @@
       {
         "home": "Everton",
         "away": "Sunderland",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 0,
+        "away_score": 2,
+        "status": "FINISHED",
         "time": "3:00 PM UTC",
         "date": "Dec 26",
         "highlighted": false
@@ -202,9 +202,9 @@
       {
         "home": "Fulham",
         "away": "Brighton Hove",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 0,
+        "away_score": 4,
+        "status": "FINISHED",
         "time": "3:00 PM UTC",
         "date": "Dec 26",
         "highlighted": false
@@ -212,9 +212,9 @@
       {
         "home": "Tottenham",
         "away": "Bournemouth",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 1,
+        "away_score": 0,
+        "status": "FINISHED",
         "time": "3:00 PM UTC",
         "date": "Dec 26",
         "highlighted": false
@@ -222,9 +222,9 @@
       {
         "home": "Ipswich Town",
         "away": "Brentford",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 0,
+        "away_score": 0,
+        "status": "FINISHED",
         "time": "3:00 PM UTC",
         "date": "Dec 26",
         "highlighted": false
@@ -232,9 +232,9 @@
       {
         "home": "Hull City",
         "away": "Liverpool",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 1,
+        "away_score": 1,
+        "status": "FINISHED",
         "time": "5:30 PM UTC",
         "date": "Dec 26",
         "highlighted": false
@@ -242,9 +242,9 @@
       {
         "home": "Newcastle",
         "away": "Man City",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 1,
+        "away_score": 2,
+        "status": "FINISHED",
         "time": "8:00 PM UTC",
         "date": "Dec 26",
         "highlighted": false
@@ -252,9 +252,9 @@
       {
         "home": "Coventry City",
         "away": "Chelsea",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 1,
+        "away_score": 3,
+        "status": "FINISHED",
         "time": "2:00 PM UTC",
         "date": "Dec 27",
         "highlighted": false
@@ -262,9 +262,9 @@
       {
         "home": "Man United",
         "away": "Nottingham",
-        "home_score": null,
-        "away_score": null,
-        "status": "TIMED",
+        "home_score": 0,
+        "away_score": 0,
+        "status": "PAUSED",
         "time": "4:30 PM UTC",
         "date": "Dec 27",
         "highlighted": false
@@ -294,6 +294,17 @@
       },
       {
         "position": 2,
+        "team": "Man City",
+        "played": 17,
+        "won": 10,
+        "drawn": 4,
+        "lost": 3,
+        "gd": 12,
+        "points": 34,
+        "highlighted": false
+      },
+      {
+        "position": 3,
         "team": "Brighton Hove",
         "played": 17,
         "won": 10,
@@ -304,25 +315,14 @@
         "highlighted": false
       },
       {
-        "position": 3,
-        "team": "Man City",
-        "played": 16,
-        "won": 9,
-        "drawn": 4,
-        "lost": 3,
-        "gd": 11,
-        "points": 31,
-        "highlighted": false
-      },
-      {
         "position": 4,
         "team": "Liverpool",
-        "played": 16,
+        "played": 17,
         "won": 8,
-        "drawn": 5,
+        "drawn": 6,
         "lost": 3,
         "gd": 7,
-        "points": 29,
+        "points": 30,
         "highlighted": false
       },
       {
@@ -352,108 +352,108 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Manchester United Reignite Interest in Sporting CP Midfielder Viktor Gyökeres",
-        "summary": "United's new footballing leadership is understood to have held preliminary talks with Sporting's representatives over a potential summer move for the prolific Swedish striker, with a fee in the region of £80–90 million being discussed. Gyökeres has been in exceptional form in the Primeira Liga, drawing interest from across Europe's top clubs.",
+        "headline": "Arsenal Eye Bundesliga Midfielder as Long-Term Thomas Partey Replacement",
+        "summary": "Arsenal's recruitment team has reportedly held preliminary discussions with representatives of a highly-rated Bundesliga midfielder as the club plans for the long-term succession of Thomas Partey, whose contract expires at the end of the season. Mikel Arteta is prioritizing a high-energy, ball-winning profile that fits his pressing system.",
+        "clubs": [
+          "Arsenal",
+          "Bayer Leverkusen"
+        ]
+      },
+      {
+        "headline": "Manchester United in Advanced Talks for Sporting CP Striker",
+        "summary": "Manchester United are understood to be in advanced discussions over a move for Sporting CP's prolific striker, with the Red Devils keen to add a proven goal-scorer following a disappointing return from their current attacking options. A fee in the region of £60 million is being discussed, though Sporting are holding firm on their valuation.",
         "clubs": [
           "Manchester United",
           "Sporting CP"
         ]
-      },
-      {
-        "headline": "Chelsea Close to Agreeing Loan Extension for Ian Maatsen Amid Aston Villa Competition",
-        "summary": "Chelsea are exploring options for left-back Ian Maatsen as his long-term future at Stamford Bridge remains unclear, with Aston Villa reportedly pushing to make a permanent move this summer after benefiting from his loan spell. Chelsea value the Dutch international at around £35 million but face a decision complicated by their crowded defensive squad.",
-        "clubs": [
-          "Chelsea",
-          "Aston Villa"
-        ]
       }
     ],
     "match_preview": {
-      "home": "Arsenal",
+      "home": "Liverpool",
       "away": "Manchester City",
       "date": "Sunday, 4:30 PM GMT",
-      "preview": "The title race storyline delivers its marquee fixture as Arsenal host Manchester City at the Emirates in what could prove a defining moment in the Premier League season. Arsenal arrive on the back of four consecutive league wins and will look to press their home advantage with Saka and Martinelli exploiting City's known vulnerability to direct, high-tempo pressing — a tactic that yielded dividends when these sides met earlier in the campaign. City, however, have found momentum at precisely the right moment with Haaland returning to something close to his best, and Pep Guardiola's ability to solve tactical puzzles in big matches makes this matchup as genuinely unpredictable as any in English football.",
+      "preview": "The standout fixture of the Premier League weekend pits title-chasing Liverpool against a Manchester City side desperate to close the gap at the top of the table — a loss here would leave Pep Guardiola's men with a mountain to climb. Liverpool arrive in exceptional home form, unbeaten at Anfield in the league this season, while City have shown signs of recapturing their best football after a turbulent run through autumn. The tactical battle between Slot's high-intensity press and City's positional play promises to be compelling, with the midfield duel likely to decide the contest.",
       "key_players": [
-        "Bukayo Saka",
+        "Mohamed Salah",
         "Erling Haaland",
-        "Martin Ødegaard"
+        "Alexis Mac Allister"
       ]
     },
     "injury_news": [
       {
-        "player": "Rodri",
-        "team": "Manchester City",
-        "status": "Recovering",
-        "return": "Long-term absence — not expected until next season"
+        "player": "Trent Alexander-Arnold",
+        "team": "Liverpool",
+        "status": "Doubtful",
+        "return": "Being assessed ahead of the weekend; could feature from the bench"
       },
       {
-        "player": "Ben White",
-        "team": "Arsenal",
-        "status": "Doubtful",
-        "return": "Being assessed ahead of the weekend; fitness test scheduled Saturday"
+        "player": "Kevin De Bruyne",
+        "team": "Manchester City",
+        "status": "Recovering",
+        "return": "Expected to return to full training within 10 days; likely to miss Sunday's fixture"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "FRM Part 2",
-      "topic": "Credit Risk",
-      "question": "A risk manager is evaluating a portfolio of corporate bonds using the KMV-Merton structural credit model. The firm's asset value is $500 million, asset volatility is 20%, total liabilities (debt face value) are $300 million, and the risk-free rate is 4%. The time horizon is one year. Which of the following statements best describes the Distance to Default (DD) in this framework?",
+      "exam": "CFA Level 1",
+      "topic": "Fixed Income",
+      "question": "A bond with a 6% annual coupon, 10 years to maturity, and a par value of $1,000 is priced at $950. If market interest rates rise by 50 basis points, which of the following best describes the relationship between the bond's price sensitivity and its duration?",
       "options": {
-        "A": "DD measures the number of standard deviations the firm's asset value must fall to reach the default point, calculated as (ln(V/K) + (μ - 0.5σ²)T) / (σ√T), where μ is the risk-free rate under the risk-neutral measure.",
-        "B": "DD is calculated using accounting book values of equity and debt, making it directly observable from financial statements without requiring option pricing theory.",
-        "C": "A higher DD always implies a lower credit spread in the market regardless of the firm's industry, capital structure, or liquidity conditions.",
-        "D": "In the KMV-Merton model, the default point is set equal to the firm's total liabilities, including both short-term and long-term debt at full face value."
+        "A": "A bond with higher convexity will experience a larger price decline than predicted by duration alone when rates rise.",
+        "B": "Duration provides a linear approximation of price change; the actual price decline will be slightly less than duration predicts due to positive convexity.",
+        "C": "Modified duration exactly predicts the bond's price change for any size interest rate movement.",
+        "D": "A discount bond always has lower duration than a par bond with the same maturity and coupon."
       },
-      "correct": "A",
-      "explanation": "In the KMV-Merton structural model, Distance to Default measures how many standard deviations of asset value change separate the firm from insolvency. The formula ln(V/K) + (μ - 0.5σ²)T, divided by σ√T, reflects the drift-adjusted log-normal process governing asset value. Option B is incorrect because the model requires unobservable asset values derived through option pricing (equity as a call on assets). Option C is false because credit spreads also incorporate liquidity and market risk premia. Option D is incorrect — KMV specifically sets the default point at short-term debt plus 50% of long-term debt, not total liabilities, to better reflect near-term default triggers."
+      "correct": "B",
+      "explanation": "Duration is a first-order (linear) approximation of a bond's price sensitivity to interest rate changes. Because option-free bonds exhibit positive convexity, the actual price-yield relationship is curved, meaning the true price decline for a rate increase is slightly less than what duration alone predicts. Convexity captures this second-order effect. Option A is incorrect because positive convexity benefits the bondholder in both rising and falling rate environments. Option D is incorrect because a discount bond with the same coupon and maturity as a par bond will generally have a slightly higher duration, as more of its cash flows are weighted toward later periods relative to its current price."
     },
     "finance_topic": {
-      "title": "Basis Risk in Fixed Income Hedging",
-      "subtitle": "Why hedging with derivatives doesn't always eliminate risk — and how basis risk can turn a hedge into a source of loss.",
+      "title": "Duration Gap and Bank Balance Sheet Risk",
+      "subtitle": "How mismatches between asset and liability durations expose banks to interest rate risk — and why it matters more than ever.",
       "paragraphs": [
-        "Basis risk arises when the price movements of a hedging instrument and the underlying exposure being hedged do not move in perfect lockstep. In fixed income markets, basis is typically defined as the difference between the spot price of the asset being hedged (e.g., a corporate bond) and the futures or swap price used to offset that exposure. Even when two instruments are economically similar, differences in credit quality, maturity, coupon structure, liquidity, and repo rates mean that the hedge will rarely be perfect. The residual risk — the basis — can fluctuate materially, particularly during periods of market stress.",
-        "A classic real-world example occurred during the 2008 financial crisis, when traders who were long mortgage-backed securities (MBS) and short Treasury futures as a hedge suffered devastating losses not from their directional interest rate view, but from the dramatic widening of the MBS-Treasury basis. What appeared to be a rates hedge was in fact a leveraged bet on credit and liquidity spreads remaining stable. Similarly, in 2020, the basis between on-the-run and off-the-run Treasuries blew out as hedge funds facing margin calls were forced to unwind relative value trades, causing the Federal Reserve to intervene with emergency repo operations.",
-        "For risk managers and portfolio managers, basis risk must be explicitly modeled, stressed, and allocated capital against — it cannot simply be ignored because a hedge is 'in place.' Duration-matched hedges using liquid futures (e.g., 10-year Treasury futures against an investment-grade corporate bond portfolio) still leave the manager exposed to credit spread widening, liquidity deterioration, and curve shape changes. Best practice involves decomposing total P&L into rate hedge effectiveness, spread carry, and realized basis change, so that the true sources of risk are transparent to senior management and risk committees."
+        "Duration gap is a measure of a financial institution's net exposure to interest rate risk, calculated as the difference between the weighted average duration of its assets and the weighted average duration of its liabilities, adjusted for the leverage ratio. A positive duration gap means assets are more sensitive to rate changes than liabilities, so when interest rates rise, the economic value of equity — the net present value of assets minus liabilities — declines. This concept sits at the heart of asset-liability management (ALM) for banks, insurers, and pension funds.",
+        "The collapse of Silicon Valley Bank in March 2023 brought duration gap into sharp public focus. SVB had accumulated a large portfolio of long-duration U.S. Treasury and agency mortgage-backed securities funded by short-term, rate-sensitive deposits. When the Federal Reserve raised rates aggressively, the market value of SVB's asset portfolio fell dramatically while deposit costs rose, creating an insurmountable gap in its economic balance sheet. The bank's duration gap was extremely positive — a textbook example of unhedged interest rate risk that proved fatal when depositors fled.",
+        "For investors and risk managers, monitoring duration gap is essential when assessing bank equity, insurance company solvency, and pension fund health. Regulators now place increased emphasis on interest rate risk in the banking book (IRRBB) under Basel guidelines, requiring institutions to report and stress-test their economic value of equity sensitivity. Investors screening bank stocks should examine disclosed IRRBB metrics, the proportion of held-to-maturity versus available-for-sale securities, and hedging disclosures to assess whether unrealized losses pose a solvency or liquidity threat."
       ],
       "key_takeaways": [
-        "Basis risk is the residual risk remaining after a hedge is applied — it reflects the imperfect correlation between the hedging instrument and the underlying exposure.",
-        "Basis can widen dramatically during market stress (e.g., 2008 MBS-Treasury basis, 2020 UST on/off-the-run) precisely when hedges are most needed, potentially amplifying rather than dampening losses.",
-        "Effective risk management requires explicitly measuring, reporting, and stress-testing basis risk as a standalone risk factor — not treating a hedged position as risk-free."
+        "Duration gap measures the mismatch between asset and liability durations; a large positive gap signals vulnerability to rising interest rates.",
+        "The SVB collapse is a modern case study in what happens when duration gap risk goes unhedged in a rapidly rising rate environment.",
+        "Investors should scrutinize bank IRRBB disclosures, unrealized loss positions in held-to-maturity portfolios, and hedging strategies as part of credit and equity analysis."
       ]
     },
     "japanese": {
-      "word": "約束",
-      "reading": "yakusoku",
-      "meaning": "promise, appointment, commitment",
+      "word": "貯金",
+      "reading": "chokin",
+      "meaning": "savings; money saved in a bank",
       "part_of_speech": "noun",
-      "example_jp": "友達と明日の三時に会う約束をしました。",
-      "example_romaji": "Tomodachi to ashita no sanji ni au yakusoku wo shimashita.",
-      "example_en": "I made a promise to meet my friend at 3 o'clock tomorrow.",
-      "grammar_point": "〜をする (noun + をする)",
-      "grammar_explanation": "In Japanese, many action nouns (like 約束, 勉強, 電話) are made into verbs by adding をする (wo suru), meaning 'to do [noun].' This is a highly productive pattern — 約束をする means 'to make a promise,' 勉強をする means 'to study,' and so on.",
-      "memory_tip": "Think of 'yaku' sounding like 'yak' — a yak always keeps its promises to carry your luggage up the mountain. 約束 = a reliable, committed yak!"
+      "example_jp": "毎月、給料の一部を貯金しています。",
+      "example_romaji": "Maitsuki, kyuuryou no ichibu wo chokin shite imasu.",
+      "example_en": "Every month, I save part of my salary.",
+      "grammar_point": "〜ています (ongoing action/habitual state)",
+      "grammar_explanation": "The pattern 〜ています (te-form of a verb + います) expresses either an action currently in progress or a habitual/recurring action. Here, 貯金しています means 'I am in the habit of saving,' indicating a regular practice rather than something happening right this moment.",
+      "memory_tip": "Think of 'chokin' as 'choking' your spending — you hold back your money and store it safely. The kanji 貯 (store/save) even looks like a piggy bank shelf!"
     },
     "ai_strategy": {
-      "headline": "AI Agents Are Automating Financial Research Workflows at Scale",
-      "summary": "A new generation of autonomous AI agents — systems that can plan multi-step tasks, use tools like web search and code execution, and self-correct — is beginning to reshape how buy-side and sell-side firms conduct financial research. Firms including Bloomberg, Morgan Stanley, and several quant hedge funds are deploying agentic AI pipelines that can ingest earnings transcripts, run DCF sensitivity analyses, screen news sentiment, and draft preliminary research memos with minimal human intervention. Unlike simple chatbots, these agents can maintain context over long workflows, call external APIs for live data, and iterate on outputs based on structured feedback. The near-term implication is not mass replacement of analysts, but a dramatic compression of the time required to produce first-draft research, shifting analyst value-add toward judgment, client relationships, and creative hypothesis generation.",
+      "headline": "AI Agents Are Beginning to Automate Complex Financial Research Workflows",
+      "summary": "A new generation of autonomous AI agents — systems capable of planning, reasoning, and executing multi-step tasks without constant human direction — is beginning to penetrate financial research and risk workflows. Firms including Bloomberg, Morningstar, and several tier-one investment banks have deployed or are piloting agents that can retrieve live data, synthesize earnings transcripts, cross-reference macro indicators, and draft preliminary research memos with minimal analyst input. Unlike simple chatbots, these agents can call external tools, browse structured databases, and iterate on their own outputs. The implication is a compression of the time between raw data arrival and actionable insight, raising both productivity and the bar for what junior analysts are expected to contribute.",
       "concepts": [
         {
           "term": "Agentic AI",
-          "definition": "AI systems capable of autonomously executing multi-step tasks by planning, using tools (search, calculators, code), and self-correcting — going far beyond single-turn question answering. In finance, this means AI that can run an end-to-end earnings analysis workflow without step-by-step human direction."
+          "definition": "AI systems that can autonomously plan and execute sequences of tasks — such as pulling financial data, running calculations, and drafting reports — by chaining together multiple tools and reasoning steps without step-by-step human instruction."
         },
         {
           "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where an AI model retrieves relevant documents from a live database before generating a response, grounding its output in current, specific information rather than relying solely on training data. Financial applications include pulling live filings, analyst reports, or market data to inform generated summaries."
+          "definition": "A technique where an AI model fetches relevant, up-to-date information from external databases or documents before generating a response, reducing hallucinations and grounding outputs in current, firm-specific, or proprietary financial data."
         },
         {
           "term": "Fine-Tuning",
-          "definition": "The process of further training a pre-built foundation AI model on domain-specific data (e.g., financial disclosures, credit agreements, earnings calls) so that its outputs are better calibrated to specialized professional vocabulary, reasoning patterns, and regulatory nuance."
+          "definition": "The process of further training a pre-built large language model on a specialized dataset — such as SEC filings, credit agreements, or historical analyst reports — so the model develops domain-specific expertise relevant to finance or risk functions."
         }
       ],
-      "career_insight": "Finance professionals who understand how to design, prompt, and critically evaluate AI agent workflows — rather than just consume their outputs — will command a significant premium in the next hiring cycle. The most durable skills are financial judgment (knowing when AI output is wrong), structured problem decomposition (breaking complex analyses into agent-ready tasks), and data literacy (understanding what training data and retrieval systems underpin the tools being used)."
+      "career_insight": "Finance professionals who understand how to design, prompt, and critically evaluate AI agent outputs will command a significant advantage over those who treat these tools as black boxes. The most valued skill set is shifting from raw data gathering to 'AI oversight' — knowing when to trust an agent's output, how to structure workflows that leverage AI for speed, and where human judgment remains irreplaceable in investment and risk decisions."
     },
     "error": false,
-    "market_sentiment": "Risk appetite has turned cautiously defensive into the week as investors digest a resilient but cooling U.S. labor market alongside persistent uncertainty over the Fed's terminal rate path, with fed funds futures now pricing fewer than two cuts through year-end. The dollar has firmed modestly on relative growth outperformance versus Europe, where weak German industrial data continues to weigh on EUR/USD, while commodity markets are watching a tightening in Middle East shipping risk premia that is nudging Brent back toward the $85 handle. Credit spreads have widened marginally at the IG index level — not a stress signal in isolation, but worth monitoring given elevated all-in yields have begun to attract real money rotation out of equities and into short-duration fixed income."
+    "market_sentiment": "Global equity markets are navigating a complex cross-current of resilient U.S. labor data and renewed concerns over the trajectory of Federal Reserve rate cuts, with futures markets repricing expectations toward 'higher for longer' once again after a hotter-than-anticipated core services inflation print. Treasury yields have backed up meaningfully at the long end, putting pressure on rate-sensitive sectors including utilities and REITs, while the U.S. dollar is firming against G10 peers and EM currencies — a headwind for commodity exporters and multinational earnings. Risk appetite remains cautious but not panicked; credit spreads are modestly wider on the week, and the VIX has ticked up into the low 20s, suggesting investors are buying protection ahead of a heavy slate of Fed speakers and next week's CPI release."
   }
 }
