@@ -1,38 +1,38 @@
 {
-  "generated_at": "9:46 PM UTC",
-  "date": "Monday, December 28, 2026",
+  "generated_at": "7:19 PM UTC",
+  "date": "Tuesday, December 29, 2026",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 55,
-    "feels_like_f": 53,
-    "high_f": 55,
-    "low_f": 55,
-    "description": "Few Clouds",
-    "icon": "🌤️",
-    "humidity": 44,
-    "wind_mph": 11,
+    "temp_f": 48,
+    "feels_like_f": 44,
+    "high_f": 50,
+    "low_f": 46,
+    "description": "Broken Clouds",
+    "icon": "☁️",
+    "humidity": 64,
+    "wind_mph": 8,
     "forecast": [
-      {
-        "day": "Tue",
-        "icon": "☀️",
-        "high": 32,
-        "low": 32,
-        "description": "Clear Sky"
-      },
       {
         "day": "Wed",
         "icon": "☀️",
-        "high": 30,
-        "low": 30,
+        "high": 31,
+        "low": 31,
         "description": "Clear Sky"
       },
       {
         "day": "Thu",
-        "icon": "🌤️",
+        "icon": "☀️",
         "high": 28,
         "low": 28,
-        "description": "Few Clouds"
+        "description": "Clear Sky"
+      },
+      {
+        "day": "Fri",
+        "icon": "⛅",
+        "high": 30,
+        "low": 30,
+        "description": "Scattered Clouds"
       }
     ]
   },
@@ -43,9 +43,9 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 738.58,
-        "change": -1.65,
-        "change_pct": -0.22,
+        "price": 735.44,
+        "change": -3.14,
+        "change_pct": -0.43,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -54,9 +54,9 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 343.76,
-        "change": -1.91,
-        "change_pct": -0.55,
+        "price": 343.42,
+        "change": -0.34,
+        "change_pct": -0.1,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -65,10 +65,10 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 141.85,
-        "change": 0.02,
-        "change_pct": 0.01,
-        "up": true,
+        "price": 139.79,
+        "change": -2.06,
+        "change_pct": -1.45,
+        "up": false,
         "is_crypto": false,
         "error": false
       },
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 385.83,
-        "change": -7.69,
-        "change_pct": -1.95,
+        "price": 383.87,
+        "change": -1.96,
+        "change_pct": -0.51,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -87,9 +87,9 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 48684.54,
-        "change": -850.43,
-        "change_pct": -1.72,
+        "price": 47926.2,
+        "change": -632.0,
+        "change_pct": -1.3,
         "up": false,
         "is_crypto": true,
         "error": false
@@ -98,9 +98,9 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1558.71,
-        "change": -24.19,
-        "change_pct": -1.53,
+        "price": 1530.93,
+        "change": -15.61,
+        "change_pct": -1.01,
         "up": false,
         "is_crypto": true,
         "error": false
@@ -111,67 +111,75 @@
     "error": false,
     "articles": [
       {
-        "title": "Trump reverses course, says he will not sign chip export bill - Axios",
-        "source": "Axios",
-        "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
-        "description": "Trump didn't say he plans to veto it, either, which means the bill would become law.",
-        "published": "9:49 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "Exclusive | Outrageous shoplifter who stole from same NYC Starbucks three straight days strikes again: video - New York Post",
-        "source": "New York Post",
-        "url": "https://nypost.com/2026/12/27/us-news/shoplifter-who-stole-from-same-nyc-starbucks-3-straight-days-strikes-again-video/",
-        "description": "An outrageously brazen shoplifter who ripped off the same Starbucks in Long Island City three straight days last week struck again Sunday — strolling out with yet another bag of illicit goods.",
-        "published": "7:07 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "Motorcyclist dies after crash on North Side, police say - KSAT",
-        "source": "KSAT San Antonio",
-        "url": "https://www.ksat.com/news/local/2026/12/27/motorcyclist-dies-after-crash-on-north-side-police-say/",
-        "description": "A 61-year-old man died Saturday night after crashing his motorcycle on the North Side, according to San Antonio police.",
-        "published": "6:15 PM UTC",
-        "category": "Business"
-      },
-      {
-        "title": "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch - Forbes",
-        "source": "Forbes",
-        "url": "https://www.forbes.com/sites/davidphelan/2026/12/27/apple-iphone-18-release-date-new-design-report-sheds-light-on-march-2027-launch/",
+        "title": "Coinbase’s Christmas hack rekindles Bitcoin’s security fears - MSN",
+        "source": "msnNOW",
+        "url": "https://www.msn.com/en-us/money/general/ar-AA2ktlfV",
         "description": "",
-        "published": "8:26 PM UTC",
+        "published": "6:55 PM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "Dive bar in southern Minnesota to close as owners assess its future - Bring Me The News",
+        "source": "Bring Me The News",
+        "url": "https://bringmethenews.com/minnesota-lifestyle/dive-bar-in-southern-minnesota-to-close-as-owners-assess-its-future",
+        "description": "",
+        "published": "6:00 PM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "Box Office Christmas: AMC Theatres Had 6.2M+ Admissions, Record Revenue - Deadline",
+        "source": "Deadline",
+        "url": "http://deadline.com/2026/12/box-office-christmas-records-amc-theatres-1237259220/",
+        "description": "AMC established new all-time domestic and global revenue records on each of Christmas Eve, Christmas Day, and the day after Christmas.",
+        "published": "5:45 PM UTC",
+        "category": "Business"
+      },
+      {
+        "title": "Dev Behind Beloved Puzzle Game Says Rogue Steam Version 'Blatantly Exploits My Copyrighted Material' - Kotaku",
+        "source": "Kotaku",
+        "url": "https://kotaku.com/dev-behind-beloved-puzzle-game-says-rogue-steam-version-blatantly-exploits-my-copyrighted-material-2001014201",
+        "description": "The game is not available on any major platforms",
+        "published": "7:21 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "Car Dealer Lists an Iconic Pontiac With Only 7,900 Original Miles, One-Owner Car - autoevolution",
-        "source": "autoevolution",
-        "url": "https://www.autoevolution.com/news/car-dealer-lists-an-iconic-pontiac-with-only-7900-original-miles-one-owner-car-280457.html",
-        "description": "This 1979 Pontiac Trans Am is a true collectible that has always been stored in a climate-controlled facility; it’s entirely original with one exception",
-        "published": "7:44 PM UTC",
+        "title": "LEAKED: First Real Images of the Sony A7S IV! - SonyAlphaRumors",
+        "source": "Google News",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDBENE5PVnZzbmZ3S3U2bHdfMGVScGhHa3ZYanZ1UTNIZDZveE1jMDhJU0ozZDBCWjhJT09UMThEVi1sS2JtQ250bDB0SkJKOXlHYzQ0eHBNNjZpT08yWnozX2FSX3R6OXZEM0d5a0lZcUdvUm9HVUEyQS1mSWFQaV9R?oc=5",
+        "description": "",
+        "published": "5:33 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "This Nintendo Switch 2 third-party publisher is convincing companies to avoid game-key cards - Nintendo Everything",
-        "source": "Nintendoeverything.com",
-        "url": "https://nintendoeverything.com/this-nintendo-switch-2-third-party-publisher-is-convincing-companies-to-avoid-game-key-cards/",
-        "description": "There’s one third-party publisher out there that’s leading the charge when it comes to full Nintendo Switch 2 physical releases and avoiding game-key cards: PM Studios. PM Studios has been supporting ",
-        "published": "7:09 PM UTC",
+        "title": "The Elder Scrolls: A Legacy of Innovation - XBOX Wire",
+        "source": "Xbox.com",
+        "url": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
+        "description": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. A ship arriving",
+        "published": "5:02 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "49ers vs. Chiefs live updates, inactives, where to watch: MVP favorite Brock Purdy without Mike Evans, Deebo Samuel Sr. in Week 16 - Yahoo Sports",
-        "source": "Yahoo Entertainment",
-        "url": "https://sports.yahoo.com/nfl/live/49ers-chiefs-score-live-updates-highlights-stats-week-16-201134561.html",
-        "description": "Brock Purdy and Patrick Mahomes face off in a Week 16 showdown of star quarterbacks.",
-        "published": "10:30 PM UTC",
+        "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history - NPR",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+        "description": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+        "published": "7:34 PM UTC",
         "category": "General"
       },
       {
-        "title": "Cleveland Browns vs. Baltimore Ravens Live Score and Stats - December 27, 2026 Gametracker - CBS Sports",
-        "source": "CBS Sports",
-        "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261227_CLE@BAL/",
-        "description": "Live NFL scores at CBSSports.com. Check out the NFL scoreboard, box scores, expert picks and game recaps.",
-        "published": "10:07 PM UTC",
+        "title": "New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\" - CBS News",
+        "source": "CBS News",
+        "url": "https://www.cbsnews.com/news/new-york-family-killed-crash-wrongfully-accused-son-home/",
+        "description": "Jordy Lopez and his father, mother and older brother were killed when their Honda Accord was rear-ended by a box truck.",
+        "published": "6:56 PM UTC",
+        "category": "General"
+      },
+      {
+        "title": "Exclusive | NYC man claims he was raped inside swanky Equinox steam room just months after judge’s chilling warning - New York Post",
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/28/real-estate/nyc-man-claims-he-was-raped-inside-swanky-equinox-steam-room/",
+        "description": "The alleged attack took place on Nov. 20, 2024, at the fitness chain’s tony Noho location at 0 Bond St.",
+        "published": "6:36 PM UTC",
         "category": "General"
       }
     ]
@@ -179,36 +187,6 @@
   "sports": {
     "error": false,
     "matches": [
-      {
-        "home": "Coventry City",
-        "away": "Chelsea",
-        "home_score": 1,
-        "away_score": 3,
-        "status": "FINISHED",
-        "time": "2:00 PM UTC",
-        "date": "Dec 27",
-        "highlighted": false
-      },
-      {
-        "home": "Man United",
-        "away": "Nottingham",
-        "home_score": 2,
-        "away_score": 0,
-        "status": "FINISHED",
-        "time": "4:30 PM UTC",
-        "date": "Dec 27",
-        "highlighted": false
-      },
-      {
-        "home": "Crystal Palace",
-        "away": "Arsenal",
-        "home_score": 1,
-        "away_score": 1,
-        "status": "FINISHED",
-        "time": "7:00 PM UTC",
-        "date": "Dec 27",
-        "highlighted": false
-      },
       {
         "home": "Hull City",
         "away": "Leeds United",
@@ -237,6 +215,76 @@
         "status": "TIMED",
         "time": "8:15 PM UTC",
         "date": "Dec 29",
+        "highlighted": false
+      },
+      {
+        "home": "Fulham",
+        "away": "Arsenal",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "7:30 PM UTC",
+        "date": "Dec 30",
+        "highlighted": false
+      },
+      {
+        "home": "Coventry City",
+        "away": "Brentford",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "7:30 PM UTC",
+        "date": "Dec 30",
+        "highlighted": false
+      },
+      {
+        "home": "Newcastle",
+        "away": "Nottingham",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "7:30 PM UTC",
+        "date": "Dec 30",
+        "highlighted": false
+      },
+      {
+        "home": "Man United",
+        "away": "Sunderland",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "7:30 PM UTC",
+        "date": "Dec 30",
+        "highlighted": false
+      },
+      {
+        "home": "Crystal Palace",
+        "away": "Bournemouth",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "7:30 PM UTC",
+        "date": "Dec 30",
+        "highlighted": false
+      },
+      {
+        "home": "Aston Villa",
+        "away": "Liverpool",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "8:15 PM UTC",
+        "date": "Dec 30",
+        "highlighted": false
+      },
+      {
+        "home": "Ipswich Town",
+        "away": "Chelsea",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "8:15 PM UTC",
+        "date": "Dec 30",
         "highlighted": false
       }
     ],
@@ -312,27 +360,27 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Arsenal Revive Interest in RB Leipzig Striker Benjamin Sesko",
-        "summary": "Arsenal are reportedly preparing a second approach for Slovenian striker Benjamin Sesko after failing to land him last summer, with Mikel Arteta keen to add a clinical No.9 as the Gunners push for the title. Leipzig are believed to value the 21-year-old at around £65–70 million.",
+        "headline": "Arsenal Weighing January Move for Bundesliga Midfielder as Injury Cover",
+        "summary": "Arsenal's recruitment team is reportedly scouting RB Leipzig's central midfield options following Thomas Partey's recurring fitness issues, with a loan move potentially on the table for the January window. The Gunners are keen to maintain title pressure and view midfield depth as their primary vulnerability.",
         "clubs": [
           "Arsenal",
           "RB Leipzig"
         ]
       },
       {
-        "headline": "Manchester United Target Wolves Captain Matheus Cunha in January Window",
-        "summary": "Manchester United's new football leadership under INEOS are said to be weighing a January move for Matheus Cunha, who has been one of the Premier League's standout players this season with eight goals and six assists. Wolves would demand in excess of £60 million for the Brazilian, whose release clause is understood to be active only in the summer.",
+        "headline": "Manchester United In Talks Over Striker Loan as Ten Hag Seeks Firepower",
+        "summary": "United are understood to be in discussions regarding a short-term loan for a striker after Rasmus Hojlund's stop-start season, with Napoli's backup options mentioned as a potential fit. The club's INEOS-led leadership is reluctant to commit significant transfer fees in January given ongoing squad restructuring costs.",
         "clubs": [
           "Manchester United",
-          "Wolverhampton Wanderers"
+          "Napoli"
         ]
       }
     ],
     "match_preview": {
       "home": "Liverpool",
       "away": "Manchester City",
-      "date": "Sunday, 3:00 PM GMT",
-      "preview": "The standout fixture of the Premier League weekend pits league leaders Liverpool against a Manchester City side desperate to close the gap after a turbulent run of form that has seen Pep Guardiola's men drop out of the top four. Liverpool arrive at Anfield having won seven of their last eight in all competitions, with Arne Slot's high-press system functioning at near-peak efficiency; for City, this match represents a potential six-point swing and a defining moment in their title reclamation bid. All eyes will be on whether Erling Haaland, returning from a minor knock, is fit to start against a Liverpool backline that has conceded just five league goals at home this season.",
+      "date": "Sunday, 4:30 PM GMT",
+      "preview": "The standout fixture of the Premier League weekend pits league leaders Liverpool against a Manchester City side desperate to close the gap after a turbulent run of form that has seen Pep Guardiola's men drop out of the top four. Liverpool arrive at Anfield having won seven of their last eight in all competitions, with Salah's contract saga seemingly serving as motivation rather than distraction. City will need an almost perfect defensive performance to contain a front line firing on all cylinders, while their own attacking threat hinges heavily on Erling Haaland's fitness and the creative form of Phil Foden.",
       "key_players": [
         "Mohamed Salah",
         "Erling Haaland",
@@ -344,42 +392,42 @@
         "player": "Trent Alexander-Arnold",
         "team": "Liverpool",
         "status": "Doubtful",
-        "return": "Being assessed ahead of the weekend; could return after the international break if Sunday is too soon"
+        "return": "Being assessed ahead of the weekend; could feature if training goes well Thursday"
       },
       {
-        "player": "Rodri",
+        "player": "Kevin De Bruyne",
         "team": "Manchester City",
-        "status": "Out",
-        "return": "Long-term absentee; not expected to feature before late February at the earliest following ACL rehabilitation"
+        "status": "Recovering",
+        "return": "Targeting return after international break; unlikely to feature Sunday"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "FRM Part 1",
+      "exam": "FRM Part 2",
       "topic": "Credit Risk",
-      "question": "A bank estimates the following for a corporate loan: Probability of Default (PD) = 2%, Loss Given Default (LGD) = 45%, and Exposure at Default (EAD) = $10,000,000. The bank also estimates an asset correlation of 12% under the Basel IRB framework. Which of the following statements is MOST accurate regarding unexpected loss (UL)?",
+      "question": "A risk manager is evaluating the credit valuation adjustment (CVA) for a bilateral OTC interest rate swap. Which of the following best describes the key difference between unilateral CVA and bilateral CVA (also called DVA)?",
       "options": {
-        "A": "UL equals expected loss and is fully covered by loan loss provisions.",
-        "B": "UL arises from volatility around expected loss and must be covered by regulatory capital.",
-        "C": "UL is calculated as PD × LGD × EAD and represents the average annual loss.",
-        "D": "UL decreases as asset correlation increases because diversification benefits grow."
+        "A": "Unilateral CVA accounts for both counterparty and own-firm default risk, while bilateral CVA ignores own-firm default risk.",
+        "B": "Bilateral CVA incorporates the possibility that the firm itself may default and fail to make future payments, whereas unilateral CVA only accounts for counterparty default risk.",
+        "C": "Bilateral CVA is always larger in absolute terms than unilateral CVA because it adds an additional risk premium.",
+        "D": "Unilateral CVA and bilateral CVA differ only in the discount rate used to present-value the expected loss given default."
       },
       "correct": "B",
-      "explanation": "Unexpected Loss (UL) represents the volatility or standard deviation of credit losses around the Expected Loss (EL), not the EL itself. While EL = PD × LGD × EAD = $90,000 is covered by loan loss provisions and pricing, UL requires capital as a buffer against tail outcomes. Under the Basel II/III IRB approach, higher asset correlation actually increases UL because portfolio losses become more systematic and less diversifiable, making option D incorrect."
+      "explanation": "Unilateral CVA reflects only the risk that the counterparty defaults, reducing the value of the derivative to the firm. Bilateral CVA (which includes Debt Valuation Adjustment, DVA) also incorporates the firm's own default risk — recognizing that if the firm itself defaults, it benefits by not paying obligations owed to the counterparty. This creates the controversial accounting outcome where a firm records a gain (DVA) when its own credit quality deteriorates. Under Basel III and IFRS 13, bilateral CVA is required for fair value measurement of OTC derivatives."
     },
     "finance_topic": {
-      "title": "Basis Risk in Hedging Strategies",
-      "subtitle": "Understanding why a seemingly perfect hedge can still leave you exposed to residual price risk.",
+      "title": "Basis Risk in Interest Rate Hedging",
+      "subtitle": "Why hedging with derivatives doesn't always eliminate risk — and how the gap between reference rates creates residual exposure.",
       "paragraphs": [
-        "Basis risk is the risk that the price of a hedging instrument does not move in perfect lockstep with the price of the asset being hedged. The 'basis' is defined as the spot price of the asset minus the futures price of the hedging contract. Even when a hedger selects the closest available futures contract, differences in underlying quality, delivery location, or contract maturity can cause the basis to fluctuate unpredictably, leaving a residual, unhedged exposure.",
-        "A classic real-world example arises in the jet fuel market. Airlines routinely hedge fuel costs using crude oil or heating oil futures because no liquid jet fuel futures market exists. While crude oil and jet fuel prices are highly correlated, refining margin shocks — such as those seen after Hurricane Katrina in 2005 or during the 2022 energy crisis — can cause jet fuel to diverge sharply from crude, leaving airlines with significant basis losses despite being 'hedged.' Similarly, a bond portfolio manager hedging with Treasury futures faces basis risk if the portfolio contains corporate or agency bonds whose spreads widen independently of rate moves.",
-        "For risk managers and investors, basis risk has several key implications. First, it means that hedge effectiveness must be measured continuously using metrics like the hedge ratio and R-squared of the regression between spot and futures returns. Second, in stress scenarios, correlations can break down precisely when protection is most needed — a phenomenon known as correlation breakdown. Third, accounting standards such as ASC 815 and IFRS 9 require firms to demonstrate and document hedge effectiveness, meaning basis risk can have direct P&L volatility implications if a hedge fails the effectiveness threshold."
+        "Basis risk arises when the hedge instrument and the underlying exposure do not move in perfect lockstep, leaving a residual, unhedged position. In interest rate markets, basis risk most commonly emerges when a firm hedges a floating-rate liability tied to one benchmark — say, SOFR — using a derivative that references a slightly different tenor, index, or market segment. Even within what appears to be a single asset class, yield curves for different instruments can diverge substantially during periods of market stress, making 'basis' a source of real, material P&L volatility.",
+        "The transition from LIBOR to alternative risk-free rates (RFRs) such as SOFR in the US, SONIA in the UK, and €STR in Europe has amplified basis risk in recent years. Many legacy contracts were written referencing LIBOR while new hedges are struck on SOFR, creating a LIBOR-SOFR basis. During the 2023 regional banking stress in the US, for example, some institutions found that their hedges performed differently than expected because the spread between term SOFR and overnight SOFR widened unexpectedly, exposing embedded basis mismatches in their asset-liability management books.",
+        "For risk managers and portfolio managers, basis risk demands careful attention to hedge ratio construction and ongoing monitoring of spread dynamics. A hedge that is 'perfect' in a static environment may become imperfect as market conditions evolve. Best practice involves decomposing total interest rate exposure into parallel shift risk (which a standard duration hedge addresses) and basis risk (which requires a separate, often more complex, hedge overlay). Stress-testing hedging programs against historical spread-widening episodes — such as the 2008 Libor-OIS blow-out — is essential for quantifying residual basis exposure."
       ],
       "key_takeaways": [
-        "Basis risk is the residual price risk remaining after a hedge is put on, arising from imperfect correlation between the hedged asset and the hedging instrument.",
-        "Cross-commodity hedges (e.g., jet fuel hedged with crude) are particularly vulnerable to basis blowouts during supply-chain or refining shocks.",
-        "Hedge effectiveness must be monitored dynamically; a hedge that works in normal markets can fail in stress environments when correlations collapse."
+        "Basis risk is the residual P&L volatility that remains after hedging due to imperfect correlation between the hedge instrument and the underlying exposure.",
+        "The LIBOR-to-RFR transition has introduced significant new sources of basis risk for institutions managing legacy and new-issuance fixed income books simultaneously.",
+        "Effective hedging programs must explicitly measure, monitor, and stress-test basis risk rather than assuming a hedge eliminates all interest rate exposure."
       ]
     },
     "japanese": {
@@ -387,33 +435,33 @@
       "reading": "yakusoku",
       "meaning": "promise; appointment; agreement",
       "part_of_speech": "noun",
-      "example_jp": "明日の三時に会う約束をしました。",
-      "example_romaji": "Ashita no sanji ni au yakusoku o shimashita.",
-      "example_en": "I made a promise to meet at three o'clock tomorrow.",
-      "grammar_point": "〜をしました (o shimashita)",
-      "grammar_explanation": "This pattern uses the object particle を (o) followed by the past polite form of する (suru), meaning 'to do.' It is used with noun phrases that describe an action — here, 約束をする means 'to make a promise,' and をしました is its polite past tense.",
-      "memory_tip": "Think of 'yaku-soku' as 'your YOKE is SECURE' — when you make a promise, it's like placing a secure yoke of commitment around yourself, binding you to what you said."
+      "example_jp": "明日の会議に遅れないと約束します。",
+      "example_romaji": "Ashita no kaigi ni okurenai to yakusoku shimasu.",
+      "example_en": "I promise I won't be late for tomorrow's meeting.",
+      "grammar_point": "〜と約束する",
+      "grammar_explanation": "The pattern 〜と約束する means 'to promise that...' where と connects the content of the promise to the verb 約束する (to promise). Think of と here as a quotation marker that introduces what exactly is being promised.",
+      "memory_tip": "Imagine a 'yak' (the animal) wearing a 'sock' on its hoof, raising it solemnly to make a promise — YAK-O-SOKU. Once a yak makes a promise, it never breaks it!"
     },
     "ai_strategy": {
-      "headline": "AI Agents Are Beginning to Autonomously Execute Multi-Step Financial Workflows",
-      "summary": "A new generation of agentic AI systems — built on large language models equipped with tool-use and memory — is moving beyond question-answering into autonomous execution of complex, multi-step financial workflows. Early deployments at hedge funds and investment banks include agents that can pull live market data, run scenario analyses, draft client memos, and flag compliance issues in a single orchestrated loop without continuous human prompting. Firms like JPMorgan, Citadel, and several quant-focused fintechs have reported pilot programs where these agents reduce analyst preparation time by 40–70% on routine tasks. The critical risk management challenge is ensuring these agents operate within auditable, governed decision boundaries — particularly when their outputs influence trade sizing or credit decisions.",
+      "headline": "AI-Powered Credit Underwriting Is Quietly Reshaping Bank Risk Departments",
+      "summary": "Major banks and fintech lenders are deploying large language models and gradient-boosted machine learning ensembles to augment — and in some cases replace — traditional scorecard-based credit underwriting. These models ingest alternative data sources including cash flow patterns, supplier payment histories, and even satellite imagery of commercial properties to generate credit assessments that outperform FICO-based approaches on certain loan segments. The Office of the Comptroller of the Currency (OCC) and CFPB have both signaled increased scrutiny of algorithmic credit decisioning, particularly around explainability and fair lending compliance. For risk professionals, the implication is clear: understanding model governance frameworks is now as important as understanding credit fundamentals.",
       "concepts": [
         {
-          "term": "Agentic AI",
-          "definition": "An AI system that can autonomously plan, take sequential actions (such as querying databases, writing code, or calling APIs), and iterate toward a goal — going far beyond a single prompt-response interaction."
+          "term": "Gradient Boosting (XGBoost / LightGBM)",
+          "definition": "An ensemble machine learning technique that builds many sequential decision trees, each correcting the errors of the last — widely used in credit scoring because it handles mixed data types well and often outperforms logistic regression on structured financial data."
         },
         {
-          "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where an AI model dynamically fetches relevant, up-to-date documents or data (e.g., earnings transcripts, regulatory filings) before generating a response, reducing hallucination and grounding outputs in current facts."
+          "term": "Explainable AI (XAI) / SHAP Values",
+          "definition": "Methods that decompose a model's output into the contribution of each input feature, allowing a risk manager or regulator to understand why a model made a specific credit decision — critical for satisfying fair lending and model risk management requirements."
         },
         {
-          "term": "Human-in-the-Loop (HITL)",
-          "definition": "A governance design principle where AI systems flag critical decision points for human review before proceeding — essential in finance for trade execution, credit approvals, and compliance-sensitive outputs."
+          "term": "Alternative Data",
+          "definition": "Non-traditional data sources — such as rent payment history, bank transaction flows, payroll data, or geospatial information — used to generate credit signals for borrowers who are 'thin file' or absent from traditional credit bureaus."
         }
       ],
-      "career_insight": "Finance professionals who understand how to design, govern, and audit AI agent workflows will command a significant premium over those who only know how to use AI as a chat tool. The emerging skill stack combines traditional financial expertise with prompt engineering, workflow orchestration (tools like LangChain or AutoGen), and AI risk governance — making roles like 'AI Risk Officer' and 'Quantitative AI Strategist' among the fastest-growing titles at major financial institutions."
+      "career_insight": "Risk managers who can bridge the gap between model development and regulatory compliance are commanding significant premiums in the job market — particularly those fluent in SR 11-7 model risk management guidance and capable of conducting independent model validation of ML systems. Building literacy in Python-based ML tools (scikit-learn, SHAP) alongside traditional credit and market risk frameworks is rapidly becoming a baseline expectation for senior risk roles at Tier 1 banks and sophisticated asset managers."
     },
     "error": false,
-    "market_sentiment": "Risk appetite is showing signs of cautious stabilization this morning after last week's volatile repricing in rates markets, with the 10-year Treasury yield consolidating near 4.45% as investors await fresh guidance from Fed speakers later this week. Equity futures are nudging modestly higher, led by tech and financials, though breadth remains narrow — a hallmark of a market still digesting the higher-for-longer narrative rather than fully embracing a soft-landing thesis. Macro desks are watching the USD/JPY cross closely near the 157 handle, as renewed intervention speculation from Tokyo adds an asymmetric tail risk to carry trades funded in yen; any disorderly move could trigger broader cross-asset deleveraging reminiscent of the August 2024 unwind."
+    "market_sentiment": "Global risk assets are navigating a complex macro backdrop as markets digest the Federal Reserve's higher-for-longer posture against increasingly mixed economic data — Friday's NFP print above 200k temporarily repriced rate cut expectations further into 2025, keeping the front end of the Treasury curve elevated and pressuring rate-sensitive equities. Credit spreads remain surprisingly tight relative to historical norms at this stage of the cycle, with IG spreads near 100bps over Treasuries, suggesting either genuine economic resilience or complacency toward refinancing risk in 2025-2026 maturity walls. In FX, the dollar continues to grind higher on the rate differential trade, adding an additional headwind for EM sovereign borrowers and multinational corporate earnings — watch for any dovish pivot signals from Fed speakers this week as the primary catalyst for a potential reversal."
   }
 }
