@@ -1,30 +1,23 @@
 {
-  "generated_at": "7:11 PM UTC",
-  "date": "Thursday, December 31, 2026",
+  "generated_at": "7:10 PM UTC",
+  "date": "Friday, January 1, 2027",
   "weather": {
     "error": false,
     "city": "Charlotte",
-    "temp_f": 47,
-    "feels_like_f": 44,
-    "high_f": 50,
-    "low_f": 45,
-    "description": "Few Clouds",
-    "icon": "🌤️",
-    "humidity": 46,
-    "wind_mph": 6,
+    "temp_f": 52,
+    "feels_like_f": 49,
+    "high_f": 54,
+    "low_f": 51,
+    "description": "Broken Clouds",
+    "icon": "☁️",
+    "humidity": 41,
+    "wind_mph": 8,
     "forecast": [
-      {
-        "day": "Fri",
-        "icon": "☁️",
-        "high": 22,
-        "low": 22,
-        "description": "Broken Clouds"
-      },
       {
         "day": "Sat",
         "icon": "⛅",
-        "high": 35,
-        "low": 35,
+        "high": 30,
+        "low": 30,
         "description": "Scattered Clouds"
       },
       {
@@ -33,6 +26,13 @@
         "high": 29,
         "low": 29,
         "description": "Clear Sky"
+      },
+      {
+        "day": "Mon",
+        "icon": "☁️",
+        "high": 29,
+        "low": 29,
+        "description": "Broken Clouds"
       }
     ]
   },
@@ -43,9 +43,9 @@
         "symbol": "SPY",
         "full_symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 721.56,
-        "change": -8.05,
-        "change_pct": -1.1,
+        "price": 723.45,
+        "change": -6.16,
+        "change_pct": -0.84,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -54,9 +54,9 @@
         "symbol": "AAPL",
         "full_symbol": "AAPL",
         "name": "Apple",
-        "price": 336.75,
-        "change": -3.23,
-        "change_pct": -0.95,
+        "price": 337.37,
+        "change": -2.61,
+        "change_pct": -0.77,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -65,9 +65,9 @@
         "symbol": "NVDA",
         "full_symbol": "NVDA",
         "name": "NVIDIA",
-        "price": 134.42,
-        "change": -2.25,
-        "change_pct": -1.65,
+        "price": 134.88,
+        "change": -1.79,
+        "change_pct": -1.31,
         "up": false,
         "is_crypto": false,
         "error": false
@@ -76,9 +76,9 @@
         "symbol": "TSLA",
         "full_symbol": "TSLA",
         "name": "Tesla",
-        "price": 387.91,
-        "change": 0.37,
-        "change_pct": 0.1,
+        "price": 390.03,
+        "change": 2.49,
+        "change_pct": 0.64,
         "up": true,
         "is_crypto": false,
         "error": false
@@ -87,10 +87,10 @@
         "symbol": "BTC",
         "full_symbol": "BTC-USD",
         "name": "Bitcoin",
-        "price": 49177.66,
-        "change": 843.24,
-        "change_pct": 1.74,
-        "up": true,
+        "price": 48998.66,
+        "change": -185.99,
+        "change_pct": -0.38,
+        "up": false,
         "is_crypto": true,
         "error": false
       },
@@ -98,9 +98,9 @@
         "symbol": "ETH",
         "full_symbol": "ETH-USD",
         "name": "Ethereum",
-        "price": 1581.91,
-        "change": 22.72,
-        "change_pct": 1.46,
+        "price": 1612.06,
+        "change": 29.62,
+        "change_pct": 1.87,
         "up": true,
         "is_crypto": true,
         "error": false
@@ -111,59 +111,75 @@
     "error": false,
     "articles": [
       {
-        "title": "Millions of Americans to get a pay bump in days — states with minimum wage increases for 2027 - Fox Business",
-        "source": "Fox Business",
-        "url": "https://www.foxbusiness.com/economy/millions-americans-get-pay-bump-days-states-minimum-wage-increases-2027",
-        "description": "An Economic Policy Institute analysis finds 16 states raising minimum wages Jan. 1, 2027, boosting pay for 6.6 million workers by an average $645 a year.",
-        "published": "5:24 PM UTC",
+        "title": "We got a copy of a scammer’s computer drive. This is what it revealed - AP News",
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-takeaways-b1d2677a2f4d23a78653bc71b4aebb95",
+        "description": "A Chinese man fled a scam compound in Cambodia with the help of ChatGPT and gave The Associated Press and FRONTLINE a copy of the internal storage drive from his work computer. Forensic analysis of th",
+        "published": "3:50 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Hacker steals Google's powerful AI code, feds search for attacker - NPR",
-        "source": "NPR",
-        "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-        "description": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
-        "published": "5:16 PM UTC",
+        "title": "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go - Yahoo Finance",
+        "source": "Yahoo Entertainment",
+        "url": "https://finance.yahoo.com/markets/article/wall-street-sees-sp-500-rising-in-2027--but-split-on-how-high-it-can-go-154527870.html",
+        "description": "Wall Street sees the S&P 500 climbing next year, but strategists are divided on how high it can go.",
+        "published": "3:45 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Stock Market Today: Dow drops 300 points, S&P 500 and Nasdaq also fall with investors on edge ahead of the release of Fed minutes — live updates - MarketWatch",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-up-dow-sp500-flat-tech-stronger-treasury-yield-up-fed-minutes",
-        "description": "Watch here to see if the stock market can run into the new year on a positive note as investors warily eye rising bond yields.",
-        "published": "4:23 PM UTC",
+        "title": "Underexplained Predictions For 2027 - Defector",
+        "source": "Defector.com",
+        "url": "https://defector.com/underexplained-predictions-for-2027",
+        "description": "This is what’s going to happen in 2027, according to the Defector staff. Patrick Redford Sabrina Imbler Samer Kalaf Barry Petchesky Tom Ley Ray Ratto Kelsey McKinney Rachelle Hampton",
+        "published": "3:42 PM UTC",
         "category": "Business"
       },
       {
-        "title": "Rebekah Valentine’s Top 10 Games Of 2026 - Kotaku",
+        "title": "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch - Polygon.com",
+        "source": "Polygon",
+        "url": "https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/",
+        "description": "GTA 6 dataminer uncovers fan-requested option to reduce vignetting in latest updates, but you can’t use it yet",
+        "published": "5:14 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "Apple Card is moving to Chase soon, here’s what we know - 9to5Mac",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
+        "description": "Apple Card moves from Goldman Sachs to Chase in 24 months. Here's what changes for users and why Goldman paid to exit the partnership.",
+        "published": "4:08 PM UTC",
+        "category": "Technology"
+      },
+      {
+        "title": "The Best Video Game Moments Of 2026 - Kotaku",
         "source": "Kotaku",
-        "url": "https://kotaku.com/rebekah-valentines-top-10-games-of-2026-2001014512",
-        "description": "Don't give up, skeleton",
-        "published": "5:00 PM UTC",
+        "url": "https://kotaku.com/the-best-video-game-moments-of-2026-2001014918",
+        "description": "From big narrative reveals to little mechanical moments, here are some of our favorite moments in games this year",
+        "published": "4:00 PM UTC",
         "category": "Technology"
       },
       {
-        "title": "PlayStation Plus Free Games For January 2027 Revealed - GameSpot",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
-        "description": "Kick off a new year on PS Plus with these free games.",
-        "published": "4:39 PM UTC",
-        "category": "Technology"
+        "title": "Kucherov suspended without pay by Lightning, will be traded - NHL.com",
+        "source": "NHL News",
+        "url": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning",
+        "description": "Forward awaits deal after ‘recent behavior has fallen short’ of Tampa Bay’s standards",
+        "published": "6:28 PM UTC",
+        "category": "General"
       },
       {
-        "title": "A 300 Days-Later ‘Marathon’ Review: The Purely PvE Symbiosis Experience - Forbes",
-        "source": "Forbes",
-        "url": "https://www.forbes.com/sites/paultassi/2026/12/30/a-300-days-later-marathon-review-the-purely-pve-symbiosis-experience/",
-        "description": "",
-        "published": "4:31 PM UTC",
-        "category": "Technology"
+        "title": "Andy Cohen and finance executive Kevin Sobieski are engaged: See the proposal pic - Yahoo",
+        "source": "Yahoo Entertainment",
+        "url": "https://www.yahoo.com/entertainment/celebrity/article/andy-cohen-and-finance-executive-kevin-sobieski-are-engaged-see-the-proposal-pic-171949946.html",
+        "description": "The couple was first photographed holding hands in public on June 2 after celebrating Cohen's 58th birthday in New York City. They had been dating privately...",
+        "published": "6:03 PM UTC",
+        "category": "General"
       },
       {
-        "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure - CNN",
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/30/politics/us-intel-cuban-govt-remains-deeply-entrenched",
-        "description": "US intelligence agencies have assessed that the Cuban regime remains deeply entrenched and that the country’s ruling power shows no signs that it is in danger of collapse, despite more than a year of ",
-        "published": "4:58 PM UTC",
+        "title": "Falcons plan to release James Pearce - NBC Sports",
+        "source": "NBCSports.com",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-plan-to-release-james-pearce",
+        "description": "Pearce was a 2025 first-round pick, but is already out in Atlanta.",
+        "published": "5:47 PM UTC",
         "category": "General"
       }
     ]
@@ -172,76 +188,6 @@
     "error": false,
     "matches": [
       {
-        "home": "Fulham",
-        "away": "Arsenal",
-        "home_score": 1,
-        "away_score": 2,
-        "status": "FINISHED",
-        "time": "7:30 PM UTC",
-        "date": "Dec 30",
-        "highlighted": false
-      },
-      {
-        "home": "Coventry City",
-        "away": "Brentford",
-        "home_score": 1,
-        "away_score": 3,
-        "status": "FINISHED",
-        "time": "7:30 PM UTC",
-        "date": "Dec 30",
-        "highlighted": false
-      },
-      {
-        "home": "Newcastle",
-        "away": "Nottingham",
-        "home_score": 2,
-        "away_score": 2,
-        "status": "FINISHED",
-        "time": "7:30 PM UTC",
-        "date": "Dec 30",
-        "highlighted": false
-      },
-      {
-        "home": "Man United",
-        "away": "Sunderland",
-        "home_score": 2,
-        "away_score": 0,
-        "status": "FINISHED",
-        "time": "7:30 PM UTC",
-        "date": "Dec 30",
-        "highlighted": false
-      },
-      {
-        "home": "Crystal Palace",
-        "away": "Bournemouth",
-        "home_score": 0,
-        "away_score": 2,
-        "status": "FINISHED",
-        "time": "7:30 PM UTC",
-        "date": "Dec 30",
-        "highlighted": false
-      },
-      {
-        "home": "Aston Villa",
-        "away": "Liverpool",
-        "home_score": 2,
-        "away_score": 5,
-        "status": "FINISHED",
-        "time": "8:15 PM UTC",
-        "date": "Dec 30",
-        "highlighted": false
-      },
-      {
-        "home": "Ipswich Town",
-        "away": "Chelsea",
-        "home_score": 0,
-        "away_score": 4,
-        "status": "FINISHED",
-        "time": "8:15 PM UTC",
-        "date": "Dec 30",
-        "highlighted": false
-      },
-      {
         "home": "Leeds United",
         "away": "Everton",
         "home_score": null,
@@ -249,6 +195,76 @@
         "status": "TIMED",
         "time": "8:00 PM UTC",
         "date": "Jan 1",
+        "highlighted": false
+      },
+      {
+        "home": "Brighton Hove",
+        "away": "Man United",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "12:30 PM UTC",
+        "date": "Jan 2",
+        "highlighted": false
+      },
+      {
+        "home": "Brentford",
+        "away": "Crystal Palace",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "3:00 PM UTC",
+        "date": "Jan 2",
+        "highlighted": false
+      },
+      {
+        "home": "Arsenal",
+        "away": "Ipswich Town",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "3:00 PM UTC",
+        "date": "Jan 2",
+        "highlighted": false
+      },
+      {
+        "home": "Sunderland",
+        "away": "Hull City",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "3:00 PM UTC",
+        "date": "Jan 2",
+        "highlighted": false
+      },
+      {
+        "home": "Liverpool",
+        "away": "Coventry City",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "3:00 PM UTC",
+        "date": "Jan 2",
+        "highlighted": false
+      },
+      {
+        "home": "Nottingham",
+        "away": "Fulham",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "3:00 PM UTC",
+        "date": "Jan 2",
+        "highlighted": false
+      },
+      {
+        "home": "Bournemouth",
+        "away": "Aston Villa",
+        "home_score": null,
+        "away_score": null,
+        "status": "TIMED",
+        "time": "5:30 PM UTC",
+        "date": "Jan 2",
         "highlighted": false
       }
     ],
@@ -324,19 +340,19 @@
   "pl_content": {
     "transfer_news": [
       {
-        "headline": "Arsenal Target Bundesliga Striker as Firmino-Style False Nine Solution",
-        "summary": "Arsenal's recruitment team is reportedly shortlisting a versatile Bundesliga forward to provide Mikel Arteta with a clinical centre-forward option, addressing the squad's well-documented goal-scoring deficit from the striker position that has cost them in tight title races.",
+        "headline": "Manchester United Target Brighton Midfielder to Revamp Engine Room",
+        "summary": "Manchester United are reportedly in advanced discussions to sign a dynamic Brighton central midfielder as new football leadership looks to address the club's persistent issues with press resistance and ball progression from deep. Brighton's recruitment model continues to make them the Premier League's premier selling club.",
         "clubs": [
-          "Arsenal",
-          "Bayer Leverkusen"
+          "Manchester United",
+          "Brighton & Hove Albion"
         ]
       },
       {
-        "headline": "Manchester United In Advanced Talks Over Defensive Midfielder from Serie A",
-        "summary": "United are understood to be in serious discussions over a January move for an established Serie A defensive midfielder, with the club desperate to add physical presence and ball-winning quality to a midfield that has looked vulnerable in recent Premier League fixtures.",
+        "headline": "Arsenal Weighing Move for Bundesliga Striker Ahead of January Window",
+        "summary": "Arsenal's recruitment team are understood to be monitoring a prolific Bundesliga forward as cover and competition for Gabriel Jesus, with Mikel Arteta keen to add depth to his attacking options in pursuit of the Premier League title. A January loan with obligation to buy structure is reportedly being discussed.",
         "clubs": [
-          "Manchester United",
-          "Napoli"
+          "Arsenal",
+          "Bayer Leverkusen"
         ]
       }
     ],
@@ -344,11 +360,11 @@
       "home": "Liverpool",
       "away": "Manchester City",
       "date": "Sunday, 3:00 PM GMT",
-      "preview": "The standout fixture of the Premier League weekend pits league-leaders Liverpool against a Manchester City side still searching for the defensive consistency that defined their recent dynasty years. Liverpool arrive on the back of four consecutive league wins, with Mohamed Salah in irresistible form and Anfield's atmosphere primed for a defining moment in the title race. City will look to Erling Haaland to provide the individual brilliance that can unlock even the most organised defensive structure, but their away record at Anfield in recent seasons — just one win in five visits — will fuel home optimism.",
+      "preview": "The standout fixture of the Premier League weekend pits league leaders Liverpool against a Manchester City side still searching for the form and defensive solidity that defined their recent dynasty — making this less a clash of equals and more a litmus test for whether City's struggles are cyclical or structural. Liverpool arrive buoyed by a relentless pressing game and Mohamed Salah in career-best form, while City will look to impose positional control and exploit any high defensive line with their runners in behind. The tactical subplot of Slot's aggressive press versus City's patient build-up play makes this one of the most analytically rich matchups of the season.",
       "key_players": [
         "Mohamed Salah",
         "Erling Haaland",
-        "Virgil van Dijk"
+        "Alexis Mac Allister"
       ]
     },
     "injury_news": [
@@ -356,76 +372,76 @@
         "player": "Trent Alexander-Arnold",
         "team": "Liverpool",
         "status": "Doubtful",
-        "return": "Being assessed ahead of the weekend; likely 1-2 weeks if not cleared"
+        "return": "Being assessed ahead of weekend; expected back within 1–2 weeks if scan results are positive"
       },
       {
-        "player": "Kevin De Bruyne",
+        "player": "Rodri",
         "team": "Manchester City",
-        "status": "Recovering",
-        "return": "Targeting return after international break; expected back within 3 weeks"
+        "status": "Out",
+        "return": "Long-term absence; targeting return in late spring after ACL rehabilitation"
       }
     ]
   },
   "ai": {
     "cfa_frm": {
-      "exam": "FRM Part 2",
-      "topic": "Credit Risk",
-      "question": "A risk manager is evaluating a portfolio of corporate bonds using the KMV-Merton structural model. The model estimates a firm's distance-to-default (DD) as 2.5. Which of the following statements best describes how the model derives the probability of default from this measure?",
+      "exam": "CFA Level 2",
+      "topic": "Fixed Income — Interest Rate Risk & Duration",
+      "question": "A portfolio manager holds a 10-year, 6% annual coupon bond priced at par. The bond's modified duration is 7.36. If yields rise by 75 basis points, which of the following best approximates the percentage price change of the bond using duration alone, and what does the convexity adjustment imply about this estimate?",
       "options": {
-        "A": "The probability of default equals the area under the standard normal distribution to the right of DD, using the assumption that asset returns are normally distributed.",
-        "B": "The probability of default equals the area under the standard normal distribution to the left of DD, directly observable from bond market spreads.",
-        "C": "The probability of default is derived by mapping the DD to an empirical default frequency using a historical database of firm defaults, not purely from the normal distribution.",
-        "D": "The probability of default equals one minus the risk-neutral survival probability, discounted at the risk-free rate using CDS market quotes."
+        "A": "Price falls approximately 5.52%; convexity implies the true decline is slightly larger than this estimate.",
+        "B": "Price falls approximately 5.52%; convexity implies the true decline is slightly smaller than this estimate.",
+        "C": "Price falls approximately 4.42%; convexity implies the true decline is slightly smaller than this estimate.",
+        "D": "Price falls approximately 5.52%; convexity has no material impact for yield moves under 100 basis points."
       },
-      "correct": "C",
-      "explanation": "In the KMV implementation of the Merton model, the firm derives an Expected Default Frequency (EDF) by mapping the theoretical distance-to-default to empirical default rates observed in a large historical database, rather than simply reading off the normal CDF. This distinction is critical: the theoretical Merton model uses N(-DD) under normality, but KMV's commercial refinement uses actual historical default frequencies at each DD level, capturing fat tails and real-world non-normality. Option A describes the theoretical Merton result, not the KMV EDF approach. Options B and D conflate structural models with reduced-form or market-implied approaches."
+      "correct": "B",
+      "explanation": "The duration-based price change is approximately −(7.36 × 0.0075) = −5.52%. For a standard fixed-rate bond with positive convexity, the price-yield relationship is curved (convex to the origin), meaning duration alone overstates the price decline when yields rise. The convexity adjustment is always positive, so the actual price fall is slightly less than 5.52%. Convexity benefits the bondholder symmetrically — prices fall less than duration predicts when yields rise, and rise more than duration predicts when yields fall."
     },
     "finance_topic": {
-      "title": "Basis Risk in Fixed Income Hedging",
-      "subtitle": "Why hedges that look perfect on paper can still leave portfolios exposed to significant residual risk.",
+      "title": "Basis Risk in Hedging Strategies Explained",
+      "subtitle": "Why hedges sometimes fail to perfectly offset losses — and how sophisticated risk managers account for it.",
       "paragraphs": [
-        "Basis risk refers to the risk that the value of a hedge instrument does not move in perfect lockstep with the value of the underlying exposure being hedged. In fixed income markets, basis risk arises when a portfolio manager uses a liquid proxy instrument — such as a Treasury futures contract or an interest rate swap — to hedge a position in a bond or loan whose price dynamics differ from the hedge. The 'basis' is simply the spread between the spot price of the hedged item and the futures or derivative price, and this spread is rarely constant over time.",
-        "A classic real-world example is a corporate bond desk hedging duration exposure with 10-year US Treasury futures. Even if duration is perfectly matched, the corporate bond carries a credit spread that can widen independently of Treasury yields — particularly during risk-off episodes like the March 2020 COVID shock, when Treasury yields fell sharply (boosting the hedge) but investment-grade spreads simultaneously blew out by over 150 basis points. The desk's Treasury short protected against rate moves but left credit spread risk entirely unhedged, resulting in meaningful mark-to-market losses that the hedge did not offset.",
-        "For risk managers, basis risk is a reminder that hedge effectiveness must be monitored continuously, not assumed. Regulatory frameworks such as IFRS 9 and ASC 815 require firms to formally document and test hedge effectiveness, which often exposes poorly constructed hedges. Practitioners should decompose total P&L into rate-driven and spread-driven components, consider cross-hedging costs versus residual basis risk, and stress-test hedge portfolios under scenarios where historical correlations break down — precisely when basis risk tends to be most punishing."
+        "Basis risk is the residual risk that remains when a hedging instrument does not move in perfect lockstep with the underlying exposure being hedged. In formal terms, basis is defined as the spot price of the asset being hedged minus the futures price of the contract used to hedge it. Because the two prices rarely converge identically — especially if the hedging instrument differs in maturity, credit quality, or geography from the underlying — a hedge can reduce but not eliminate risk. Basis risk is therefore the trader's acknowledgment that no hedge is ever perfect.",
+        "A classic real-world example arises in commodity markets. An airline hedging jet fuel costs using crude oil futures (WTI or Brent) faces basis risk because jet fuel and crude oil prices, while correlated, diverge based on refining spreads (crack spreads), supply disruptions at specific regional hubs, and seasonal demand patterns. During the 2022 European energy crisis, crack spreads widened dramatically, meaning airlines that had hedged using crude oil futures found their hedges significantly less effective than modeled — their actual jet fuel costs surged while the crude hedge only partially offset losses. Similarly, fixed-income portfolio managers using Treasury futures to hedge corporate bond portfolios face credit spread basis risk: Treasuries rallied sharply in some risk-off episodes while credit spreads simultaneously blew out, creating losses on both legs.",
+        "For investors and risk managers, basis risk demands careful instrument selection, ongoing hedge ratio recalibration, and explicit scenario testing of basis widening events. Regulatory frameworks such as IFRS 9 and ASC 815 require firms to formally document and test hedge effectiveness, acknowledging that if basis risk causes hedge effectiveness to fall below 80–125%, the hedge may not qualify for favorable accounting treatment. Risk managers should decompose total portfolio volatility into systematic, idiosyncratic, and basis components, ensuring capital reserves adequately cover the scenario where hedges underperform precisely when they are needed most — during market stress."
       ],
       "key_takeaways": [
-        "Basis risk is the residual exposure remaining after a hedge, caused by imperfect correlation between the hedged item and the hedge instrument.",
-        "In corporate bond hedging, Treasury or swap-based duration hedges leave credit spread risk fully exposed — a critical distinction in volatile markets.",
-        "Effective risk management requires ongoing hedge effectiveness testing and scenario analysis to quantify potential basis risk losses before they materialize."
+        "Basis risk is the unavoidable gap between the performance of a hedging instrument and the underlying exposure, arising from differences in asset type, maturity, location, or credit quality.",
+        "Real-world hedges routinely underperform during market stress precisely because correlations between hedge instruments and exposures break down when liquidity is scarce or structural market shifts occur.",
+        "Effective risk management requires regularly recalibrating hedge ratios, stress-testing basis widening scenarios, and maintaining capital buffers for residual basis risk rather than assuming a hedge eliminates exposure entirely."
       ]
     },
     "japanese": {
       "word": "約束",
       "reading": "yakusoku",
-      "meaning": "promise, appointment, commitment",
+      "meaning": "promise; appointment; agreement",
       "part_of_speech": "noun",
-      "example_jp": "明日の会議に行くと約束しました。",
-      "example_romaji": "Ashita no kaigi ni iku to yakusoku shimashita.",
-      "example_en": "I promised that I would go to tomorrow's meeting.",
-      "grammar_point": "〜と約束する",
-      "grammar_explanation": "The pattern 〜と約束する means 'to promise that...' where と is a quotation particle introducing the content of the promise. The verb 約束する (yakusoku suru) combines the noun 約束 with する to create 'to make a promise,' a very common construction in everyday Japanese.",
-      "memory_tip": "Think of 'yak-o-soku' — imagine a yak solemnly raising one hoof and making a formal commitment. Yaks are known for being reliable mountain animals, so when a yak makes a promise (yakusoku), you know it's serious!"
+      "example_jp": "彼女は明日の会議に来ると約束しました。",
+      "example_romaji": "Kanojo wa ashita no kaigi ni kuru to yakusoku shimashita.",
+      "example_en": "She promised that she would come to tomorrow's meeting.",
+      "grammar_point": "〜と約束する (to promise that ~)",
+      "grammar_explanation": "The pattern [plain form verb] + と約束する is used to express making a promise about a specific action. The particle と marks the content of what was promised, similar to using a quotation clause in English ('promised that...').",
+      "memory_tip": "Think of 約 (yaku) as 'a binding contract' and 束 (soku) as 'a bundle tied together' — a promise is like two people's intentions tied into one binding bundle."
     },
     "ai_strategy": {
-      "headline": "AI Agent Networks Are Quietly Reshaping How Banks Execute Complex Workflows",
-      "summary": "Multi-agent AI systems — where networks of specialized AI models collaborate autonomously on multi-step tasks — are moving from research labs into production environments at major financial institutions. Banks including JPMorgan and Goldman Sachs have begun deploying agentic frameworks for tasks such as automated credit memo drafting, regulatory document review, and trade surveillance, where one agent gathers data, another applies analytical rules, and a third generates a human-readable output for review. Unlike single-model copilots, these systems can operate across multiple internal databases and APIs simultaneously, dramatically compressing the time required for analyst-level workflows. The shift marks a transition from AI as a writing assistant to AI as an autonomous workflow participant requiring new governance frameworks.",
+      "headline": "AI Agents Are Beginning to Automate Entire Financial Research Workflows",
+      "summary": "A new generation of autonomous AI agents — capable of browsing data sources, writing code, executing queries, and synthesizing multi-step financial analysis without human prompting at each stage — is moving from research labs into institutional finance. Leading asset managers and investment banks are piloting multi-agent systems where one AI model retrieves earnings data, a second runs quantitative screens, and a third drafts investor memos, with a supervisory model orchestrating the workflow. Unlike simple chatbots, these agents can handle ambiguous, multi-step tasks that previously required an analyst team, compressing research turnaround from days to minutes. The implications for junior analyst roles, data vendor relationships, and compliance oversight are profound and are beginning to reshape hiring and technology budgets at major financial institutions.",
       "concepts": [
         {
-          "term": "Multi-Agent Systems (MAS)",
-          "definition": "Architectures where multiple AI models are assigned distinct roles — such as data retrieval, analysis, and output generation — and coordinate with each other to complete complex, multi-step financial tasks without continuous human input at each stage."
+          "term": "Agentic AI",
+          "definition": "AI systems that can autonomously plan, make sequential decisions, use external tools (web search, code execution, APIs), and complete multi-step tasks without requiring a human prompt at each step — analogous to delegating an entire workflow rather than a single question."
         },
         {
           "term": "Retrieval-Augmented Generation (RAG)",
-          "definition": "A technique where an AI model dynamically fetches relevant documents or data from a firm's internal knowledge base before generating a response, ensuring outputs are grounded in proprietary, up-to-date information rather than relying solely on training data."
+          "definition": "A technique where an AI model dynamically retrieves relevant external documents — such as SEC filings, earnings transcripts, or market data — before generating a response, dramatically improving factual accuracy for domain-specific finance tasks compared to models relying solely on training data."
         },
         {
-          "term": "Human-in-the-Loop (HITL)",
-          "definition": "A governance design principle where AI systems are structured to pause and seek human approval at defined high-stakes decision points, particularly important in regulated finance contexts such as credit approvals or trade order generation."
+          "term": "LLM Orchestration",
+          "definition": "The practice of coordinating multiple specialized AI models in a pipeline — where each model handles a distinct task (data retrieval, quantitative analysis, narrative writing) — to complete complex financial workflows that no single model could handle optimally alone."
         }
       ],
-      "career_insight": "Finance professionals who understand how to design, govern, and audit agentic AI workflows — not just use AI tools — will command a significant premium in the job market over the next three to five years. The most valued skill is not prompt engineering but rather the ability to map complex financial processes into agent-compatible task structures while identifying the control points where human judgment remains legally and ethically non-negotiable. Risk, compliance, and technology-adjacent roles are converging fastest around this capability set."
+      "career_insight": "Finance professionals who understand how to design, supervise, and critically evaluate AI agent workflows will command significant premium over those who simply use AI as a chatbot. The most durable skills are prompt engineering for complex financial tasks, AI output auditing (detecting hallucinations in financial data), and workflow architecture — knowing which tasks to automate, which require human judgment, and how to embed compliance checkpoints into AI-driven processes."
     },
     "error": false,
-    "market_sentiment": "Global risk assets are navigating a cautious equilibrium this week as investors weigh persistently sticky services inflation in the US against growing evidence of consumer deceleration, keeping Fed rate-cut expectations pinned to late 2025 at the earliest. The dollar remains broadly supported, pressuring EM currencies and commodities priced in USD, while the front end of the Treasury curve stays inverted as the market continues to price eventual easing without conviction on timing. Credit spreads are holding near cycle tights in investment grade but showing early signs of technical fatigue in high yield — worth monitoring as a leading indicator if risk sentiment begins to rotate."
+    "market_sentiment": "Global risk assets are navigating a complex macro environment as markets reprice the 'higher for longer' Fed narrative following resilient U.S. labor data and sticky services inflation, pushing 10-year Treasury yields back toward the 4.6–4.8% range and pressuring equity multiples — particularly in rate-sensitive sectors. Dollar strength continues to create headwinds for EM currencies and commodities priced in USD, while European equities face a dual drag from energy price uncertainty and softening PMI data pointing to near-stagnation in Germany. Credit spreads remain surprisingly contained given the rate backdrop, but covenant-lite loan markets and CCC-rated credit warrant close monitoring as refinancing walls approach in 2025–2026."
   }
 }
